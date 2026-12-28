@@ -1,0 +1,70 @@
+{
+  "stage": 2,
+  "suite": "schools",
+  "total": 15,
+  "passed": 15,
+  "failed": 0,
+  "dbPath": "/tmp/simanja-schools-EbULO9/Profiles/08a274840b0655693a0e197be8dfbc0490604626922b6edbea36b650bc3c7020/Data/simanja.db",
+  "tests": [
+    {
+      "name": "Tambah dan edit menyimpan seluruh 8 field, null kosong, serta UUID",
+      "status": "passed"
+    },
+    {
+      "name": "Validasi field wajib dan payload ketat menolak data cacat",
+      "status": "passed"
+    },
+    {
+      "name": "NSM/NPSN duplikat ditolak termasuk milik madrasah arsip",
+      "status": "passed"
+    },
+    {
+      "name": "Nol awal identitas dipertahankan sebagai teks",
+      "status": "passed"
+    },
+    {
+      "name": "Excel valid menghasilkan pratinjau lalu konfirmasi menyimpan baris valid",
+      "status": "passed"
+    },
+    {
+      "name": "Pratinjau impor menandai invalid, identitas numerik, serta duplikat database/intra-berkas",
+      "status": "passed"
+    },
+    {
+      "name": "Impor menolak tanpa konfirmasi/token palsu, menghitung hasil, dan rollback atomik",
+      "status": "passed"
+    },
+    {
+      "name": "Ekspor dan template XLSX dapat diparse dengan header persis",
+      "status": "passed"
+    },
+    {
+      "name": "Pencarian dan filter jenjang/status/arsip bekerja dan lolos ownership",
+      "status": "passed"
+    },
+    {
+      "name": "Arsip dan aktivasi kembali tidak menghapus madrasah",
+      "status": "passed"
+    },
+    {
+      "name": "Relasi visit/program terlindungi dan tetap ada setelah arsip",
+      "status": "passed"
+    },
+    {
+      "name": "Data madrasah bertahan setelah restart Electron",
+      "status": "passed"
+    },
+    {
+      "name": "Akun berbeda terisolasi pada database berbeda",
+      "status": "passed"
+    },
+    {
+      "name": "Statistik API dan hitungan dashboard memakai jumlah aktif aktual",
+      "status": "passed"
+    },
+    {
+      "name": "UI formulir, tabel, impor, dan screenshot Stage 2 berfungsi",
+      "status": "passed"
+    }
+  ]
+}

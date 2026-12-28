@@ -1,0 +1,29 @@
+{
+  "fixtureOnly": true,
+  "databasePath": "/tmp/simanja-stage5-ui-sTLiq1/Profiles/4036a352edd951ce034f78589f7878d41cf0361fe85bbabe3afaad6726f91e45/Data/simanja.db",
+  "integrity": "ok",
+  "foreignKeys": [],
+  "visits": [
+    {
+      "id": "68ad7a71-09d8-4d51-9712-4dfb3823ded2",
+      "scope": "SELECTED",
+      "state": "FINAL",
+      "visit_date": "2027-02-03"
+    },
+    {
+      "id": "65a74302-a3c9-44ee-b8ad-de7662c7aaa5",
+      "scope": "SELECTED",
+      "state": "DRAFT",
+      "visit_date": "2027-02-03"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e7f174f5-b3ff-4e11-a193-9d8d14bb7e8a",
+      "rel_path": "Bukti/e7f174f5-b3ff-4e11-a193-9d8d14bb7e8a.txt",
+      "mime": "text/plain",
+      "size_bytes": 53,
+      "sha256": "30b61c86290185a772fc1762206f11743484afba7fca783a851a475ca148484d"
+    }
+  ]
+}

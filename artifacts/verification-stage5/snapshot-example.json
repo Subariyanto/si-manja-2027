@@ -1,0 +1,3897 @@
+{
+  "fixtureOnly": true,
+  "sha256": "40139aeee775eeb12096790b279c956a39d008fa370321f91589e6b8c8053af1",
+  "snapshot": {
+    "accountId": "STAGE5-UI",
+    "activities": [
+      {
+        "activityText": "SIMULASI UI telaah matriks yang benar-benar dilakukan pada fixture",
+        "function3p": "PEMANTAUAN",
+        "id": "52101d52-3837-4c8e-b4b7-03fd3b53a9e7",
+        "outputText": "SIMULASI UI matriks hasil telaah",
+        "participantRef": null,
+        "revision": 0,
+        "spmiStage": null,
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      }
+    ],
+    "baselineContext": [],
+    "contributions": [],
+    "files": [
+      {
+        "createdAt": "2026-12-28T21:54:11.504Z",
+        "id": "e7f174f5-b3ff-4e11-a193-9d8d14bb7e8a",
+        "indicatorId": "SM02",
+        "mime": "text/plain",
+        "originalName": "ui-source.txt",
+        "purpose": "BUKTI",
+        "relPath": "Bukti/e7f174f5-b3ff-4e11-a193-9d8d14bb7e8a.txt",
+        "sha256": "30b61c86290185a772fc1762206f11743484afba7fca783a851a475ca148484d",
+        "sizeBytes": 53
+      }
+    ],
+    "finalizedAt": "2026-12-28T21:54:14.399Z",
+    "findings": [
+      {
+        "findingText": "SIMULASI UI dokumentasi belum lengkap",
+        "id": "b181ef20-8eb1-4992-aa9b-72b8a59bad79",
+        "indicatorId": "SM01",
+        "reason": "SIMULASI hasil telaah menunjukkan kebutuhan perbaikan",
+        "recommendation": "SIMULASI UI lengkapi dokumentasi",
+        "revision": 0,
+        "urgency": "SEDANG",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      }
+    ],
+    "identity": {
+      "district": "Jember",
+      "institution": "Pokjawas Madrasah Kabupaten Jember",
+      "name": "Pengawas Simulasi",
+      "nip": null,
+      "rank": "LAINNYA",
+      "singleton": 1
+    },
+    "master": {
+      "as_of": "2026-12-28",
+      "indicators": [
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Validasi data, tetapkan kondisi awal per indikator prioritas dan catat sumber/periodenya.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Daftar indikator prioritas dengan baseline, tahun, sumber dan rekam perubahan validasi.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Daftar indikator prioritas dengan baseline, tahun, sumber dan rekam perubahan validasi.",
+            "suggested_owner": "Kepala dan tim mutu",
+            "target_date": null,
+            "verification_measure": "Daftar indikator prioritas dengan baseline, tahun, sumber dan rekam perubahan validasi."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "RA: perkembangan anak dan layanan; MI–MAK: EDM, rapor resmi bila tersedia, asesmen/TKA yang relevan. TKA bukan kewajiban.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM01-E1",
+              "label": "EDM"
+            },
+            {
+              "id": "SM01-E2",
+              "label": "Rapor Pendidikan resmi"
+            },
+            {
+              "id": "SM01-E3",
+              "label": "profil TKA internal"
+            },
+            {
+              "id": "SM01-E4",
+              "label": "rekap asesmen/perkembangan"
+            },
+            {
+              "id": "SM01-E5",
+              "label": "profil madrasah"
+            },
+            {
+              "id": "SM01-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM01",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM01-N0A",
+              "label": "Tidak ada kondisi awal yang dipakai, setelah dilakukan pemeriksaan.",
+              "requires_confirmation": true,
+              "template": "Tidak ada kondisi awal yang dipakai, setelah dilakukan pemeriksaan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM01-N1A",
+              "label": "Data tersedia tetapi sumber, tahun data atau definisi belum jelas.",
+              "requires_confirmation": true,
+              "template": "Data tersedia tetapi sumber, tahun data atau definisi belum jelas."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM01-N1B",
+              "label": "Data lama belum diperbarui atau belum dibandingkan dengan sumber lain.",
+              "requires_confirmation": true,
+              "template": "Data lama belum diperbarui atau belum dibandingkan dengan sumber lain."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM01-N2A",
+              "label": "Data relevan dengan sumber, tahun dan ukuran jelas; digunakan untuk pemetaan.",
+              "requires_confirmation": true,
+              "template": "Data relevan dengan sumber, tahun dan ukuran jelas; digunakan untuk pemetaan."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM01-N3A",
+              "label": "Data tervalidasi dan diperbarui; jejak keputusan menunjukkan pemetaan menjadi lebih tepat.",
+              "requires_confirmation": true,
+              "template": "Data tervalidasi dan diperbarui; jejak keputusan menunjukkan pemetaan menjadi lebih tepat."
+            }
+          ],
+          "number": 1,
+          "primary_basis": "R04 Pasal 4 ayat (1)–(3)",
+          "question": "Apakah madrasah menggunakan data mutu yang mutakhir dan dapat ditelusuri sebagai kondisi awal?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 4 ayat (1)–(3)",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R05"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R06"
+            }
+          ],
+          "rubric": {
+            "0": "Tidak ada kondisi awal yang dipakai, setelah dilakukan pemeriksaan.",
+            "1": "Data tersedia tetapi sumber, tahun data atau definisi belum jelas.",
+            "2": "Data relevan dengan sumber, tahun dan ukuran jelas; digunakan untuk pemetaan.",
+            "3": "Data tervalidasi dan diperbarui; jejak keputusan menunjukkan pemetaan menjadi lebih tepat."
+          },
+          "supporting_basis": "R05; R06",
+          "theme_id": "T01",
+          "title": "Data kondisi awal valid dan relevan"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Fasilitasi identifikasi–refleksi–benahi; rumuskan target dari kondisi awal dan penanggung jawab.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Matriks masalah–bukti–akar–target–waktu, disepakati dan diuji ulang.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Matriks masalah–bukti–akar–target–waktu, disepakati dan diuji ulang.",
+            "suggested_owner": "Kepala dan tim mutu",
+            "target_date": null,
+            "verification_measure": "Matriks masalah–bukti–akar–target–waktu, disepakati dan diuji ulang."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Gunakan refleksi dan triangulasi; nilai TKA rendah bukan bukti otomatis akar masalah.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM02-E1",
+              "label": "Hasil analisis EDM/rapor"
+            },
+            {
+              "id": "SM02-E2",
+              "label": "notulen refleksi"
+            },
+            {
+              "id": "SM02-E3",
+              "label": "matriks masalah dan akar masalah"
+            },
+            {
+              "id": "SM02-E4",
+              "label": "target mutu"
+            },
+            {
+              "id": "SM02-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM02",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM02-N0A",
+              "label": "Masalah prioritas belum ditetapkan berdasarkan hasil telaah.",
+              "requires_confirmation": true,
+              "template": "Masalah prioritas belum ditetapkan berdasarkan hasil telaah."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM02-N1A",
+              "label": "Prioritas telah ditetapkan, tetapi akar masalah atau target belum terukur.",
+              "requires_confirmation": true,
+              "template": "Prioritas telah ditetapkan, tetapi akar masalah atau target belum terukur."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM02-N1B",
+              "label": "Akar masalah belum didukung bukti pendukung atau dialog bersama tim.",
+              "requires_confirmation": true,
+              "template": "Akar masalah belum didukung bukti pendukung atau dialog bersama tim."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM02-N2A",
+              "label": "Prioritas ditautkan ke bukti, dugaan akar masalah yang ditelaah, target dan waktu.",
+              "requires_confirmation": true,
+              "template": "Prioritas ditautkan ke bukti, dugaan akar masalah yang ditelaah, target dan waktu."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM02-N3A",
+              "label": "Prioritas ditinjau ulang dengan data dan koreksi terbukti memperjelas fokus perbaikan.",
+              "requires_confirmation": true,
+              "template": "Prioritas ditinjau ulang dengan data dan koreksi terbukti memperjelas fokus perbaikan."
+            }
+          ],
+          "number": 2,
+          "primary_basis": "R04 Pasal 5 ayat (5)",
+          "question": "Apakah masalah prioritas ditetapkan dari data, refleksi akar masalah dan target terukur?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 5 ayat (5)",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Pasal 8",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R05"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R06"
+            }
+          ],
+          "rubric": {
+            "0": "Masalah prioritas belum ditetapkan berdasarkan hasil telaah.",
+            "1": "Prioritas telah ditetapkan, tetapi akar masalah atau target belum terukur.",
+            "2": "Prioritas ditautkan ke bukti, dugaan akar masalah yang ditelaah, target dan waktu.",
+            "3": "Prioritas ditinjau ulang dengan data dan koreksi terbukti memperjelas fokus perbaikan."
+          },
+          "supporting_basis": "R05 Pasal 8; R06",
+          "theme_id": "T01",
+          "title": "Identifikasi masalah, akar masalah, prioritas serta target mutu"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Selaraskan program, target, kalender kerja dan alokasi anggaran sesuai sumber dana.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Matriks keterkaitan prioritas–program–anggaran serta hasil reviu.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Matriks keterkaitan prioritas–program–anggaran serta hasil reviu.",
+            "suggested_owner": "Kepala, tim perencana dan bendahara",
+            "target_date": null,
+            "verification_measure": "Matriks keterkaitan prioritas–program–anggaran serta hasil reviu."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Gunakan dokumen padanan RA/madrasah dan aturan pendanaan yang berlaku.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM03-E1",
+              "label": "RKM atau rencana menengah"
+            },
+            {
+              "id": "SM03-E2",
+              "label": "RKT"
+            },
+            {
+              "id": "SM03-E3",
+              "label": "RKAM/e-RKAM/padanan"
+            },
+            {
+              "id": "SM03-E4",
+              "label": "matriks prioritas pendanaan"
+            },
+            {
+              "id": "SM03-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM03",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM03-N0A",
+              "label": "Rencana kerja belum tersedia atau belum disusun berdasarkan hasil pemeriksaan.",
+              "requires_confirmation": true,
+              "template": "Rencana kerja belum tersedia atau belum disusun berdasarkan hasil pemeriksaan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM03-N1A",
+              "label": "Rencana ada, tetapi kegiatan atau anggaran belum tertaut ke masalah mutu.",
+              "requires_confirmation": true,
+              "template": "Rencana ada, tetapi kegiatan atau anggaran belum tertaut ke masalah mutu."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM03-N1B",
+              "label": "Keterkaitan target RKT dengan kegiatan RKAM belum jelas.",
+              "requires_confirmation": true,
+              "template": "Keterkaitan target RKT dengan kegiatan RKAM belum jelas."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM03-N2A",
+              "label": "Rencana menengah, tahunan dan anggaran terpaut ke prioritas, target serta sumber dana.",
+              "requires_confirmation": true,
+              "template": "Rencana menengah, tahunan dan anggaran terpaut ke prioritas, target serta sumber dana."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM03-N3A",
+              "label": "Realisasi/hasil program ditinjau; bukti menunjukkan penyesuaian rencana dan alokasi yang lebih tepat.",
+              "requires_confirmation": true,
+              "template": "Realisasi/hasil program ditinjau; bukti menunjukkan penyesuaian rencana dan alokasi yang lebih tepat."
+            }
+          ],
+          "number": 3,
+          "primary_basis": "R04 Pasal 5 ayat (1)–(7), Pasal 13",
+          "question": "Apakah rencana menengah, tahunan dan anggaran saling terkait dengan prioritas mutu?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 5 ayat (1)–(7), Pasal 13",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R13"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R14"
+            }
+          ],
+          "rubric": {
+            "0": "Rencana kerja belum tersedia atau belum disusun berdasarkan hasil pemeriksaan.",
+            "1": "Rencana ada, tetapi kegiatan atau anggaran belum tertaut ke masalah mutu.",
+            "2": "Rencana menengah, tahunan dan anggaran terpaut ke prioritas, target serta sumber dana.",
+            "3": "Realisasi/hasil program ditinjau; bukti menunjukkan penyesuaian rencana dan alokasi yang lebih tepat."
+          },
+          "supporting_basis": "R13; R14",
+          "theme_id": "T01",
+          "title": "Keterkaitan RKM/RKT/RKAM dan kebutuhan mutu"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Dampingi kaji ulang kurikulum, kesesuaian struktur dan penetapan; fokuskan perubahan pada layanan murid.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Dokumen versi terbaru, jejak kajian dan contoh penerapan yang diperiksa.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Dokumen versi terbaru, jejak kajian dan contoh penerapan yang diperiksa.",
+            "suggested_owner": "Kepala dan tim kurikulum",
+            "target_date": null,
+            "verification_measure": "Dokumen versi terbaru, jejak kajian dan contoh penerapan yang diperiksa."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "RA menggunakan kontekstualisasi perkembangan anak; MA Keterampilan/MAK melibatkan mitra relevan; perhatikan ketentuan peralihan.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM04-E1",
+              "label": "Kurikulum madrasah"
+            },
+            {
+              "id": "SM04-E2",
+              "label": "SK penetapan"
+            },
+            {
+              "id": "SM04-E3",
+              "label": "berita acara kaji ulang"
+            },
+            {
+              "id": "SM04-E4",
+              "label": "struktur dan contoh rencana pembelajaran"
+            },
+            {
+              "id": "SM04-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM04",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM04-N0A",
+              "label": "Dari telaah, kurikulum madrasah belum disusun atau ditetapkan.",
+              "requires_confirmation": true,
+              "template": "Dari telaah, kurikulum madrasah belum disusun atau ditetapkan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM04-N1A",
+              "label": "Kurikulum tersedia tetapi kaji ulang, komponen pokok atau kesesuaian jenjang belum lengkap.",
+              "requires_confirmation": true,
+              "template": "Kurikulum tersedia tetapi kaji ulang, komponen pokok atau kesesuaian jenjang belum lengkap."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM04-N1B",
+              "label": "Peninjauan kurikulum belum melibatkan pemangku kepentingan yang relevan.",
+              "requires_confirmation": true,
+              "template": "Peninjauan kurikulum belum melibatkan pemangku kepentingan yang relevan."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM04-N2A",
+              "label": "Kurikulum kontekstual disusun, ditetapkan, ditinjau menjelang tahun ajaran dan dipakai.",
+              "requires_confirmation": true,
+              "template": "Kurikulum kontekstual disusun, ditetapkan, ditinjau menjelang tahun ajaran dan dipakai."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM04-N3A",
+              "label": "Kajian implementasi dan bukti hasil digunakan untuk penyempurnaan kurikulum yang terverifikasi.",
+              "requires_confirmation": true,
+              "template": "Kajian implementasi dan bukti hasil digunakan untuk penyempurnaan kurikulum yang terverifikasi."
+            }
+          ],
+          "number": 4,
+          "primary_basis": "R07 Lampiran II Bab V–VII",
+          "question": "Apakah kurikulum madrasah disusun, dikaji ulang, ditetapkan dan sesuai karakteristik/ketentuan jenjang?",
+          "regulatory_refs": [
+            {
+              "locator": "Lampiran II Bab V–VII",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R07"
+            },
+            {
+              "locator": "Pasal 7,16",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R18"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R20"
+            }
+          ],
+          "rubric": {
+            "0": "Dari telaah, kurikulum madrasah belum disusun atau ditetapkan.",
+            "1": "Kurikulum tersedia tetapi kaji ulang, komponen pokok atau kesesuaian jenjang belum lengkap.",
+            "2": "Kurikulum kontekstual disusun, ditetapkan, ditinjau menjelang tahun ajaran dan dipakai.",
+            "3": "Kajian implementasi dan bukti hasil digunakan untuk penyempurnaan kurikulum yang terverifikasi."
+          },
+          "supporting_basis": "R04 Pasal 7,16; R18; R20",
+          "theme_id": "T02",
+          "title": "Kurikulum madrasah disusun dan ditinjau sesuai ketentuan"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Susun fasilitasi guru dan program realistis, refleksikan penerapan PM serta Panca Cinta.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Contoh praktik terverifikasi, refleksi guru/murid dan bukti perubahan praktik.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Contoh praktik terverifikasi, refleksi guru/murid dan bukti perubahan praktik.",
+            "suggested_owner": "Kepala dan tim kurikulum",
+            "target_date": null,
+            "verification_measure": "Contoh praktik terverifikasi, refleksi guru/murid dan bukti perubahan praktik."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Nilai sistem dukungan kepala, bukan nilai observasi per guru; program pilihan/transisi sesuai kesiapan.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM05-E1",
+              "label": "Program kurikuler"
+            },
+            {
+              "id": "SM05-E2",
+              "label": "jadwal/pendampingan"
+            },
+            {
+              "id": "SM05-E3",
+              "label": "rencana fasilitasi guru"
+            },
+            {
+              "id": "SM05-E4",
+              "label": "contoh praktik"
+            },
+            {
+              "id": "SM05-E5",
+              "label": "refleksi murid/guru agregat"
+            },
+            {
+              "id": "SM05-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM05",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM05-N0A",
+              "label": "Tidak ada fasilitasi atau dukungan yang dilaksanakan setelah ditelaah.",
+              "requires_confirmation": true,
+              "template": "Tidak ada fasilitasi atau dukungan yang dilaksanakan setelah ditelaah."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM05-N1A",
+              "label": "Program atau sosialisasi tersedia, tetapi dukungan penerapan belum konsisten.",
+              "requires_confirmation": true,
+              "template": "Program atau sosialisasi tersedia, tetapi dukungan penerapan belum konsisten."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM05-N1B",
+              "label": "Program KBC belum dikaitkan dengan kegiatan dan pembiasaan yang dijalankan.",
+              "requires_confirmation": true,
+              "template": "Program KBC belum dikaitkan dengan kegiatan dan pembiasaan yang dijalankan."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM05-N2A",
+              "label": "Dukungan waktu, sumber dan pendampingan terlaksana sesuai kebutuhan serta kurikulum.",
+              "requires_confirmation": true,
+              "template": "Dukungan waktu, sumber dan pendampingan terlaksana sesuai kebutuhan serta kurikulum."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM05-N3A",
+              "label": "Bukti penerapan dan refleksi menunjukkan perbaikan praktik pembelajaran/budaya yang dapat ditelusuri.",
+              "requires_confirmation": true,
+              "template": "Bukti penerapan dan refleksi menunjukkan perbaikan praktik pembelajaran/budaya yang dapat ditelusuri."
+            }
+          ],
+          "number": 5,
+          "primary_basis": "R07 Lampiran I; Lampiran II Bab IV–VII",
+          "question": "Apakah kepala madrasah menyediakan dukungan nyata untuk Pembelajaran Mendalam, Panca Cinta dan program kurikuler?",
+          "regulatory_refs": [
+            {
+              "locator": "Lampiran I; Lampiran II Bab IV–VII",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R07"
+            },
+            {
+              "locator": "Pasal 16",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Pasal 3–12",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R08"
+            }
+          ],
+          "rubric": {
+            "0": "Tidak ada fasilitasi atau dukungan yang dilaksanakan setelah ditelaah.",
+            "1": "Program atau sosialisasi tersedia, tetapi dukungan penerapan belum konsisten.",
+            "2": "Dukungan waktu, sumber dan pendampingan terlaksana sesuai kebutuhan serta kurikulum.",
+            "3": "Bukti penerapan dan refleksi menunjukkan perbaikan praktik pembelajaran/budaya yang dapat ditelusuri."
+          },
+          "supporting_basis": "R04 Pasal 16; R08 Pasal 3–12",
+          "theme_id": "T02",
+          "title": "Fasilitasi Pembelajaran Mendalam, KBC dan program kurikuler"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Selenggarakan telaah capaian berkala dan dukung tindak lanjut yang sesuai kebutuhan murid.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Rekap analisis, program dukungan dan pengukuran ulang yang sebanding.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Rekap analisis, program dukungan dan pengukuran ulang yang sebanding.",
+            "suggested_owner": "Kepala dan tim kurikulum",
+            "target_date": null,
+            "verification_measure": "Rekap analisis, program dukungan dan pengukuran ulang yang sebanding."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "RA: asesmen perkembangan sesuai konteks; periksa sistem dukungan, bukan koleksi soal setiap guru.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM06-E1",
+              "label": "Program asesmen"
+            },
+            {
+              "id": "SM06-E2",
+              "label": "rekap capaian agregat"
+            },
+            {
+              "id": "SM06-E3",
+              "label": "forum analisis hasil"
+            },
+            {
+              "id": "SM06-E4",
+              "label": "rencana remedial/pengayaan/dukungan perkembangan"
+            },
+            {
+              "id": "SM06-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM06",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM06-N0A",
+              "label": "Belum ada sistem koordinasi asesmen atau tindak lanjut yang dijalankan.",
+              "requires_confirmation": true,
+              "template": "Belum ada sistem koordinasi asesmen atau tindak lanjut yang dijalankan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM06-N1A",
+              "label": "Asesmen terencana, tetapi analisis hasil atau dukungan tindak lanjut belum rutin.",
+              "requires_confirmation": true,
+              "template": "Asesmen terencana, tetapi analisis hasil atau dukungan tindak lanjut belum rutin."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM06-N1B",
+              "label": "Hasil asesmen dihimpun, tetapi belum dibahas bersama untuk perbaikan.",
+              "requires_confirmation": true,
+              "template": "Hasil asesmen dihimpun, tetapi belum dibahas bersama untuk perbaikan."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM06-N2A",
+              "label": "Asesmen didukung, hasil ditelaah dan tindak lanjut diterapkan sesuai kebutuhan.",
+              "requires_confirmation": true,
+              "template": "Asesmen didukung, hasil ditelaah dan tindak lanjut diterapkan sesuai kebutuhan."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM06-N3A",
+              "label": "Verifikasi menunjukkan hasil asesmen mengubah dukungan belajar dan hasil/praktik dipantau kembali.",
+              "requires_confirmation": true,
+              "template": "Verifikasi menunjukkan hasil asesmen mengubah dukungan belajar dan hasil/praktik dipantau kembali."
+            }
+          ],
+          "number": 6,
+          "primary_basis": "R04 Pasal 7 ayat (4), Pasal 16; R07 Bab IV,VII",
+          "question": "Apakah madrasah menyiapkan sistem asesmen, refleksi dan tindak lanjut hasil untuk memperbaiki layanan belajar?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 7 ayat (4), Pasal 16",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Bab IV,VII",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R07"
+            },
+            {
+              "locator": "Pasal 8,15–19",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R08"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R09"
+            }
+          ],
+          "rubric": {
+            "0": "Belum ada sistem koordinasi asesmen atau tindak lanjut yang dijalankan.",
+            "1": "Asesmen terencana, tetapi analisis hasil atau dukungan tindak lanjut belum rutin.",
+            "2": "Asesmen didukung, hasil ditelaah dan tindak lanjut diterapkan sesuai kebutuhan.",
+            "3": "Verifikasi menunjukkan hasil asesmen mengubah dukungan belajar dan hasil/praktik dipantau kembali."
+          },
+          "supporting_basis": "R08 Pasal 8,15–19; R09",
+          "theme_id": "T02",
+          "title": "Sistem dukungan asesmen serta tindak lanjut hasilnya"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Gunakan baseline capaian yang tepat, identifikasi kebutuhan dan validasi dengan bukti lapangan.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Analisis capaian dan kesenjangan beserta definisi, sumber, tahun dan keputusan.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Analisis capaian dan kesenjangan beserta definisi, sumber, tahun dan keputusan.",
+            "suggested_owner": "Kepala dan tim mutu",
+            "target_date": null,
+            "verification_measure": "Analisis capaian dan kesenjangan beserta definisi, sumber, tahun dan keputusan."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "RA: perkembangan/layanan tanpa TKA. MI–MAK: data hasil belajar relevan; TKA hanya jika tersedia dan sesuai.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM07-E1",
+              "label": "Rekap hasil asesmen/perkembangan"
+            },
+            {
+              "id": "SM07-E2",
+              "label": "Rapor Pendidikan"
+            },
+            {
+              "id": "SM07-E3",
+              "label": "hasil TKA agregat jika ada"
+            },
+            {
+              "id": "SM07-E4",
+              "label": "analisis capaian"
+            },
+            {
+              "id": "SM07-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM07",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM07-N0A",
+              "label": "Belum ada analisis capaian setelah hasil pemeriksaan dikonfirmasi.",
+              "requires_confirmation": true,
+              "template": "Belum ada analisis capaian setelah hasil pemeriksaan dikonfirmasi."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM07-N1A",
+              "label": "Capaian direkap, tetapi analisis kesenjangan atau interpretasi belum memadai.",
+              "requires_confirmation": true,
+              "template": "Capaian direkap, tetapi analisis kesenjangan atau interpretasi belum memadai."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM07-N1B",
+              "label": "Perbandingan data belum menggunakan definisi atau kelompok yang sepadan.",
+              "requires_confirmation": true,
+              "template": "Perbandingan data belum menggunakan definisi atau kelompok yang sepadan."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM07-N2A",
+              "label": "Capaian dianalisis menurut ukuran dan jenjang; kebutuhan layanan diidentifikasi.",
+              "requires_confirmation": true,
+              "template": "Capaian dianalisis menurut ukuran dan jenjang; kebutuhan layanan diidentifikasi."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM07-N3A",
+              "label": "Analisis berkala dengan ukuran sebanding menuntun kebijakan layanan yang hasilnya diperiksa.",
+              "requires_confirmation": true,
+              "template": "Analisis berkala dengan ukuran sebanding menuntun kebijakan layanan yang hasilnya diperiksa."
+            }
+          ],
+          "number": 7,
+          "primary_basis": "R10 Pasal 4–7; R04 Pasal 4 ayat (3)",
+          "question": "Apakah madrasah menganalisis kondisi capaian murid dan kesenjangannya menurut jenjang?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 4–7",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R10"
+            },
+            {
+              "locator": "Pasal 4 ayat (3)",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R06"
+            },
+            {
+              "locator": "Bab VII",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R07"
+            }
+          ],
+          "rubric": {
+            "0": "Belum ada analisis capaian setelah hasil pemeriksaan dikonfirmasi.",
+            "1": "Capaian direkap, tetapi analisis kesenjangan atau interpretasi belum memadai.",
+            "2": "Capaian dianalisis menurut ukuran dan jenjang; kebutuhan layanan diidentifikasi.",
+            "3": "Analisis berkala dengan ukuran sebanding menuntun kebijakan layanan yang hasilnya diperiksa."
+          },
+          "supporting_basis": "R06; R07 Bab VII",
+          "theme_id": "T03",
+          "title": "Analisis capaian hasil belajar/perkembangan sesuai jenjang"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Identifikasi hambatan, prioritaskan dukungan, dan ukur partisipasi/kehadiran sesuai konteks.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Rekap agregat awal–akhir, catatan dukungan serta perubahan akses.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Rekap agregat awal–akhir, catatan dukungan serta perubahan akses.",
+            "suggested_owner": "Kepala dan penanggung jawab layanan murid",
+            "target_date": null,
+            "verification_measure": "Rekap agregat awal–akhir, catatan dukungan serta perubahan akses."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Perhatikan kondisi disabilitas, geografis, usia dan ekonomi; data murid gunakan agregat.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM08-E1",
+              "label": "Rekap kehadiran/partisipasi"
+            },
+            {
+              "id": "SM08-E2",
+              "label": "data rombel"
+            },
+            {
+              "id": "SM08-E3",
+              "label": "pemetaan hambatan"
+            },
+            {
+              "id": "SM08-E4",
+              "label": "program dukungan akses inklusif"
+            },
+            {
+              "id": "SM08-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM08",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM08-N0A",
+              "label": "Hambatan akses/kehadiran belum dipantau setelah pemeriksaan.",
+              "requires_confirmation": true,
+              "template": "Hambatan akses/kehadiran belum dipantau setelah pemeriksaan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM08-N1A",
+              "label": "Data tersedia tetapi hambatan atau tindak lanjut pemerataan belum jelas.",
+              "requires_confirmation": true,
+              "template": "Data tersedia tetapi hambatan atau tindak lanjut pemerataan belum jelas."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM08-N1B",
+              "label": "Data kehadiran tersedia tanpa penelaahan pola ketidakhadiran.",
+              "requires_confirmation": true,
+              "template": "Data kehadiran tersedia tanpa penelaahan pola ketidakhadiran."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM08-N2A",
+              "label": "Hambatan dipetakan, dukungan sesuai kebutuhan dijalankan dan partisipasi dipantau.",
+              "requires_confirmation": true,
+              "template": "Hambatan dipetakan, dukungan sesuai kebutuhan dijalankan dan partisipasi dipantau."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM08-N3A",
+              "label": "Bukti komparabel menunjukkan hambatan akses berkurang atau partisipasi membaik.",
+              "requires_confirmation": true,
+              "template": "Bukti komparabel menunjukkan hambatan akses berkurang atau partisipasi membaik."
+            }
+          ],
+          "number": 8,
+          "primary_basis": "R04 Pasal 8–9,16,24",
+          "question": "Apakah madrasah memantau dan mengatasi hambatan akses, partisipasi dan kehadiran?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 8–9,16,24",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Dimensi B",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R06"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R12"
+            }
+          ],
+          "rubric": {
+            "0": "Hambatan akses/kehadiran belum dipantau setelah pemeriksaan.",
+            "1": "Data tersedia tetapi hambatan atau tindak lanjut pemerataan belum jelas.",
+            "2": "Hambatan dipetakan, dukungan sesuai kebutuhan dijalankan dan partisipasi dipantau.",
+            "3": "Bukti komparabel menunjukkan hambatan akses berkurang atau partisipasi membaik."
+          },
+          "supporting_basis": "R06 Dimensi B; R12",
+          "theme_id": "T03",
+          "title": "Akses, partisipasi, kehadiran dan pemerataan layanan"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Tetapkan tindakan, sasaran, indikator keberhasilan dan jadwal pengukuran ulang.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Rekap progres, baseline, target, capaian aktual dan refleksi.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Rekap progres, baseline, target, capaian aktual dan refleksi.",
+            "suggested_owner": "Kepala, tim mutu dan pengawas pendamping",
+            "target_date": null,
+            "verification_measure": "Rekap progres, baseline, target, capaian aktual dan refleksi."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Intervensi tidak harus seragam atau menggunakan TKA; kolaborasi pengawas sesuai jenjang.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM09-E1",
+              "label": "Rencana intervensi"
+            },
+            {
+              "id": "SM09-E2",
+              "label": "target"
+            },
+            {
+              "id": "SM09-E3",
+              "label": "daftar kegiatan agregat"
+            },
+            {
+              "id": "SM09-E4",
+              "label": "hasil monitoring"
+            },
+            {
+              "id": "SM09-E5",
+              "label": "evaluasi"
+            },
+            {
+              "id": "SM09-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM09",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM09-N0A",
+              "label": "Kebutuhan yang teridentifikasi belum ditindaklanjuti dengan intervensi.",
+              "requires_confirmation": true,
+              "template": "Kebutuhan yang teridentifikasi belum ditindaklanjuti dengan intervensi."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM09-N1A",
+              "label": "Intervensi dimulai tetapi ukuran keberhasilan atau pemantauannya belum jelas.",
+              "requires_confirmation": true,
+              "template": "Intervensi dimulai tetapi ukuran keberhasilan atau pemantauannya belum jelas."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM09-N1B",
+              "label": "Program berjalan tetapi belum memiliki baseline atau jadwal evaluasi.",
+              "requires_confirmation": true,
+              "template": "Program berjalan tetapi belum memiliki baseline atau jadwal evaluasi."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM09-N2A",
+              "label": "Intervensi berdasarkan kebutuhan dilaksanakan; target, PIC dan monitoring tersedia.",
+              "requires_confirmation": true,
+              "template": "Intervensi berdasarkan kebutuhan dilaksanakan; target, PIC dan monitoring tersedia."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM09-N3A",
+              "label": "Hasil dibandingkan dengan kondisi awal yang sepadan; perbaikan praktik atau hasil layanan terverifikasi.",
+              "requires_confirmation": true,
+              "template": "Hasil dibandingkan dengan kondisi awal yang sepadan; perbaikan praktik atau hasil layanan terverifikasi."
+            }
+          ],
+          "number": 9,
+          "primary_basis": "R04 Pasal 5 ayat (5),14,22",
+          "question": "Apakah program intervensi belajar/layanan murid mengacu pada hasil analisis dan dipantau?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 5 ayat (5),14,22",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R06"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R05"
+            },
+            {
+              "locator": "Bab VII",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R07"
+            }
+          ],
+          "rubric": {
+            "0": "Kebutuhan yang teridentifikasi belum ditindaklanjuti dengan intervensi.",
+            "1": "Intervensi dimulai tetapi ukuran keberhasilan atau pemantauannya belum jelas.",
+            "2": "Intervensi berdasarkan kebutuhan dilaksanakan; target, PIC dan monitoring tersedia.",
+            "3": "Hasil dibandingkan dengan kondisi awal yang sepadan; perbaikan praktik atau hasil layanan terverifikasi."
+          },
+          "supporting_basis": "R06; R05; R07 Bab VII",
+          "theme_id": "T03",
+          "title": "Intervensi perbaikan berdasarkan hasil dan pemantauan"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Perbarui peta GTK dan tindak lanjuti kesenjangan melalui kewenangan yang tepat.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Peta kebutuhan–ketersediaan, penugasan dan indikator layanan sebelum/sesudah.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Peta kebutuhan–ketersediaan, penugasan dan indikator layanan sebelum/sesudah.",
+            "suggested_owner": "Kepala dan tim pengelola GTK",
+            "target_date": null,
+            "verification_measure": "Peta kebutuhan–ketersediaan, penugasan dan indikator layanan sebelum/sesudah."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Sesuaikan jenjang, status, program serta kewenangan penugasan; tidak menyimpulkan linieritas otomatis.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM10-E1",
+              "label": "Peta GTK/rombel"
+            },
+            {
+              "id": "SM10-E2",
+              "label": "analisis kebutuhan"
+            },
+            {
+              "id": "SM10-E3",
+              "label": "pembagian tugas"
+            },
+            {
+              "id": "SM10-E4",
+              "label": "jadwal"
+            },
+            {
+              "id": "SM10-E5",
+              "label": "bukti kewenangan penugasan"
+            },
+            {
+              "id": "SM10-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM10",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM10-N0A",
+              "label": "Pemetaan kebutuhan dan pembagian tugas belum dilakukan.",
+              "requires_confirmation": true,
+              "template": "Pemetaan kebutuhan dan pembagian tugas belum dilakukan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM10-N1A",
+              "label": "Peta atau tugas tersedia, tetapi kesenjangan kebutuhan belum dianalisis.",
+              "requires_confirmation": true,
+              "template": "Peta atau tugas tersedia, tetapi kesenjangan kebutuhan belum dianalisis."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM10-N1B",
+              "label": "Pembagian tugas ada tetapi belum selaras dengan peta kebutuhan.",
+              "requires_confirmation": true,
+              "template": "Pembagian tugas ada tetapi belum selaras dengan peta kebutuhan."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM10-N2A",
+              "label": "Kebutuhan, distribusi dan tugas dianalisis sesuai konteks; kesenjangan ditindaklanjuti.",
+              "requires_confirmation": true,
+              "template": "Kebutuhan, distribusi dan tugas dianalisis sesuai konteks; kesenjangan ditindaklanjuti."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM10-N3A",
+              "label": "Reviu penugasan menunjukkan layanan lebih sesuai kebutuhan dan didukung bukti perubahan.",
+              "requires_confirmation": true,
+              "template": "Reviu penugasan menunjukkan layanan lebih sesuai kebutuhan dan didukung bukti perubahan."
+            }
+          ],
+          "number": 10,
+          "primary_basis": "R04 Pasal 11 dan 18",
+          "question": "Apakah kebutuhan, pembagian tugas dan pemanfaatan GTK sesuai kebutuhan layanan dan ketentuan?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 11 dan 18",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R11"
+            }
+          ],
+          "rubric": {
+            "0": "Pemetaan kebutuhan dan pembagian tugas belum dilakukan.",
+            "1": "Peta atau tugas tersedia, tetapi kesenjangan kebutuhan belum dianalisis.",
+            "2": "Kebutuhan, distribusi dan tugas dianalisis sesuai konteks; kesenjangan ditindaklanjuti.",
+            "3": "Reviu penugasan menunjukkan layanan lebih sesuai kebutuhan dan didukung bukti perubahan."
+          },
+          "supporting_basis": "R11",
+          "theme_id": "T04",
+          "title": "Pemetaan kebutuhan, distribusi dan penugasan GTK"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Susun PKB berbasis kebutuhan; rancang kolaborasi dan refleksi penerapan.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Matriks kebutuhan–program dan bukti evaluasi kapasitas/praktik.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Matriks kebutuhan–program dan bukti evaluasi kapasitas/praktik.",
+            "suggested_owner": "Kepala dan koordinator PKB",
+            "target_date": null,
+            "verification_measure": "Matriks kebutuhan–program dan bukti evaluasi kapasitas/praktik."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "PKB dapat berbentuk komunitas belajar, coaching, MGMP/KKG, sesuai konteks dan sumber daya.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM11-E1",
+              "label": "Analisis kebutuhan GTK"
+            },
+            {
+              "id": "SM11-E2",
+              "label": "rencana PKB"
+            },
+            {
+              "id": "SM11-E3",
+              "label": "agenda komunitas"
+            },
+            {
+              "id": "SM11-E4",
+              "label": "hasil kegiatan"
+            },
+            {
+              "id": "SM11-E5",
+              "label": "contoh penerapan"
+            },
+            {
+              "id": "SM11-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM11",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM11-N0A",
+              "label": "Belum ada program pengembangan kompetensi yang dijalankan.",
+              "requires_confirmation": true,
+              "template": "Belum ada program pengembangan kompetensi yang dijalankan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM11-N1A",
+              "label": "Kegiatan dilakukan, tetapi kebutuhan dan rencana penguatan belum jelas.",
+              "requires_confirmation": true,
+              "template": "Kegiatan dilakukan, tetapi kebutuhan dan rencana penguatan belum jelas."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM11-N1B",
+              "label": "Kegiatan cenderung insidental dan belum ditautkan ke kebutuhan GTK.",
+              "requires_confirmation": true,
+              "template": "Kegiatan cenderung insidental dan belum ditautkan ke kebutuhan GTK."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM11-N2A",
+              "label": "Program berbasis kebutuhan terlaksana dengan peserta, tujuan, waktu dan umpan balik.",
+              "requires_confirmation": true,
+              "template": "Program berbasis kebutuhan terlaksana dengan peserta, tujuan, waktu dan umpan balik."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM11-N3A",
+              "label": "Program disempurnakan berdasarkan evaluasi; bukti menunjukkan peningkatan kapasitas/praktik.",
+              "requires_confirmation": true,
+              "template": "Program disempurnakan berdasarkan evaluasi; bukti menunjukkan peningkatan kapasitas/praktik."
+            }
+          ],
+          "number": 11,
+          "primary_basis": "R04 Pasal 11 ayat (1),18",
+          "question": "Apakah program pengembangan kompetensi GTK didasarkan kebutuhan dan berjalan?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 11 ayat (1),18",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R11"
+            },
+            {
+              "locator": "Pasal 15–19",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R08"
+            }
+          ],
+          "rubric": {
+            "0": "Belum ada program pengembangan kompetensi yang dijalankan.",
+            "1": "Kegiatan dilakukan, tetapi kebutuhan dan rencana penguatan belum jelas.",
+            "2": "Program berbasis kebutuhan terlaksana dengan peserta, tujuan, waktu dan umpan balik.",
+            "3": "Program disempurnakan berdasarkan evaluasi; bukti menunjukkan peningkatan kapasitas/praktik."
+          },
+          "supporting_basis": "R11; R08 Pasal 15–19",
+          "theme_id": "T04",
+          "title": "Program PKB/komunitas belajar sesuai kebutuhan"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Dampingi penerapan hasil PKB melalui refleksi praktik dan pengamatan kembali.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Contoh sebelum–sesudah, umpan balik serta tindak lanjut praktik.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Contoh sebelum–sesudah, umpan balik serta tindak lanjut praktik.",
+            "suggested_owner": "Kepala dan koordinator PKB",
+            "target_date": null,
+            "verification_measure": "Contoh sebelum–sesudah, umpan balik serta tindak lanjut praktik."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Tidak cukup sertifikat hadir; telusuri contoh perubahan praktik secara proporsional.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM12-E1",
+              "label": "Produk hasil PKB"
+            },
+            {
+              "id": "SM12-E2",
+              "label": "contoh praktik"
+            },
+            {
+              "id": "SM12-E3",
+              "label": "refleksi"
+            },
+            {
+              "id": "SM12-E4",
+              "label": "umpan balik kepala"
+            },
+            {
+              "id": "SM12-E5",
+              "label": "hasil monitoring"
+            },
+            {
+              "id": "SM12-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM12",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM12-N0A",
+              "label": "Hasil pengembangan kompetensi belum ditindaklanjuti dalam praktik.",
+              "requires_confirmation": true,
+              "template": "Hasil pengembangan kompetensi belum ditindaklanjuti dalam praktik."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM12-N1A",
+              "label": "Ada upaya penerapan, tetapi belum dipantau atau belum konsisten.",
+              "requires_confirmation": true,
+              "template": "Ada upaya penerapan, tetapi belum dipantau atau belum konsisten."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM12-N1B",
+              "label": "Sertifikat kegiatan tersedia, tetapi bukti penerapan belum terlihat.",
+              "requires_confirmation": true,
+              "template": "Sertifikat kegiatan tersedia, tetapi bukti penerapan belum terlihat."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM12-N2A",
+              "label": "Contoh praktik baru terverifikasi dan diberi umpan balik/tindak lanjut.",
+              "requires_confirmation": true,
+              "template": "Contoh praktik baru terverifikasi dan diberi umpan balik/tindak lanjut."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM12-N3A",
+              "label": "Penerapan berkelanjutan dan bukti menunjukkan praktik kerja atau layanan membaik.",
+              "requires_confirmation": true,
+              "template": "Penerapan berkelanjutan dan bukti menunjukkan praktik kerja atau layanan membaik."
+            }
+          ],
+          "number": 12,
+          "primary_basis": "R04 Pasal 18,23 ayat (2) huruf b",
+          "question": "Apakah hasil pengembangan kompetensi diterapkan dan dipantau dalam praktik kerja GTK?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 18,23 ayat (2) huruf b",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Pasal 15–19",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R08"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R11"
+            }
+          ],
+          "rubric": {
+            "0": "Hasil pengembangan kompetensi belum ditindaklanjuti dalam praktik.",
+            "1": "Ada upaya penerapan, tetapi belum dipantau atau belum konsisten.",
+            "2": "Contoh praktik baru terverifikasi dan diberi umpan balik/tindak lanjut.",
+            "3": "Penerapan berkelanjutan dan bukti menunjukkan praktik kerja atau layanan membaik."
+          },
+          "supporting_basis": "R08 Pasal 15–19; R11",
+          "theme_id": "T04",
+          "title": "Bukti penerapan dan tindak lanjut pengembangan kompetensi"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Cek sarana penting, catat risiko dan susun prioritas pemenuhan menurut konteks.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Daftar kondisi, risiko, tindakan dan hasil pemeriksaan ulang.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Daftar kondisi, risiko, tindakan dan hasil pemeriksaan ulang.",
+            "suggested_owner": "Kepala dan penanggung jawab sarpras",
+            "target_date": null,
+            "verification_measure": "Daftar kondisi, risiko, tindakan dan hasil pemeriksaan ulang."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Utamakan keselamatan; RA, MI, MTs, MA, MAK memiliki kebutuhan berbeda; MAK sesuai keahlian.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM13-E1",
+              "label": "Inventaris"
+            },
+            {
+              "id": "SM13-E2",
+              "label": "hasil cek fisik"
+            },
+            {
+              "id": "SM13-E3",
+              "label": "analisis kebutuhan"
+            },
+            {
+              "id": "SM13-E4",
+              "label": "foto seperlunya"
+            },
+            {
+              "id": "SM13-E5",
+              "label": "rencana pemenuhan"
+            },
+            {
+              "id": "SM13-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM13",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM13-N0A",
+              "label": "Inventaris/kondisi sarana belum dipetakan berdasarkan pemeriksaan.",
+              "requires_confirmation": true,
+              "template": "Inventaris/kondisi sarana belum dipetakan berdasarkan pemeriksaan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM13-N1A",
+              "label": "Inventaris tersedia, tetapi kondisi atau kesenjangan layanan belum ditelaah.",
+              "requires_confirmation": true,
+              "template": "Inventaris tersedia, tetapi kondisi atau kesenjangan layanan belum ditelaah."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM13-N1B",
+              "label": "Inventaris belum memuat kondisi dan prioritas perbaikan.",
+              "requires_confirmation": true,
+              "template": "Inventaris belum memuat kondisi dan prioritas perbaikan."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM13-N2A",
+              "label": "Ketersediaan, kondisi dan kebutuhan dipetakan; risiko dan prioritas pemenuhan jelas.",
+              "requires_confirmation": true,
+              "template": "Ketersediaan, kondisi dan kebutuhan dipetakan; risiko dan prioritas pemenuhan jelas."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM13-N3A",
+              "label": "Pembaruan pemetaan dan tindak lanjut terverifikasi memperbaiki kelayakan atau ketersediaan.",
+              "requires_confirmation": true,
+              "template": "Pembaruan pemetaan dan tindak lanjut terverifikasi memperbaiki kelayakan atau ketersediaan."
+            }
+          ],
+          "number": 13,
+          "primary_basis": "R04 Pasal 12,19",
+          "question": "Apakah madrasah memetakan ketersediaan, kondisi dan kebutuhan sarana-prasarana sesuai layanan?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 12,19",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R12"
+            }
+          ],
+          "rubric": {
+            "0": "Inventaris/kondisi sarana belum dipetakan berdasarkan pemeriksaan.",
+            "1": "Inventaris tersedia, tetapi kondisi atau kesenjangan layanan belum ditelaah.",
+            "2": "Ketersediaan, kondisi dan kebutuhan dipetakan; risiko dan prioritas pemenuhan jelas.",
+            "3": "Pembaruan pemetaan dan tindak lanjut terverifikasi memperbaiki kelayakan atau ketersediaan."
+          },
+          "supporting_basis": "R12",
+          "theme_id": "T05",
+          "title": "Pendataan dan kelayakan sarana-prasarana"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Susun perawatan dan pengaturan akses berdasarkan risiko serta kebutuhan layanan.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Log realisasi, hasil cek kondisi/akses dan bukti pengurangan gangguan.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Log realisasi, hasil cek kondisi/akses dan bukti pengurangan gangguan.",
+            "suggested_owner": "Kepala dan penanggung jawab sarpras",
+            "target_date": null,
+            "verification_measure": "Log realisasi, hasil cek kondisi/akses dan bukti pengurangan gangguan."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Akomodasi layak sesuai kebutuhan, tidak mensyaratkan fasilitas mewah atau satu desain fisik.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM14-E1",
+              "label": "Jadwal pemeliharaan"
+            },
+            {
+              "id": "SM14-E2",
+              "label": "log penggunaan"
+            },
+            {
+              "id": "SM14-E3",
+              "label": "cek aksesibilitas"
+            },
+            {
+              "id": "SM14-E4",
+              "label": "laporan perbaikan"
+            },
+            {
+              "id": "SM14-E5",
+              "label": "observasi"
+            },
+            {
+              "id": "SM14-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM14",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM14-N0A",
+              "label": "Pemeliharaan/pemanfaatan belum dikelola dan hambatan belum ditindaklanjuti.",
+              "requires_confirmation": true,
+              "template": "Pemeliharaan/pemanfaatan belum dikelola dan hambatan belum ditindaklanjuti."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM14-N1A",
+              "label": "Pemeliharaan atau penggunaan berjalan sebagian; hambatan akses belum ditangani.",
+              "requires_confirmation": true,
+              "template": "Pemeliharaan atau penggunaan berjalan sebagian; hambatan akses belum ditangani."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM14-N1B",
+              "label": "Jadwal perawatan tersedia tetapi realisasi atau akses belum terpantau.",
+              "requires_confirmation": true,
+              "template": "Jadwal perawatan tersedia tetapi realisasi atau akses belum terpantau."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM14-N2A",
+              "label": "Penggunaan dan pemeliharaan terkelola; hambatan yang teridentifikasi ditangani.",
+              "requires_confirmation": true,
+              "template": "Penggunaan dan pemeliharaan terkelola; hambatan yang teridentifikasi ditangani."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM14-N3A",
+              "label": "Bukti menunjukkan peningkatan fungsi, akses atau pengurangan gangguan sarana dari kondisi awal.",
+              "requires_confirmation": true,
+              "template": "Bukti menunjukkan peningkatan fungsi, akses atau pengurangan gangguan sarana dari kondisi awal."
+            }
+          ],
+          "number": 14,
+          "primary_basis": "R04 Pasal 19,23 ayat (2) huruf c",
+          "question": "Apakah sarana dipelihara, dimanfaatkan secara layak dan aksesibel sesuai kebutuhan murid?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 19,23 ayat (2) huruf c",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R12"
+            }
+          ],
+          "rubric": {
+            "0": "Pemeliharaan/pemanfaatan belum dikelola dan hambatan belum ditindaklanjuti.",
+            "1": "Pemeliharaan atau penggunaan berjalan sebagian; hambatan akses belum ditangani.",
+            "2": "Penggunaan dan pemeliharaan terkelola; hambatan yang teridentifikasi ditangani.",
+            "3": "Bukti menunjukkan peningkatan fungsi, akses atau pengurangan gangguan sarana dari kondisi awal."
+          },
+          "supporting_basis": "R12",
+          "theme_id": "T05",
+          "title": "Pemeliharaan, pemanfaatan dan aksesibilitas"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Perkuat pencegahan, akses pelaporan aman, prosedur rujukan dan perlindungan sesuai kewenangan.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Bukti uji kesiapan prosedur, sosialisasi serta tindak lanjut risiko secara anonim.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Bukti uji kesiapan prosedur, sosialisasi serta tindak lanjut risiko secara anonim.",
+            "suggested_owner": "Kepala dan petugas berwenang",
+            "target_date": null,
+            "verification_measure": "Bukti uji kesiapan prosedur, sosialisasi serta tindak lanjut risiko secara anonim."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Periksa sistem dan respons tanpa merekam identitas korban; risiko mendesak dirujuk segera. Nihil laporan bukan bukti aman.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM15-E1",
+              "label": "Kebijakan dan kanal pelaporan"
+            },
+            {
+              "id": "SM15-E2",
+              "label": "bukti sosialisasi"
+            },
+            {
+              "id": "SM15-E3",
+              "label": "prosedur rujukan"
+            },
+            {
+              "id": "SM15-E4",
+              "label": "observasi lingkungan"
+            },
+            {
+              "id": "SM15-E5",
+              "label": "rekap anonim"
+            },
+            {
+              "id": "SM15-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM15",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM15-N0A",
+              "label": "Mekanisme keselamatan/pencegahan dan respons belum tersedia setelah telaah.",
+              "requires_confirmation": true,
+              "template": "Mekanisme keselamatan/pencegahan dan respons belum tersedia setelah telaah."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM15-N1A",
+              "label": "Mekanisme ada tetapi pemberitahuan, akses atau kesiapan respons belum memadai.",
+              "requires_confirmation": true,
+              "template": "Mekanisme ada tetapi pemberitahuan, akses atau kesiapan respons belum memadai."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM15-N1B",
+              "label": "Warga madrasah belum memahami kanal pelaporan atau prosedur rujukan.",
+              "requires_confirmation": true,
+              "template": "Warga madrasah belum memahami kanal pelaporan atau prosedur rujukan."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM15-N2A",
+              "label": "Pencegahan, kanal aman dan penanganan/rujukan sesuai prosedur diterapkan dan dapat diperiksa.",
+              "requires_confirmation": true,
+              "template": "Pencegahan, kanal aman dan penanganan/rujukan sesuai prosedur diterapkan dan dapat diperiksa."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM15-N3A",
+              "label": "Evaluasi terverifikasi menunjukkan kanal/layanan lebih dapat diakses dan risiko ditangani; kerahasiaan dijaga.",
+              "requires_confirmation": true,
+              "template": "Evaluasi terverifikasi menunjukkan kanal/layanan lebih dapat diakses dan risiko ditangani; kerahasiaan dijaga."
+            }
+          ],
+          "number": 15,
+          "primary_basis": "R04 Pasal 16,24; R16 ketentuan pencegahan dan penanganan",
+          "question": "Apakah madrasah membangun lingkungan aman, sehat, inklusif dan menerapkan mekanisme pelaporan/penanganan?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 16,24",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "ketentuan pencegahan dan penanganan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R16"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R08"
+            },
+            {
+              "locator": "Lampiran I",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R07"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R17"
+            }
+          ],
+          "rubric": {
+            "0": "Mekanisme keselamatan/pencegahan dan respons belum tersedia setelah telaah.",
+            "1": "Mekanisme ada tetapi pemberitahuan, akses atau kesiapan respons belum memadai.",
+            "2": "Pencegahan, kanal aman dan penanganan/rujukan sesuai prosedur diterapkan dan dapat diperiksa.",
+            "3": "Evaluasi terverifikasi menunjukkan kanal/layanan lebih dapat diakses dan risiko ditangani; kerahasiaan dijaga."
+          },
+          "supporting_basis": "R08; R07 Lampiran I; R17",
+          "theme_id": "T05",
+          "title": "Budaya aman, sehat, inklusif dan mekanisme penanganan masalah"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Tautkan kegiatan dan target ke anggaran sesuai sumber serta pembatasan periode berlaku.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Matriks program–target–sumber–alokasi dan catatan reviu.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Matriks program–target–sumber–alokasi dan catatan reviu.",
+            "suggested_owner": "Kepala dan bendahara",
+            "target_date": null,
+            "verification_measure": "Matriks program–target–sumber–alokasi dan catatan reviu."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "BOP RA/BOS hanya jika menerima; negeri/swasta dan sumber lain mengikuti ketentuan masing-masing.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM16-E1",
+              "label": "RKAM/padanan"
+            },
+            {
+              "id": "SM16-E2",
+              "label": "RKT"
+            },
+            {
+              "id": "SM16-E3",
+              "label": "rencana sumber dana"
+            },
+            {
+              "id": "SM16-E4",
+              "label": "prioritas kegiatan"
+            },
+            {
+              "id": "SM16-E5",
+              "label": "catatan pembahasan"
+            },
+            {
+              "id": "SM16-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM16",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM16-N0A",
+              "label": "Rencana anggaran belum tersedia atau belum ditautkan ke kegiatan.",
+              "requires_confirmation": true,
+              "template": "Rencana anggaran belum tersedia atau belum ditautkan ke kegiatan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM16-N1A",
+              "label": "Rencana tersedia tetapi prioritas mutu atau klasifikasi sumber dana belum jelas.",
+              "requires_confirmation": true,
+              "template": "Rencana tersedia tetapi prioritas mutu atau klasifikasi sumber dana belum jelas."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM16-N1B",
+              "label": "Target program belum memiliki alokasi atau sumber pendanaan yang jelas.",
+              "requires_confirmation": true,
+              "template": "Target program belum memiliki alokasi atau sumber pendanaan yang jelas."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM16-N2A",
+              "label": "Anggaran selaras dengan RKT, prioritas, sumber dan ketentuan yang relevan.",
+              "requires_confirmation": true,
+              "template": "Anggaran selaras dengan RKT, prioritas, sumber dan ketentuan yang relevan."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM16-N3A",
+              "label": "Reviu realisasi dan target menunjukkan alokasi disempurnakan secara terukur untuk layanan.",
+              "requires_confirmation": true,
+              "template": "Reviu realisasi dan target menunjukkan alokasi disempurnakan secara terukur untuk layanan."
+            }
+          ],
+          "number": 16,
+          "primary_basis": "R04 Pasal 5 ayat (6),13,20",
+          "question": "Apakah anggaran direncanakan berdasarkan prioritas mutu dan sumber dana yang tepat?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 5 ayat (6),13,20",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R13"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R14"
+            }
+          ],
+          "rubric": {
+            "0": "Rencana anggaran belum tersedia atau belum ditautkan ke kegiatan.",
+            "1": "Rencana tersedia tetapi prioritas mutu atau klasifikasi sumber dana belum jelas.",
+            "2": "Anggaran selaras dengan RKT, prioritas, sumber dan ketentuan yang relevan.",
+            "3": "Reviu realisasi dan target menunjukkan alokasi disempurnakan secara terukur untuk layanan."
+          },
+          "supporting_basis": "R13; R14",
+          "theme_id": "T06",
+          "title": "Perencanaan anggaran sesuai prioritas"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Rekonsiliasi realisasi dengan rencana dan bukti; konfirmasi kesesuaian juknis yang berlaku.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Hasil telaah sampel, selisih yang ditangani dan bukti pemeriksaan ulang.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Hasil telaah sampel, selisih yang ditangani dan bukti pemeriksaan ulang.",
+            "suggested_owner": "Kepala dan bendahara",
+            "target_date": null,
+            "verification_measure": "Hasil telaah sampel, selisih yang ditangani dan bukti pemeriksaan ulang."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Tidak menetapkan kepatuhan hukum dari sampel saja; cek juknis tahun/sumber dana dan perubahan. Rujuk dugaan serius sesuai kewenangan.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM17-E1",
+              "label": "Buku kas umum/padanan"
+            },
+            {
+              "id": "SM17-E2",
+              "label": "laporan realisasi"
+            },
+            {
+              "id": "SM17-E3",
+              "label": "sampel bukti transaksi"
+            },
+            {
+              "id": "SM17-E4",
+              "label": "dokumen persetujuan/revisi"
+            },
+            {
+              "id": "SM17-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM17",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM17-N0A",
+              "label": "Pemeriksaan mengonfirmasi bahwa pencatatan atau bukti penggunaan yang semestinya dibuat belum dikelola.",
+              "requires_confirmation": true,
+              "template": "Pemeriksaan mengonfirmasi bahwa pencatatan atau bukti penggunaan yang semestinya dibuat belum dikelola."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM17-N1A",
+              "label": "Realisasi tercatat tetapi sebagian bukti belum tertib, berdasarkan kekurangan yang terkonfirmasi.",
+              "requires_confirmation": true,
+              "template": "Realisasi tercatat tetapi sebagian bukti belum tertib, berdasarkan kekurangan yang terkonfirmasi."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM17-N1B",
+              "label": "Sebagian dokumen transaksi atau bukti revisi belum dapat ditelusuri.",
+              "requires_confirmation": true,
+              "template": "Sebagian dokumen transaksi atau bukti revisi belum dapat ditelusuri."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM17-N2A",
+              "label": "Sampel realisasi, bukti dan revisi yang sah dapat ditelusuri pada ketentuan sumber/periode.",
+              "requires_confirmation": true,
+              "template": "Sampel realisasi, bukti dan revisi yang sah dapat ditelusuri pada ketentuan sumber/periode."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM17-N3A",
+              "label": "Rekonsiliasi dan tindak lanjut terverifikasi mengurangi ketidaksesuaian atau meningkatkan ketertiban.",
+              "requires_confirmation": true,
+              "template": "Rekonsiliasi dan tindak lanjut terverifikasi mengurangi ketidaksesuaian atau meningkatkan ketertiban."
+            }
+          ],
+          "number": 17,
+          "primary_basis": "R04 Pasal 20,23 ayat (2) huruf d",
+          "question": "Apakah pengeluaran dan realisasi anggaran didukung bukti, sesuai rencana serta ketentuan sumber dana?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 20,23 ayat (2) huruf d",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R13"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R14"
+            }
+          ],
+          "rubric": {
+            "0": "Pemeriksaan mengonfirmasi bahwa pencatatan atau bukti penggunaan yang semestinya dibuat belum dikelola.",
+            "1": "Realisasi tercatat tetapi sebagian bukti belum tertib, berdasarkan kekurangan yang terkonfirmasi.",
+            "2": "Sampel realisasi, bukti dan revisi yang sah dapat ditelusuri pada ketentuan sumber/periode.",
+            "3": "Rekonsiliasi dan tindak lanjut terverifikasi mengurangi ketidaksesuaian atau meningkatkan ketertiban."
+          },
+          "supporting_basis": "R13; R14",
+          "theme_id": "T06",
+          "title": "Pelaksanaan dan penggunaan dana sesuai ketentuan yang berlaku"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Lengkapi pelaporan dan mekanisme transparansi yang wajar; buat daftar tindak lanjut temuan.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Bukti pelaporan, reviu dan status penyelesaian dengan verifikasi.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Bukti pelaporan, reviu dan status penyelesaian dengan verifikasi.",
+            "suggested_owner": "Kepala dan bendahara",
+            "target_date": null,
+            "verification_measure": "Bukti pelaporan, reviu dan status penyelesaian dengan verifikasi."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Akses laporan sesuai kewenangan, lindungi data pribadi; jangan publikasi dokumen sensitif.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM18-E1",
+              "label": "Laporan pertanggungjawaban"
+            },
+            {
+              "id": "SM18-E2",
+              "label": "bukti penyampaian"
+            },
+            {
+              "id": "SM18-E3",
+              "label": "informasi ringkas publik"
+            },
+            {
+              "id": "SM18-E4",
+              "label": "hasil reviu/tindak lanjut"
+            },
+            {
+              "id": "SM18-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM18",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM18-N0A",
+              "label": "Pelaporan/pertanggungjawaban belum dilaksanakan berdasarkan pemeriksaan.",
+              "requires_confirmation": true,
+              "template": "Pelaporan/pertanggungjawaban belum dilaksanakan berdasarkan pemeriksaan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM18-N1A",
+              "label": "Laporan tersedia, tetapi penyampaian, transparansi atau tindak lanjut belum lengkap.",
+              "requires_confirmation": true,
+              "template": "Laporan tersedia, tetapi penyampaian, transparansi atau tindak lanjut belum lengkap."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM18-N1B",
+              "label": "Informasi laporan belum disampaikan melalui mekanisme yang sesuai.",
+              "requires_confirmation": true,
+              "template": "Informasi laporan belum disampaikan melalui mekanisme yang sesuai."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM18-N2A",
+              "label": "Laporan dan pertanggungjawaban dapat ditelusuri, disampaikan sesuai kewenangan dan temuan ditangani.",
+              "requires_confirmation": true,
+              "template": "Laporan dan pertanggungjawaban dapat ditelusuri, disampaikan sesuai kewenangan dan temuan ditangani."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM18-N3A",
+              "label": "Pemeriksaan ulang menunjukkan ketertiban pelaporan dan penyelesaian temuan membaik.",
+              "requires_confirmation": true,
+              "template": "Pemeriksaan ulang menunjukkan ketertiban pelaporan dan penyelesaian temuan membaik."
+            }
+          ],
+          "number": 18,
+          "primary_basis": "R04 Pasal 21–24",
+          "question": "Apakah madrasah melaporkan dan mempertanggungjawabkan penggunaan dana serta menindaklanjuti temuan?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 21–24",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R13"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R14"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R15"
+            }
+          ],
+          "rubric": {
+            "0": "Pelaporan/pertanggungjawaban belum dilaksanakan berdasarkan pemeriksaan.",
+            "1": "Laporan tersedia, tetapi penyampaian, transparansi atau tindak lanjut belum lengkap.",
+            "2": "Laporan dan pertanggungjawaban dapat ditelusuri, disampaikan sesuai kewenangan dan temuan ditangani.",
+            "3": "Pemeriksaan ulang menunjukkan ketertiban pelaporan dan penyelesaian temuan membaik."
+          },
+          "supporting_basis": "R13; R14; R15",
+          "theme_id": "T06",
+          "title": "Pelaporan, transparansi, pertanggungjawaban dan tindak lanjut"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Perjelas peran, alur koordinasi dan pencatatan keputusan berikut penanggung jawab.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Daftar program dan PIC, progres keputusan serta bukti penyelesaian.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Daftar program dan PIC, progres keputusan serta bukti penyelesaian.",
+            "suggested_owner": "Kepala madrasah",
+            "target_date": null,
+            "verification_measure": "Daftar program dan PIC, progres keputusan serta bukti penyelesaian."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Tidak menilai personalitas kepala; amati sistem kerja dan hasil koordinasi.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM19-E1",
+              "label": "Struktur dan pembagian tugas"
+            },
+            {
+              "id": "SM19-E2",
+              "label": "agenda koordinasi"
+            },
+            {
+              "id": "SM19-E3",
+              "label": "notulen keputusan"
+            },
+            {
+              "id": "SM19-E4",
+              "label": "progres program"
+            },
+            {
+              "id": "SM19-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM19",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM19-N0A",
+              "label": "Pembagian peran atau mekanisme koordinasi belum berjalan.",
+              "requires_confirmation": true,
+              "template": "Pembagian peran atau mekanisme koordinasi belum berjalan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM19-N1A",
+              "label": "Struktur/tugas ada tetapi koordinasi dan pemantauan belum konsisten.",
+              "requires_confirmation": true,
+              "template": "Struktur/tugas ada tetapi koordinasi dan pemantauan belum konsisten."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM19-N1B",
+              "label": "Keputusan rapat belum memiliki PIC atau tenggat yang jelas.",
+              "requires_confirmation": true,
+              "template": "Keputusan rapat belum memiliki PIC atau tenggat yang jelas."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM19-N2A",
+              "label": "Tugas jelas, koordinasi berjalan dan keputusan ditindaklanjuti sesuai peran.",
+              "requires_confirmation": true,
+              "template": "Tugas jelas, koordinasi berjalan dan keputusan ditindaklanjuti sesuai peran."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM19-N3A",
+              "label": "Bukti menunjukkan koordinasi memperbaiki ketepatan penyelesaian program atau layanan.",
+              "requires_confirmation": true,
+              "template": "Bukti menunjukkan koordinasi memperbaiki ketepatan penyelesaian program atau layanan."
+            }
+          ],
+          "number": 19,
+          "primary_basis": "R04 Pasal 14,18,24–25",
+          "question": "Apakah pimpinan membagi peran, mengoordinasikan program dan mengendalikan pelaksanaan?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 14,18,24–25",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R11"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R01"
+            }
+          ],
+          "rubric": {
+            "0": "Pembagian peran atau mekanisme koordinasi belum berjalan.",
+            "1": "Struktur/tugas ada tetapi koordinasi dan pemantauan belum konsisten.",
+            "2": "Tugas jelas, koordinasi berjalan dan keputusan ditindaklanjuti sesuai peran.",
+            "3": "Bukti menunjukkan koordinasi memperbaiki ketepatan penyelesaian program atau layanan."
+          },
+          "supporting_basis": "R11; R01",
+          "theme_id": "T07",
+          "title": "Pembagian tugas, koordinasi dan kepemimpinan"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Fasilitasi dialog dan rencana kerja sama sesuai fungsi serta kebutuhan madrasah.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Masukan, keputusan, tindakan dan bukti perbaikan layanan.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Masukan, keputusan, tindakan dan bukti perbaikan layanan.",
+            "suggested_owner": "Kepala dan komite/mitra",
+            "target_date": null,
+            "verification_measure": "Masukan, keputusan, tindakan dan bukti perbaikan layanan."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "RA: pelibatan orang tua sesuai konteks; MAK/MA Keterampilan: mitra keahlian/dunia kerja relevan. Tidak mensyaratkan pungutan.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM20-E1",
+              "label": "Dokumen pelibatan komite"
+            },
+            {
+              "id": "SM20-E2",
+              "label": "notulen dialog"
+            },
+            {
+              "id": "SM20-E3",
+              "label": "umpan balik orang tua"
+            },
+            {
+              "id": "SM20-E4",
+              "label": "kerja sama relevan"
+            },
+            {
+              "id": "SM20-E5",
+              "label": "tindak lanjut"
+            },
+            {
+              "id": "SM20-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM20",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM20-N0A",
+              "label": "Pelibatan pemangku kepentingan belum dijalankan meski relevan.",
+              "requires_confirmation": true,
+              "template": "Pelibatan pemangku kepentingan belum dijalankan meski relevan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM20-N1A",
+              "label": "Pertemuan atau kerja sama tersedia tetapi aspirasi dan tindak lanjut belum jelas.",
+              "requires_confirmation": true,
+              "template": "Pertemuan atau kerja sama tersedia tetapi aspirasi dan tindak lanjut belum jelas."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM20-N1B",
+              "label": "Masukan pemangku kepentingan belum terdokumentasi atau ditindaklanjuti.",
+              "requires_confirmation": true,
+              "template": "Masukan pemangku kepentingan belum terdokumentasi atau ditindaklanjuti."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM20-N2A",
+              "label": "Pelibatan bermakna sesuai konteks; masukan dipertimbangkan dan tindak lanjut terdokumentasi.",
+              "requires_confirmation": true,
+              "template": "Pelibatan bermakna sesuai konteks; masukan dipertimbangkan dan tindak lanjut terdokumentasi."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM20-N3A",
+              "label": "Bukti menunjukkan masukan/kemitraan menghasilkan perbaikan layanan yang diverifikasi.",
+              "requires_confirmation": true,
+              "template": "Bukti menunjukkan masukan/kemitraan menghasilkan perbaikan layanan yang diverifikasi."
+            }
+          ],
+          "number": 20,
+          "primary_basis": "R04 Pasal 4 ayat (4),14 ayat (3),23 ayat (3),24–25",
+          "question": "Apakah madrasah melibatkan komite, orang tua dan mitra relevan dalam peningkatan layanan?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 4 ayat (4),14 ayat (3),23 ayat (3),24–25",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R15"
+            },
+            {
+              "locator": "Bab V",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R07"
+            }
+          ],
+          "rubric": {
+            "0": "Pelibatan pemangku kepentingan belum dijalankan meski relevan.",
+            "1": "Pertemuan atau kerja sama tersedia tetapi aspirasi dan tindak lanjut belum jelas.",
+            "2": "Pelibatan bermakna sesuai konteks; masukan dipertimbangkan dan tindak lanjut terdokumentasi.",
+            "3": "Bukti menunjukkan masukan/kemitraan menghasilkan perbaikan layanan yang diverifikasi."
+          },
+          "supporting_basis": "R15; R07 Bab V",
+          "theme_id": "T07",
+          "title": "Keterlibatan komite/orang tua/mitra sesuai konteks"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Atur penanggung jawab, versi arsip, akses seperlunya dan uji pemulihan data.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Bukti status data, peninjauan akses dan hasil uji restore tanpa data sensitif.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Bukti status data, peninjauan akses dan hasil uji restore tanpa data sensitif.",
+            "suggested_owner": "Kepala dan pengelola data",
+            "target_date": null,
+            "verification_measure": "Bukti status data, peninjauan akses dan hasil uji restore tanpa data sensitif."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Tidak mengambil data pribadi yang tidak perlu; batasi akses dan penggunaan sesuai kewenangan.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM21-E1",
+              "label": "Daftar arsip"
+            },
+            {
+              "id": "SM21-E2",
+              "label": "status pembaruan data"
+            },
+            {
+              "id": "SM21-E3",
+              "label": "matriks akses"
+            },
+            {
+              "id": "SM21-E4",
+              "label": "bukti backup/pemulihan"
+            },
+            {
+              "id": "SM21-E5",
+              "label": "sampel dokumen non-sensitif"
+            },
+            {
+              "id": "SM21-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM21",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM21-N0A",
+              "label": "Pengelolaan arsip/data dan akses belum terkendali setelah telaah.",
+              "requires_confirmation": true,
+              "template": "Pengelolaan arsip/data dan akses belum terkendali setelah telaah."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM21-N1A",
+              "label": "Arsip ada, tetapi versi, pembaruan, akses atau backup belum konsisten.",
+              "requires_confirmation": true,
+              "template": "Arsip ada, tetapi versi, pembaruan, akses atau backup belum konsisten."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM21-N1B",
+              "label": "Peran akses dan cadangan data belum ditetapkan dengan jelas.",
+              "requires_confirmation": true,
+              "template": "Peran akses dan cadangan data belum ditetapkan dengan jelas."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM21-N2A",
+              "label": "Arsip dan data tertib; akses dibatasi, pembaruan dan pemulihan dikelola.",
+              "requires_confirmation": true,
+              "template": "Arsip dan data tertib; akses dibatasi, pembaruan dan pemulihan dikelola."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM21-N3A",
+              "label": "Uji/monitoring terverifikasi menunjukkan ketertiban, keandalan pemulihan atau kendali akses meningkat.",
+              "requires_confirmation": true,
+              "template": "Uji/monitoring terverifikasi menunjukkan ketertiban, keandalan pemulihan atau kendali akses meningkat."
+            }
+          ],
+          "number": 21,
+          "primary_basis": "R04 Pasal 3 ayat (5),24",
+          "question": "Apakah dokumen dan data madrasah dikelola secara tertib, mutakhir dan aman?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 3 ayat (5),24",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R17"
+            }
+          ],
+          "rubric": {
+            "0": "Pengelolaan arsip/data dan akses belum terkendali setelah telaah.",
+            "1": "Arsip ada, tetapi versi, pembaruan, akses atau backup belum konsisten.",
+            "2": "Arsip dan data tertib; akses dibatasi, pembaruan dan pemulihan dikelola.",
+            "3": "Uji/monitoring terverifikasi menunjukkan ketertiban, keandalan pemulihan atau kendali akses meningkat."
+          },
+          "supporting_basis": "R17",
+          "theme_id": "T07",
+          "title": "Tertib administrasi, data dan pengendalian akses"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Susun/sempurnakan supervisi internal dengan cakupan prioritas dan umpan balik konstruktif.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Program, sampel catatan, umpan balik dan hasil tindak lanjut.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Program, sampel catatan, umpan balik dan hasil tindak lanjut.",
+            "suggested_owner": "Kepala dan tim supervisi internal",
+            "target_date": null,
+            "verification_measure": "Program, sampel catatan, umpan balik dan hasil tindak lanjut."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Periksa program dan efektivitas kepala; detail observasi kelas tetap supervisi akademik.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM22-E1",
+              "label": "Program/jadwal internal"
+            },
+            {
+              "id": "SM22-E2",
+              "label": "catatan pemantauan"
+            },
+            {
+              "id": "SM22-E3",
+              "label": "sampel umpan balik"
+            },
+            {
+              "id": "SM22-E4",
+              "label": "rekap pelaksanaan"
+            },
+            {
+              "id": "SM22-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM22",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM22-N0A",
+              "label": "Program/pelaksanaan supervisi internal belum ada berdasarkan hasil pemeriksaan.",
+              "requires_confirmation": true,
+              "template": "Program/pelaksanaan supervisi internal belum ada berdasarkan hasil pemeriksaan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM22-N1A",
+              "label": "Program atau kegiatan tersedia tetapi cakupan, keteraturan atau umpan balik belum memadai.",
+              "requires_confirmation": true,
+              "template": "Program atau kegiatan tersedia tetapi cakupan, keteraturan atau umpan balik belum memadai."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM22-N1B",
+              "label": "Pelaksanaan telah dicatat, tetapi umpan balik kepada pihak terkait belum jelas.",
+              "requires_confirmation": true,
+              "template": "Pelaksanaan telah dicatat, tetapi umpan balik kepada pihak terkait belum jelas."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM22-N2A",
+              "label": "Supervisi internal berlangsung sesuai kebutuhan dan menghasilkan umpan balik terverifikasi.",
+              "requires_confirmation": true,
+              "template": "Supervisi internal berlangsung sesuai kebutuhan dan menghasilkan umpan balik terverifikasi."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM22-N3A",
+              "label": "Hasil supervisi ditinjau berulang dan menunjukkan perubahan praktik/layanan yang dapat diperiksa.",
+              "requires_confirmation": true,
+              "template": "Hasil supervisi ditinjau berulang dan menunjukkan perubahan praktik/layanan yang dapat diperiksa."
+            }
+          ],
+          "number": 22,
+          "primary_basis": "R04 Pasal 22–23 ayat (2)",
+          "question": "Apakah kepala madrasah melaksanakan pemantauan dan supervisi internal terhadap bidang pengelolaan dan pembelajaran?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 22–23 ayat (2)",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R01"
+            },
+            {
+              "locator": "Lampiran I C",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R03"
+            },
+            {
+              "locator": "Pasal 15–19",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R08"
+            }
+          ],
+          "rubric": {
+            "0": "Program/pelaksanaan supervisi internal belum ada berdasarkan hasil pemeriksaan.",
+            "1": "Program atau kegiatan tersedia tetapi cakupan, keteraturan atau umpan balik belum memadai.",
+            "2": "Supervisi internal berlangsung sesuai kebutuhan dan menghasilkan umpan balik terverifikasi.",
+            "3": "Hasil supervisi ditinjau berulang dan menunjukkan perubahan praktik/layanan yang dapat diperiksa."
+          },
+          "supporting_basis": "R01; R03 Lampiran I C; R08 Pasal 15–19",
+          "theme_id": "T08",
+          "title": "Program dan pelaksanaan supervisi internal kepala madrasah"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Dampingi evaluasi hasil terhadap target dan rumuskan rekomendasi terprioritas.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Evaluasi baseline–target–aktual, sumber dan rekomendasi terhubung.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Evaluasi baseline–target–aktual, sumber dan rekomendasi terhubung.",
+            "suggested_owner": "Kepala dan tim mutu",
+            "target_date": null,
+            "verification_measure": "Evaluasi baseline–target–aktual, sumber dan rekomendasi terhubung."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Bandingkan ukuran dan periode sepadan; jangan klaim sebab-akibat hanya dari korelasi.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM23-E1",
+              "label": "Laporan evaluasi"
+            },
+            {
+              "id": "SM23-E2",
+              "label": "baseline dan capaian"
+            },
+            {
+              "id": "SM23-E3",
+              "label": "matriks temuan/rekomendasi"
+            },
+            {
+              "id": "SM23-E4",
+              "label": "notulen refleksi"
+            },
+            {
+              "id": "SM23-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM23",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM23-N0A",
+              "label": "Evaluasi hasil program dan rekomendasi belum dilaksanakan.",
+              "requires_confirmation": true,
+              "template": "Evaluasi hasil program dan rekomendasi belum dilaksanakan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM23-N1A",
+              "label": "Evaluasi ada tetapi dominan laporan kegiatan; ukuran hasil atau rekomendasi belum jelas.",
+              "requires_confirmation": true,
+              "template": "Evaluasi ada tetapi dominan laporan kegiatan; ukuran hasil atau rekomendasi belum jelas."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM23-N1B",
+              "label": "Rekomendasi telah dirumuskan tetapi belum ditautkan ke bukti hasil tertentu.",
+              "requires_confirmation": true,
+              "template": "Rekomendasi telah dirumuskan tetapi belum ditautkan ke bukti hasil tertentu."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM23-N2A",
+              "label": "Capaian ditelaah terhadap target, keterbatasan diakui dan rekomendasi berbasis bukti ditetapkan.",
+              "requires_confirmation": true,
+              "template": "Capaian ditelaah terhadap target, keterbatasan diakui dan rekomendasi berbasis bukti ditetapkan."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM23-N3A",
+              "label": "Evaluasi berikutnya menunjukkan rekomendasi diuji dan keputusan perbaikan menjadi lebih tepat.",
+              "requires_confirmation": true,
+              "template": "Evaluasi berikutnya menunjukkan rekomendasi diuji dan keputusan perbaikan menjadi lebih tepat."
+            }
+          ],
+          "number": 23,
+          "primary_basis": "R04 Pasal 22 ayat (4),21",
+          "question": "Apakah madrasah mengevaluasi program dan merumuskan rekomendasi dari bukti hasil?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 22 ayat (4),21",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Pasal 8",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R05"
+            },
+            {
+              "locator": "Lampiran I C",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R03"
+            },
+            {
+              "locator": "Bab VII",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R07"
+            }
+          ],
+          "rubric": {
+            "0": "Evaluasi hasil program dan rekomendasi belum dilaksanakan.",
+            "1": "Evaluasi ada tetapi dominan laporan kegiatan; ukuran hasil atau rekomendasi belum jelas.",
+            "2": "Capaian ditelaah terhadap target, keterbatasan diakui dan rekomendasi berbasis bukti ditetapkan.",
+            "3": "Evaluasi berikutnya menunjukkan rekomendasi diuji dan keputusan perbaikan menjadi lebih tepat."
+          },
+          "supporting_basis": "R05 Pasal 8; R03 Lampiran I C; R07 Bab VII",
+          "theme_id": "T08",
+          "title": "Evaluasi hasil dan rekomendasi berbasis bukti"
+        },
+        {
+          "action": {
+            "confirmation_required": true,
+            "numeric_target": null,
+            "proposed_for_0_1": "Lengkapi PIC, tenggat, target dan bukti; periksa ulang sebelum menutup RTL.",
+            "proposed_for_2": "Pantau konsistensi dan perbaiki kesenjangan yang masih ditemukan. Ukur: Status terverifikasi, hasil ukur, bukti penutupan atau rencana koreksi lanjutan.",
+            "proposed_for_3": "Pertahankan praktik baik dan tinjau keberlanjutan dengan ukuran yang sama. Ukur: Status terverifikasi, hasil ukur, bukti penutupan atau rencana koreksi lanjutan.",
+            "suggested_owner": "Kepala, PIC RTL dan pengawas pendamping",
+            "target_date": null,
+            "verification_measure": "Status terverifikasi, hasil ukur, bukti penutupan atau rencana koreksi lanjutan."
+          },
+          "applicability": {
+            "automatic_exclusion": false,
+            "context": "Penutupan RTL hanya setelah verifikasi, risiko mendesak ditangani sesuai prosedur. Kolaborasi lintas jenjang dicatat.",
+            "levels": [
+              "RA",
+              "MI",
+              "MTs",
+              "MA",
+              "MAK"
+            ]
+          },
+          "evidence_options": [
+            {
+              "id": "SM24-E1",
+              "label": "Daftar RTL"
+            },
+            {
+              "id": "SM24-E2",
+              "label": "rencana aksi/PIC/tenggat"
+            },
+            {
+              "id": "SM24-E3",
+              "label": "bukti progres"
+            },
+            {
+              "id": "SM24-E4",
+              "label": "hasil verifikasi"
+            },
+            {
+              "id": "SM24-E5",
+              "label": "revisi program"
+            },
+            {
+              "id": "SM24-E_OTHER",
+              "label": "Bukti lainnya (tulis sendiri)"
+            }
+          ],
+          "id": "SM24",
+          "legal_mapping_type": "indikator_operasional_lokal",
+          "manual_note_option": true,
+          "note_options": [
+            {
+              "compatible_score": 0,
+              "id": "SM24-N0A",
+              "label": "RTL atas temuan yang relevan belum ditetapkan atau dijalankan setelah pemeriksaan.",
+              "requires_confirmation": true,
+              "template": "RTL atas temuan yang relevan belum ditetapkan atau dijalankan setelah pemeriksaan."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM24-N1A",
+              "label": "RTL tersedia, tetapi PIC, tenggat, pelaksanaan atau verifikasi belum lengkap.",
+              "requires_confirmation": true,
+              "template": "RTL tersedia, tetapi PIC, tenggat, pelaksanaan atau verifikasi belum lengkap."
+            },
+            {
+              "compatible_score": 1,
+              "id": "SM24-N1B",
+              "label": "RTL ditandai selesai tetapi bukti verifikasi belum cukup.",
+              "requires_confirmation": true,
+              "template": "RTL ditandai selesai tetapi bukti verifikasi belum cukup."
+            },
+            {
+              "compatible_score": 2,
+              "id": "SM24-N2A",
+              "label": "RTL dilaksanakan dan dipantau dengan status, target serta bukti verifikasi yang jelas.",
+              "requires_confirmation": true,
+              "template": "RTL dilaksanakan dan dipantau dengan status, target serta bukti verifikasi yang jelas."
+            },
+            {
+              "compatible_score": 3,
+              "id": "SM24-N3A",
+              "label": "Perubahan yang terverifikasi mengarahkan tindakan korektif/preventif atau pemeliharaan pada siklus baru.",
+              "requires_confirmation": true,
+              "template": "Perubahan yang terverifikasi mengarahkan tindakan korektif/preventif atau pemeliharaan pada siklus baru."
+            }
+          ],
+          "number": 24,
+          "primary_basis": "R04 Pasal 21–23, Pasal 3 ayat (3)",
+          "question": "Apakah rekomendasi dilaksanakan, dipantau, diverifikasi dan dijadikan bahan perencanaan berikutnya?",
+          "regulatory_refs": [
+            {
+              "locator": "Pasal 21–23, Pasal 3 ayat (3)",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "utama",
+              "source_id": "R04"
+            },
+            {
+              "locator": "Pasal 8",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R05"
+            },
+            {
+              "locator": "Lihat register rujukan",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R01"
+            },
+            {
+              "locator": "Lampiran I C",
+              "mapping": "Operasionalisasi lokal; bukan kutipan atau rubrik resmi",
+              "relation": "pendukung",
+              "source_id": "R03"
+            }
+          ],
+          "rubric": {
+            "0": "RTL atas temuan yang relevan belum ditetapkan atau dijalankan setelah pemeriksaan.",
+            "1": "RTL tersedia, tetapi PIC, tenggat, pelaksanaan atau verifikasi belum lengkap.",
+            "2": "RTL dilaksanakan dan dipantau dengan status, target serta bukti verifikasi yang jelas.",
+            "3": "Perubahan yang terverifikasi mengarahkan tindakan korektif/preventif atau pemeliharaan pada siklus baru."
+          },
+          "supporting_basis": "R05 Pasal 8; R01; R03 Lampiran I C",
+          "theme_id": "T08",
+          "title": "Pelaksanaan, verifikasi serta pengendalian tindak lanjut"
+        }
+      ],
+      "instrument_version": "SI-MANJA-2027-T2-v0.1",
+      "language": "id-ID",
+      "numeric_scores": [
+        {
+          "label": "Belum terlaksana (terkonfirmasi)",
+          "score": 0
+        },
+        {
+          "label": "Terlaksana sebagian",
+          "score": 1
+        },
+        {
+          "label": "Terlaksana",
+          "score": 2
+        },
+        {
+          "label": "Terlaksana dan berdampak (hasil/perubahan terverifikasi)",
+          "score": 3
+        }
+      ],
+      "purpose": "Alat bantu lokal pendampingan dan 3P, bukan instrumen SPMI/SPME/PKKM resmi atau pemeringkatan.",
+      "schema_version": "1.0.0-draft",
+      "scoring": {
+        "achievement": "100 * sum(valid_scores) / (3 * count(valid_scores)); null if denominator zero",
+        "coverage": "100 * count(valid_scores) / count(applicable_items_in_scope); null if denominator zero",
+        "exclude_from_numeric": [
+          "BT",
+          "BB",
+          "TR"
+        ],
+        "excluded_from_coverage": [
+          "TR with confirmed reason"
+        ],
+        "no_ranking": true,
+        "official_rapor_label_conversion": false,
+        "round_display_decimals": 1,
+        "unselected_items": "Clearly display scope and exclusion; do not claim full-instrument coverage. For full 24-core reports, count all applicable BT/BB including not reviewed.",
+        "weights": "equal among valid numeric items"
+      },
+      "source_limitations": [
+        "Naskah pengundangan lengkap R05 belum terverifikasi; R05 hanya rujukan desain dan tidak mengaktifkan validasi hukum otomatis.",
+        "Juknis BOP/BOS 2027 dan perubahan 2026 perlu verifikasi naskah sesuai periode/sumber dana.",
+        "Keterterapan JF 2026 pada pengawas madrasah dikonfirmasi instansi; semua jenjang tetap dapat mengisi 3P sesuai lingkup.",
+        "Seluruh rubrik, angka, contoh bukti, catatan dan RTL adalah rancangan lokal. Rujukan bersyarat tidak boleh dipakai untuk hard-coded compliance."
+      ],
+      "sources": [
+        {
+          "checked_on": "2026-12-28",
+          "classification": "KHUSUS_KEMENAG",
+          "id": "R01",
+          "locator": "Pasal 3–5 tentang tugas, fungsi, tanggung jawab dan wewenang; perubahan 31/2013",
+          "title": "PMA 2/2012 jo. PMA 31/2013 – Pengawas Madrasah",
+          "url": "https://peraturan.bpk.go.id/Details/130786/peraturan-menag-no-2-tahun-2012",
+          "validation_note": "Rujukan khusus madrasah; harmonisasi terhadap JF terbaru dikonfirmasi Kemenag."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "KERANGKA_JF",
+          "id": "R02",
+          "locator": "Ketentuan JF dan jenjang",
+          "title": "PermenPANRB 7/2026 – JF Pendidik dan Pengawasan Mutu Pendidikan",
+          "url": "https://jdih.menpan.go.id/dokumen-hukum/peraturan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-7-tahun-2026-tentang-j-2103",
+          "validation_note": "JDIH ditemukan; penerapan teknis pengawas madrasah perlu konfirmasi instansi."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "KERANGKA_JF",
+          "id": "R03",
+          "locator": "Pasal 7, 10–11; Lampiran I C, hlm. 96–102 (naskah folder)",
+          "title": "Permendikdasmen 28/2026 – Juklak dan Juknis JF",
+          "url": "https://peraturan.go.id/id/permendikdasmen-no-28-tahun-2026",
+          "validation_note": "Metadata pengundangan 16 November 2026 ditemukan. Naskah telah ditelaah sebelumnya; penerapan teknis di Kemenag perlu konfirmasi."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R04",
+          "locator": "Pasal 3–25; peralihan dan penutup",
+          "title": "Permendikdasmen 26/2025 – Standar Pengelolaan",
+          "url": "https://jdih.kemendikdasmen.go.id/sjdih/siperpu/dokumen/salinan/Salinan%20Permendikdasmen%2026%202025%20Standar%20Pengelolaan%20%28JDIH%29.pdf",
+          "validation_note": "Naskah salinan diperiksa, mencakup MBS/M; gunakan ketentuan sesuai konteks dan kewenangan."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "RUJUKAN_BERSYARAT",
+          "id": "R05",
+          "locator": "Pasal 5–12, 14–15 berdasarkan penjelasan resmi PMP; siklus Pasal 8",
+          "title": "Permendikdasmen 21/2026 – Sistem Penjaminan Mutu Pendidikan",
+          "url": "https://pmp.kemendikdasmen.go.id/sistem/definisi",
+          "validation_note": "Penjelasan resmi PMP tersedia; salinan BPMP bertanggal penetapan 24 Agustus 2026 tetapi kolom tanggal pengundangan dan nomor BN kosong. Verifikasi naskah pengundangan lengkap dan teknis Kemenag. Bukan dasar hard-code."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "RUJUKAN_DATA",
+          "id": "R06",
+          "locator": "Diktum Ketiga dan lampiran indikator menurut jenjang",
+          "title": "Kepmendikdasmen 63/2026 – Indikator Rapor Pendidikan",
+          "url": "https://pskp.kemendikdasmen.go.id/file/download/1773555277_file.pdf",
+          "validation_note": "Keputusan, bukan Permen; data mutu 2025. Tidak mengubah skor supervisi menjadi label rapor resmi."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "KHUSUS_KEMENAG",
+          "id": "R07",
+          "locator": "Lampiran I; Lampiran II Bab V–VIII (hlm. 68–71)",
+          "title": "KMA 1503/2025 – Perubahan KMA 450/2024 tentang Kurikulum Madrasah",
+          "url": "https://sulteng.kemenag.go.id/files/show/20251020162801surat-penyampaian-kma-kurikulum-2025%2Blampiran_compressed-tzR.pdf",
+          "validation_note": "Naskah/ surat pengantar Kemenag ditemukan. Perhatikan masa transisi, jenjang, kesiapan, dan pilihan; tidak semua program wajib."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R08",
+          "locator": "Pasal 3–12, 15–19; perencanaan, pelaksanaan, penilaian proses",
+          "title": "Permendikdasmen 1/2026 – Standar Proses",
+          "url": "https://jdih.kemendikdasmen.go.id/sjdih/siperpu/dokumen/salinan/Salinan%20Permendikdasmen%201%202026%20Standar%20Proses%20%28JDIH%29.pdf",
+          "validation_note": "Salinan JDIH tersedia; gunakan untuk tata kelola dukungan pembelajaran."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R09",
+          "locator": "Substansi standar penilaian (mekanisme/prosedur)",
+          "title": "Permendikbudristek 21/2022 – Standar Penilaian Pendidikan",
+          "url": "https://peraturan.bpk.go.id/Details/224425/permendikbudriset-no-21-tahun-2022",
+          "validation_note": "JDIH BPK menampilkan berlaku; khusus penilaian hasil belajar, bukan skor supervisi."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R10",
+          "locator": "Pasal 4–7 sesuai jenjang",
+          "title": "Permendikdasmen 10/2025 – Standar Kompetensi Lulusan",
+          "url": "https://peraturan.bpk.go.id/Details/321419/permendikdasmen-no-10-tahun-2025",
+          "validation_note": "PAUD/RA memakai perkembangan dan capaian relevan; jangan paksakan ujian kelulusan."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R11",
+          "locator": "Substansi standar pendidik dan tenaga kependidikan selain pendidik",
+          "title": "Permendikdasmen 21/2025 – Standar Tenaga Kependidikan",
+          "url": "https://peraturan.bpk.go.id/Details/335231/permendikdasmen-no-21-tahun-2025",
+          "validation_note": "JDIH BPK menampilkan berlaku; cek rincian kompetensi, pengecualian dan ketentuan khusus Kemenag."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R12",
+          "locator": "Substansi standar PAUD, dasar, menengah, termasuk madrasah dan aksesibilitas",
+          "title": "Permendikbudristek 22/2023 – Standar Sarana dan Prasarana",
+          "url": "https://peraturan.bpk.go.id/Details/263717/permendikbudriset-no-22-tahun-2023",
+          "validation_note": "Rujukan standar, bukan daftar fasilitas seragam bagi semua jenjang."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R13",
+          "locator": "Substansi biaya investasi, operasional dan satuan biaya",
+          "title": "Permendikbudristek 18/2023 – Standar Pembiayaan",
+          "url": "https://peraturan.bpk.go.id/Details/263561/permendikbudriset-no-18-tahun-2023",
+          "validation_note": "JDIH BPK menampilkan berlaku; tidak menetapkan seluruh aturan pengeluaran dana BOS."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "PERIODE_BERSYARAT",
+          "id": "R14",
+          "locator": "Rujukan sosialisasi resmi Kemenag tentang pengelolaan tahun 2026",
+          "title": "Kepdirjen Pendis 944/2026 – Juknis BOP RA dan BOS Madrasah 2026",
+          "url": "https://aceh.kemenag.go.id/baca/perkuat-tata-kelola-dana-pendidikan-kemenag-aceh-selatan-sosialisasikan-juknis-bop-ra-dan-bos-madrasah-2026",
+          "validation_note": "Nomor terkonfirmasi dari berita resmi; naskah utuh, perubahannya, dan juknis 2027 belum divalidasi. Pilih aturan sesuai periode dan sumber dana."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "KHUSUS_KEMENAG",
+          "id": "R15",
+          "locator": "Substansi tugas, fungsi dan tata kelola komite madrasah",
+          "title": "PMA 16/2020 – Komite Madrasah",
+          "url": "https://peraturan.bpk.go.id/Details/175996/peraturan-menag-no-16-tahun-2020",
+          "validation_note": "JDIH BPK menampilkan berlaku; RA dan bentuk pelibatan dikonfirmasi menurut konteks."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "KHUSUS_KEMENAG",
+          "id": "R16",
+          "locator": "Ketentuan pencegahan, pelaporan, pelindungan dan penanganan",
+          "title": "PMA 73/2022 – Pencegahan dan Penanganan Kekerasan Seksual",
+          "url": "https://peraturan.go.id/id/permenag-no-73-tahun-2022",
+          "validation_note": "Gunakan prosedur rujukan resmi; bukan sarana mengumpulkan identitas korban. Tidak menjadikan nihil laporan sebagai bukti aman."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "HUKUM_UMUM",
+          "id": "R17",
+          "locator": "Substansi pemrosesan, keamanan, hak subjek dan akuntabilitas",
+          "title": "UU 27/2022 – Pelindungan Data Pribadi",
+          "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+          "validation_note": "Prinsip minimisasi data, akses sesuai kewenangan dan perlindungan. Ketentuan rinci dan perubahan harus dipantau."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R18",
+          "locator": "Pasal 2–7 dan ruang lingkup materi sesuai jenjang",
+          "title": "Permendikdasmen 12/2025 – Standar Isi",
+          "url": "https://peraturan.bpk.go.id/Details/322494/permendikdasmen-no-12-tahun-2025",
+          "validation_note": "Rujukan standar nasional, kurikulum madrasah tetap mengikuti KMA 1503/2025."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "HUKUM_UMUM",
+          "id": "R19",
+          "locator": "Kerangka SNP dan perubahannya",
+          "title": "PP 57/2021 jo. PP 4/2022 – Standar Nasional Pendidikan",
+          "url": "https://peraturan.bpk.go.id/Details/196151/pp-no-4-tahun-2022",
+          "validation_note": "Kerangka umum standar; indikator operasional diambil dari aturan pelaksana."
+        },
+        {
+          "checked_on": "2026-12-28",
+          "classification": "STANDAR_NASIONAL",
+          "id": "R20",
+          "locator": "Substansi kurikulum nasional; pendukung, bukan pengganti KMA",
+          "title": "Permendikdasmen 13/2025 – Perubahan regulasi kurikulum 12/2024",
+          "url": "https://peraturan.bpk.go.id/Details/322506/permendikdasmen-no-13-tahun-2025",
+          "validation_note": "Perhatikan konteks madrasah dan transisi kurikulum khusus."
+        }
+      ],
+      "status": "DRAFT_SUBSTANTIVE_REVIEW_NOT_RELEASED",
+      "statuses": [
+        {
+          "description": "Pemeriksaan belum dilakukan. Status awal; tidak dianggap gagal.",
+          "id": "BT",
+          "label": "Belum ditelaah",
+          "numeric_score": null,
+          "requires_reason": false
+        },
+        {
+          "description": "Pemeriksaan dilakukan tetapi bukti tidak cukup untuk menyimpulkan skor.",
+          "id": "BB",
+          "label": "Bukti belum cukup",
+          "numeric_score": null,
+          "requires_reason": true
+        },
+        {
+          "description": "Tidak berlaku menurut karakteristik/jenjang/kondisi yang sah dan alasan terkonfirmasi; bukan sekadar bukti belum ada.",
+          "id": "TR",
+          "label": "Tidak relevan",
+          "numeric_score": null,
+          "requires_reason": true
+        }
+      ],
+      "storage_policy": {
+        "backup": "periodic encrypted consistent local snapshot + attachments and manual backup",
+        "browser_storage": "prohibited for supervision records",
+        "evidence": "local file folder",
+        "master_json_only": true,
+        "primary_database": "SQLite local filesystem",
+        "vps": "accounts, authentication, activation, versions; no supervision content"
+      },
+      "themes": [
+        {
+          "id": "T01",
+          "indicator_ids": [
+            "SM01",
+            "SM02",
+            "SM03"
+          ],
+          "spmi_stage_mapping": "Menetapkan, memetakan, merencanakan",
+          "title": "Perencanaan berbasis data dan SPMI"
+        },
+        {
+          "id": "T02",
+          "indicator_ids": [
+            "SM04",
+            "SM05",
+            "SM06"
+          ],
+          "spmi_stage_mapping": "Merencanakan, melaksanakan, mengevaluasi",
+          "title": "Kurikulum, pembelajaran dan asesmen"
+        },
+        {
+          "id": "T03",
+          "indicator_ids": [
+            "SM07",
+            "SM08",
+            "SM09"
+          ],
+          "spmi_stage_mapping": "Memetakan, melaksanakan, mengevaluasi",
+          "title": "Capaian lulusan dan layanan murid"
+        },
+        {
+          "id": "T04",
+          "indicator_ids": [
+            "SM10",
+            "SM11",
+            "SM12"
+          ],
+          "spmi_stage_mapping": "Memetakan, merencanakan, melaksanakan, mengevaluasi",
+          "title": "GTK dan pengembangan kompetensi"
+        },
+        {
+          "id": "T05",
+          "indicator_ids": [
+            "SM13",
+            "SM14",
+            "SM15"
+          ],
+          "spmi_stage_mapping": "Memetakan, merencanakan, melaksanakan, mengendalikan",
+          "title": "Sarpras dan lingkungan aman/inklusif"
+        },
+        {
+          "id": "T06",
+          "indicator_ids": [
+            "SM16",
+            "SM17",
+            "SM18"
+          ],
+          "spmi_stage_mapping": "Merencanakan, melaksanakan, mengevaluasi",
+          "title": "Pembiayaan dan akuntabilitas"
+        },
+        {
+          "id": "T07",
+          "indicator_ids": [
+            "SM19",
+            "SM20",
+            "SM21"
+          ],
+          "spmi_stage_mapping": "Menetapkan, melaksanakan, mengendalikan",
+          "title": "Kepemimpinan, kemitraan dan tata kelola"
+        },
+        {
+          "id": "T08",
+          "indicator_ids": [
+            "SM22",
+            "SM23",
+            "SM24"
+          ],
+          "spmi_stage_mapping": "Mengevaluasi, mengendalikan",
+          "title": "Pengawasan internal dan perbaikan mutu"
+        }
+      ],
+      "title": "Instrumen Supervisi Manajerial Madrasah 2027",
+      "ui_workflow": {
+        "custom_note_allowed": true,
+        "default_status_notes": {
+          "BB": "Bukti belum cukup: [alasan yang diisi pengawas].",
+          "BT": "Belum dilakukan telaah.",
+          "TR": "Tidak relevan: [alasan dan dasar konteks yang diisi pengawas]."
+        },
+        "evidence_upload_required": false,
+        "finalization": "Semua cakupan/status ditampilkan; tidak menyamakan skor belum terisi dengan nol. Temuan dan rekomendasi hanya setelah konfirmasi. Tidak menerbitkan nilai resmi.",
+        "initial_status": "BT",
+        "no_auto_close_rtl": true,
+        "note_rule": "Jangan menghasilkan bukti palsu dari skor. Template merupakan kalimat calon hasil telaah; pengguna harus memeriksa, memilih/mengedit dan mengonfirmasi. Perubahan skor/bukti membatalkan konfirmasi dan harus ditelaah ulang.",
+        "required_numeric": [
+          "score",
+          "evidence_method",
+          "evidence_reference_or_observation",
+          "confirmed_note"
+        ],
+        "required_score_3": [
+          "verified_change_evidence",
+          "comparison_or_observed_result",
+          "confirmed_note"
+        ],
+        "score_default": null,
+        "status_reason_required": [
+          "BB",
+          "TR"
+        ],
+        "steps": [
+          "Pilih indikator yang relevan",
+          "Telaah bukti (dokumen, observasi, wawancara, data, atau kombinasi)",
+          "Konfirmasi jenis bukti, identitas/rujukan singkat dan hasil yang ditemukan",
+          "Pilih skor/status sesuai rubrik",
+          "Saran narasi draft muncul hanya setelah bukti dan skor/status dipilih; pilih dropdown yang kompatibel atau tulis manual",
+          "Konfirmasi catatan sesuai fakta",
+          "Simpan draf secara otomatis; finalisasi secara eksplisit",
+          "Jika diperlukan, tetapkan RTL, PIC, target dan tanggal; verifikasi hasil sebelum menutup"
+        ]
+      }
+    },
+    "masterSha256": "df0b4a969d7bc18536756e2b894b1096697bc3c4baff88ba010ba44c5c57ac78",
+    "metrics": {
+      "achievementPct": 66.66666666666667,
+      "applicableCount": 4,
+      "bbCount": 1,
+      "btCount": 0,
+      "coveragePct": 75,
+      "numericCount": 3,
+      "pendingCount": 0,
+      "scopeCount": 4,
+      "trCount": 0,
+      "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+    },
+    "official": false,
+    "period": {
+      "academicYear": "2026/2027",
+      "beginDate": "2027-01-01",
+      "endDate": "2027-06-30",
+      "id": "f6f81e14-1055-4415-8801-8e6e82596e2a",
+      "semester": 2
+    },
+    "responses": [
+      {
+        "changeEvidence": null,
+        "confirmed": 1,
+        "confirmedAt": "2026-12-28T21:54:12.559Z",
+        "evidenceMethod": "DOKUMEN",
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": "SIMULASI matriks lokal Februari 2027",
+        "inScope": 1,
+        "indicatorId": "SM01",
+        "noteOptionId": null,
+        "noteText": "SIMULASI catatan SM01",
+        "observedResult": null,
+        "revision": 2,
+        "score": 1,
+        "status": "NUM",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:12.559Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 1,
+        "confirmedAt": "2026-12-28T21:54:12.230Z",
+        "evidenceMethod": "DOKUMEN",
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": "SIMULASI matriks lokal Februari 2027",
+        "inScope": 1,
+        "indicatorId": "SM02",
+        "noteOptionId": null,
+        "noteText": "SIMULASI retained after failure",
+        "observedResult": null,
+        "revision": 11,
+        "score": 2,
+        "status": "NUM",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:12.230Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": "SIMULASI dua versi matriks diperiksa",
+        "confirmed": 1,
+        "confirmedAt": "2026-12-28T21:54:12.863Z",
+        "evidenceMethod": "DOKUMEN",
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": "SIMULASI matriks lokal Februari 2027",
+        "inScope": 1,
+        "indicatorId": "SM03",
+        "noteOptionId": null,
+        "noteText": "SIMULASI catatan perubahan SM03",
+        "observedResult": "SIMULASI kelengkapan bertambah",
+        "revision": 2,
+        "score": 3,
+        "status": "NUM",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:12.863Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 1,
+        "confirmedAt": "2026-12-28T21:54:13.125Z",
+        "evidenceMethod": null,
+        "evidenceNeed": "SIMULASI matriks pembanding",
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 1,
+        "indicatorId": "SM04",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 2,
+        "score": null,
+        "status": "BB",
+        "statusReason": "SIMULASI dokumen pembanding belum tersedia",
+        "updatedAt": "2026-12-28T21:54:13.125Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM05",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM06",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM07",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM08",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM09",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM10",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM11",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM12",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM13",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM14",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.544Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM15",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM16",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM17",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM18",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM19",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM20",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM21",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM22",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM23",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      },
+      {
+        "changeEvidence": null,
+        "confirmed": 0,
+        "confirmedAt": null,
+        "evidenceMethod": null,
+        "evidenceNeed": null,
+        "evidenceOptionId": null,
+        "evidenceRef": null,
+        "inScope": 0,
+        "indicatorId": "SM24",
+        "noteOptionId": null,
+        "noteText": null,
+        "observedResult": null,
+        "revision": 0,
+        "score": null,
+        "status": "BT",
+        "statusReason": null,
+        "updatedAt": "2026-12-28T21:54:06.545Z",
+        "versionId": "SI-MANJA-2027-T2-v0.1",
+        "visitId": "68ad7a71-09d8-4d51-9712-4dfb3823ded2"
+      }
+    ],
+    "rpmContext": null,
+    "school": {
+      "address": null,
+      "archived": 0,
+      "contact": null,
+      "id": "b242e5ae-13f0-4a27-ba22-6c12d289f846",
+      "level": "MA",
+      "name": "MA SIMULASI UI",
+      "npsn": null,
+      "nsm": null,
+      "ownership": "SWASTA",
+      "principal": null
+    },
+    "suggestionsOnly": true,
+    "type": "SIMULATION",
+    "visit": {
+      "correctionOf": null,
+      "correctionReason": null,
+      "directReason": "SIMULASI UI kunjungan langsung bukan pelaksanaan nyata",
+      "finalAt": "2026-12-28T21:54:14.399Z",
+      "id": "68ad7a71-09d8-4d51-9712-4dfb3823ded2",
+      "mode": "LURING",
+      "partialAcknowledged": 1,
+      "periodId": "f6f81e14-1055-4415-8801-8e6e82596e2a",
+      "revision": 20,
+      "rpmId": null,
+      "schoolId": "b242e5ae-13f0-4a27-ba22-6c12d289f846",
+      "scope": "SELECTED",
+      "scopeReason": "SIMULASI telaah empat indikator",
+      "state": "FINAL",
+      "versionId": "SI-MANJA-2027-T2-v0.1",
+      "visitDate": "2027-02-03"
+    }
+  }
+}

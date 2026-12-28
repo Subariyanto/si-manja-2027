@@ -1,0 +1,37 @@
+{
+  "passed": 8,
+  "tests": [
+    {
+      "name": "Schema3 et master DRAFT24 intact",
+      "status": "passed"
+    },
+    {
+      "name": "MA RA et periode simulations physiques",
+      "status": "passed"
+    },
+    {
+      "name": "Creation selected24BT et raison/relations/dates",
+      "status": "passed"
+    },
+    {
+      "name": "Outscope options wrong and evidence requirements",
+      "status": "passed"
+    },
+    {
+      "name": "SM02 original template alternative and manual retained",
+      "status": "passed"
+    },
+    {
+      "name": "Metrik 1 2 3 BB scope4 66.7 et75",
+      "status": "passed"
+    },
+    {
+      "name": "Stale revision rejected without overwrite",
+      "status": "passed"
+    },
+    {
+      "name": "Restart persistence et account isolation",
+      "status": "passed"
+    }
+  ]
+}

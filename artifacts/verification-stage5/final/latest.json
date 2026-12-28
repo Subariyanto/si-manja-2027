@@ -1,0 +1,22 @@
+[
+  {
+    "command": "npm run typecheck",
+    "exitCode": 0
+  },
+  {
+    "command": "npm run build",
+    "exitCode": 0
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision-safety.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision-ui.cjs",
+    "exitCode": 1
+  }
+]

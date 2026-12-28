@@ -3,6 +3,9 @@ import { join } from 'node:path'
 import {pathToFileURL} from 'node:url'
 import { z } from 'zod'
 import {registerSchools} from './ipc/schools'
+import {registerSupervision} from './ipc/supervision'
+import {SupervisionService} from './services/supervision'
+import {EvidenceFiles} from './services/evidence-files'
 import {registerPlanning} from './ipc/planning'
 import {PlanningService} from './services/planning'
 import {registerMapping} from './ipc/mapping'
@@ -39,6 +42,16 @@ else app.whenReady().then(async()=>{
   registerSchools(profile.db,window,guard)
   registerMapping(profile.db,new MappingRepository(profile.db),new MappingService(new MappingRepository(profile.db),profile.master),window,guard)
   registerPlanning(profile.db,new PlanningService(profile.db),window,guard)
+  const evidence=new EvidenceFiles(profile.db,profile.profileRoot,accountId)
+  const supervision=new SupervisionService(profile.db,accountId,profile.profileRoot)
+  supervision.setEvidenceVerifier((_files,visitId)=>{evidence.verifyVisit(visitId)})
+  registerSupervision(supervision,evidence,window,guard)
+  let closeApproved=false,closeFlushing=false
+  window.on('close',event=>{
+   if(closeApproved)return
+   event.preventDefault();if(closeFlushing)return;closeFlushing=true
+   void window!.webContents.executeJavaScript('(async()=>typeof window.simanjaSupervisionFlush===\"function\"?await window.simanjaSupervisionFlush():true)()').then(ok=>{if(ok){closeApproved=true;window?.close()}else if(!testMode)dialog.showErrorBox('Belum tersimpan','Perubahan belum berhasil disimpan. Coba lagi atau batalkan perubahan secara eksplisit sebelum keluar.')}).catch(()=>{if(!testMode)dialog.showErrorBox('Gagal memeriksa penyimpanan','Jendela tetap terbuka agar perubahan tidak hilang.')}).finally(()=>{closeFlushing=false})
+  })
   ipcMain.handle('app:info',(event,...args)=>{guard(event);if(args.length)throw Error('VALIDATION');return profile!.info()})
   ipcMain.handle('simulation:saveProfile',(event,payload)=>{
    guard(event)

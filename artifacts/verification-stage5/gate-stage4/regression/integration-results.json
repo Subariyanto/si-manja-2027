@@ -1,0 +1,23 @@
+{
+  "total": 15,
+  "passed": 15,
+  "tests": [
+    "Electron berjalan dan DB/folder fisik otomatis terbentuk",
+    "Master 8 komponen /24 indikator dan upgrade skema v2 dimuat",
+    "sandbox/contextIsolation aktif; Node tidak tersedia di renderer",
+    "Delapan menu navigasi berfungsi",
+    "Simpan profil via UI dan baca melalui IPC",
+    "Payload IPC invalid/ID akun dari renderer ditolak",
+    "CSP menolak jaringan eksternal sebelum pengiriman",
+    "Tutup/buka ulang dan hapus cache tidak menghilangkan data SQLite",
+    "Lokasi DB terlihat dan screenshot awal tersimpan",
+    "Dua identitas simulasi mempunyai DB dan profil terpisah",
+    "WAL, foreign key dan integritas DB valid",
+    "Transaksi gagal rollback tanpa merusak profil",
+    "Migrasi v1 memiliki hash acuan yang tepat",
+    "Account mismatch ditolak tanpa membuat DB kosong",
+    "DB rusak tidak ditimpa/diganti diam-diam"
+  ],
+  "profilePath": "/tmp/simanja-electron-33UgLo/Profiles/6a36f40e9ed89aea26cd7ba6a36be10ef1a3b7d01557ea3650b0eb47156cb924/Data/simanja.db",
+  "note": "Linux headless simulation only; --no-sandbox test launch"
+}
