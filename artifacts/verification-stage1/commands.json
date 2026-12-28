@@ -1,0 +1,32 @@
+[
+  {
+    "name": "typecheck",
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "success": true
+  },
+  {
+    "name": "build",
+    "command": "npm run build",
+    "exitCode": 0,
+    "success": true
+  },
+  {
+    "name": "reference",
+    "command": "npm run test:reference",
+    "exitCode": 0,
+    "success": true
+  },
+  {
+    "name": "integration",
+    "command": "xvfb-run -a npm run test:integration",
+    "exitCode": 0,
+    "success": true
+  },
+  {
+    "name": "storage-scan",
+    "command": "node tests/verify-storage.cjs",
+    "exitCode": 0,
+    "success": true
+  }
+]

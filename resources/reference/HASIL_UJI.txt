@@ -1,0 +1,33 @@
+LULUS - DB fisik otomatis + import 24 indikator
+LULUS - File lama tidak ditimpa
+LULUS - Foreign key menolak referensi madrasah palsu
+LULUS - BT tidak menjadi nol, cakupan lingkup empat
+LULUS - Skor 4 ditolak
+LULUS - BB tidak boleh memiliki skor nol
+LULUS - Skor tanpa bukti dan catatan tidak dapat dikonfirmasi
+LULUS - Dropdown tidak sesuai skor ditolak
+LULUS - Capaian 66,7% dan cakupan 75% benar (1,2,3,BB)
+LULUS - Perubahan bukti mereset konfirmasi
+LULUS - Revisi kedaluwarsa ditolak
+LULUS - Konfirmasi tidak dapat tetap aktif saat bukti berubah melalui SQL
+LULUS - Master draf tidak menghasilkan laporan produksi
+LULUS - BB memerlukan persetujuan cakupan parsial
+LULUS - Snapshot gagal finalisasi ikut rollback
+LULUS - RTL ditutup tanpa verifikasi ditolak
+LULUS - Verifikasi terbaru belum tercapai, RTL tetap terbuka
+LULUS - RTL berhasil ditutup sesudah hasil terverifikasi
+LULUS - Laporan final tidak dapat diubah
+LULUS - Respons final tidak dapat diedit
+LULUS - Master berversi tidak dapat diubah
+LULUS - Versi master baru tidak mengubah snapshot lama
+LULUS - TR tanpa alasan tidak dapat dikonfirmasi
+LULUS - TR beralasan dikecualikan; BT tetap masuk cakupan
+LULUS - Skor 3 tanpa bukti perubahan dan hasil ditolak
+LULUS - Tidak dapat mengisi indikator luar lingkup
+LULUS - Data tetap utuh setelah tutup dan buka ulang DB
+LULUS - Master yang sudah dipakai tidak boleh ditambah indikator
+LULUS - Path bukti traversal ditolak
+LULUS - Isolasi identitas akun saat membuka profil
+LULUS - Snapshot SQLite konsisten dan dapat dibuka pada staging
+LULUS - Relasi database bersih (foreign_key_check)
+TOTAL: 32/32 uji lulus; SQLite 3.55.0.

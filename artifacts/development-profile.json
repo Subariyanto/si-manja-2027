@@ -1,0 +1,13 @@
+{
+  "accountId": "SIMULATION-PENGAWAS-2027",
+  "profileKey": "6a36f40e9ed89aea26cd7ba6a36be10ef1a3b7d01557ea3650b0eb47156cb924",
+  "dbPath": "/home/edusmart/.config/SI-MANJA/Profiles/6a36f40e9ed89aea26cd7ba6a36be10ef1a3b7d01557ea3650b0eb47156cb924/Data/simanja.db",
+  "profileRoot": "/home/edusmart/.config/SI-MANJA/Profiles/6a36f40e9ed89aea26cd7ba6a36be10ef1a3b7d01557ea3650b0eb47156cb924",
+  "masterVersion": "SI-MANJA-2027-T2-v0.1",
+  "indicatorCount": 24,
+  "themeCount": 8,
+  "schemaVersion": 1,
+  "sqliteVersion": "3.54.1",
+  "profileName": "Pengawas Simulasi",
+  "launchCount": 1
+}

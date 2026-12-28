@@ -1,0 +1,89 @@
+{
+  "name": "si-manja-2027",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fondasi desktop local-first supervisi manajerial madrasah",
+  "main": "out/main/index.js",
+  "author": "Subariyanto, S.Pd., M.Pd.I.",
+  "scripts": {
+    "dev": "npm run build && electron .",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit",
+    "test:reference": "python3 resources/reference/test_schema.py",
+    "test:integration": "node tests/integration/electron.cjs",
+    "test": "npm run typecheck && npm run build && npm run test:reference && npm run test:integration",
+    "package:dir": "npm run build && electron-builder --dir"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.4.0",
+    "electron": "45.8.2",
+    "electron-vite": "6.0.0",
+    "electron-builder": "26.18.0",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/vite": "4.3.5"
+  },
+  "build": {
+    "appId": "id.pokjawasjember.simanja2027",
+    "productName": "SI-MANJA 2027",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/reference",
+        "to": "reference",
+        "filter": [
+          "schema.sql",
+          "master.json"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "category": "public.app-category.education"
+    },
+    "linux": {
+      "target": "dir"
+    },
+    "nsis": {
+      "oneClick": false,
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

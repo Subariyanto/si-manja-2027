@@ -1,0 +1,35 @@
+const { _electron:electron }=require('playwright');const assert=require('node:assert/strict');const fs=require('node:fs');const os=require('node:os');const path=require('node:path');const crypto=require('node:crypto');const Database=require('better-sqlite3');
+const root=fs.mkdtempSync(path.join(os.tmpdir(),'simanja-electron-'));let count=0;const results=[];let apps=[];
+function pass(name){count++;results.push(name);console.log('LULUS - '+name)}
+async function launch(account='SIMULATION-PENGAWAS-2027'){
+const app=await electron.launch({args:['--no-sandbox',path.resolve('.')],env:{...process.env,SIMANJA_TEST_MODE:'1',SIMANJA_TEST_ROOT:root,SIMANJA_TEST_ACCOUNT:account},timeout:30000});apps.push(app);const page=await app.firstWindow();await page.waitForFunction(()=>!!window.simanja);await page.waitForFunction(()=>document.body.innerText.includes('SI-MANJA'));return {app,page}}
+(async()=>{
+let {app,page}=await launch();let info=await page.evaluate(()=>window.simanja.info());
+assert(fs.existsSync(info.dbPath));for(const f of ['Data','Bukti','Backup','Laporan','Log'])assert(fs.statSync(path.join(info.profileRoot,f)).isDirectory());pass('Electron berjalan dan DB/folder fisik otomatis terbentuk');
+assert.equal(info.indicatorCount,24);assert.equal(info.themeCount,8);assert.equal(info.schemaVersion,1);pass('Master 8 komponen /24 indikator dan skema v1 dimuat');
+const prefs=await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].webContents.getLastWebPreferences());assert(prefs.sandbox&&prefs.contextIsolation&&prefs.webSecurity&&!prefs.nodeIntegration);assert.equal(await page.evaluate(()=>typeof window.require),'undefined');assert.equal(await page.evaluate(()=>typeof window.process),'undefined');pass('sandbox/contextIsolation aktif; Node tidak tersedia di renderer');
+const menus=['Beranda','Madrasah Binaan','Pemetaan Mutu','Program Pengawasan','Supervisi Manajerial','Tindak Lanjut dan Evaluasi','Laporan','Pengaturan'];for(const m of menus){await page.getByRole('button',{name:m,exact:true}).click();await page.waitForTimeout(70);assert((await page.locator('main').innerText()).includes(m))}pass('Delapan menu navigasi berfungsi');
+await page.getByLabel('Nama profil simulasi').fill('Pengawas Simulasi Uji Persistensi');await page.getByRole('button',{name:'Simpan profil',exact:true}).click();await page.getByText('Tersimpan',{exact:false}).first().waitFor();assert.equal((await page.evaluate(()=>window.simanja.info())).profileName,'Pengawas Simulasi Uji Persistensi');pass('Simpan profil via UI dan baca melalui IPC');
+await assert.rejects(()=>page.evaluate(()=>window.simanja.saveProfile({name:''})));await assert.rejects(()=>page.evaluate(()=>window.simanja.saveProfile({name:'Nama valid',accountId:'ATTACK'})));pass('Payload IPC invalid/ID akun dari renderer ditolak');
+let external=[];page.on('request',req=>{if(/^https?:/.test(req.url()))external.push(req.url())});const net=await page.evaluate(async()=>{try{await fetch('https://example.com/supervisi');return true}catch{return false}});assert.equal(net,false);assert.equal(external.length,0);pass('CSP menolak jaringan eksternal sebelum pengiriman');
+await app.evaluate(async({session})=>{await session.defaultSession.clearCache();await session.defaultSession.clearStorageData()});await app.close();apps=apps.filter(a=>a!==app);({app,page}=await launch());info=await page.evaluate(()=>window.simanja.info());assert.equal(info.profileName,'Pengawas Simulasi Uji Persistensi');assert.equal(info.launchCount,2);pass('Tutup/buka ulang dan hapus cache tidak menghilangkan data SQLite');
+await page.getByRole('button',{name:'Beranda',exact:true}).click();await page.screenshot({path:path.resolve('artifacts/tahap1-beranda.png'),fullPage:true});await page.getByRole('button',{name:'Pengaturan',exact:true}).click();await page.screenshot({path:path.resolve('artifacts/tahap1-pengaturan.png'),fullPage:true});assert((await page.locator('body').innerText()).includes(info.dbPath));pass('Lokasi DB terlihat dan screenshot awal tersimpan');
+await app.close();apps=apps.filter(a=>a!==app);
+let other=await launch('SIMULATION-ACCOUNT-B');let b=await other.page.evaluate(()=>window.simanja.info());assert.notEqual(b.dbPath,info.dbPath);assert.equal(b.profileName,'Pengawas Simulasi');await other.app.close();apps=apps.filter(a=>a!==other.app);pass('Dua identitas simulasi mempunyai DB dan profil terpisah');
+const db=new Database(info.dbPath);assert.equal(db.pragma('journal_mode',{simple:true}),'wal');assert.equal(db.pragma('foreign_keys',{simple:true}),1);db.pragma('synchronous=FULL');assert.equal(db.pragma('synchronous',{simple:true}),2);assert.equal(db.pragma('integrity_check',{simple:true}),'ok');assert.equal(db.pragma('foreign_key_check').length,0);pass('WAL, foreign key dan integritas DB valid');
+assert.throws(()=>db.transaction(()=>{db.prepare("UPDATE supervisor_profile SET name='Rollback salah'").run();db.exec("INSERT INTO schools(id,name,level,ownership) VALUES('x','','INVALID','SWASTA')")})());assert.equal(db.prepare('SELECT name FROM supervisor_profile').get().name,'Pengawas Simulasi Uji Persistensi');pass('Transaksi gagal rollback tanpa merusak profil');
+const sql=fs.readFileSync('resources/reference/schema.sql','utf8');assert.equal(db.prepare('SELECT sha256 FROM schema_migrations WHERE version=1').get().sha256,crypto.createHash('sha256').update(sql).digest('hex'));pass('Migrasi v1 memiliki hash acuan yang tepat');
+db.prepare("UPDATE db_meta SET account_id='SALAH-AKUN'").run();db.close();
+async function rejectsStartup(expectedError){
+ const {spawn}=require('node:child_process');
+ await new Promise((resolve,reject)=>{
+  const child=spawn(require('electron'),['--no-sandbox',path.resolve('.')],{env:{...process.env,SIMANJA_TEST_MODE:'1',SIMANJA_TEST_ROOT:root}});
+  let stderr='';child.stderr.on('data',d=>stderr+=d);child.on('error',reject);
+  const timer=setTimeout(()=>{child.kill();reject(Error('Startup did not fail closed'))},15000);
+  child.on('exit',code=>{clearTimeout(timer);try{assert.equal(code,1);assert(stderr.includes(expectedError),stderr);resolve()}catch(e){reject(e)}})
+ })
+}
+await rejectsStartup('ACCOUNT_MISMATCH');let check=new Database(info.dbPath);assert.equal(check.prepare('SELECT account_id FROM db_meta').get().account_id,'SALAH-AKUN');check.close();pass('Account mismatch ditolak tanpa membuat DB kosong');
+const original=fs.readFileSync(info.dbPath);fs.writeFileSync(info.dbPath,'DATABASE RUSAK UNTUK UJI');await rejectsStartup('file is not a database');assert.equal(fs.readFileSync(info.dbPath,'utf8'),'DATABASE RUSAK UNTUK UJI');fs.writeFileSync(info.dbPath,original);pass('DB rusak tidak ditimpa/diganti diam-diam');
+fs.writeFileSync('artifacts/integration-results.json',JSON.stringify({total:count,passed:count,tests:results,profilePath:info.dbPath,note:'Linux headless simulation only; --no-sandbox test launch'},null,2));console.log(`TOTAL INTEGRASI: ${count}/${count} lulus`)
+})().catch(e=>{console.error(e);process.exitCode=1}).finally(async()=>{for(const a of apps)await a.close().catch(()=>{});});
