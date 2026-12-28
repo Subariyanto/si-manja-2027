@@ -11,9 +11,10 @@
     "typecheck": "tsc --noEmit",
     "test:reference": "python3 resources/reference/test_schema.py",
     "test:integration": "node tests/integration/electron.cjs",
-    "test": "npm run typecheck && npm run build && npm run test:reference && npm run test:integration && npm run test:schools",
+    "test": "npm run typecheck && npm run build && npm run test:reference && npm run test:integration && npm run test:schools && npm run test:mapping",
     "package:dir": "npm run build && electron-builder --dir",
-    "test:schools": "node tests/integration/schools.cjs"
+    "test:schools": "node tests/integration/schools.cjs",
+    "test:mapping": "node tests/integration/stage3.cjs"
   },
   "dependencies": {
     "better-sqlite3": "13.2.0",

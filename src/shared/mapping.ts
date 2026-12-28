@@ -1,0 +1,30 @@
+export type SourceType='RAPOR_RESMI'|'EDM'|'TKA_INTERNAL'|'ASESMEN'|'AKREDITASI'|'OBSERVASI'|'RA'|'LAINNYA'
+export const SOURCE_TYPES:SourceType[]=['RAPOR_RESMI','EDM','TKA_INTERNAL','ASESMEN','AKREDITASI','OBSERVASI','RA','LAINNYA']
+export const SOURCE_LABELS:Record<SourceType,string>={RAPOR_RESMI:'Rapor Pendidikan resmi',EDM:'EDM',TKA_INTERNAL:'Analisis Mutu Internal Berbasis TKA',ASESMEN:'Asesmen',AKREDITASI:'Akreditasi',OBSERVASI:'Observasi',RA:'Data Perkembangan Anak/Layanan RA',LAINNYA:'Lainnya'}
+export const SOURCE_ALIASES:Record<string,SourceType>={...Object.fromEntries(SOURCE_TYPES.map(t=>[SOURCE_LABELS[t].toLowerCase(),t])) as Record<string,SourceType>,'tka (olahan internal)':'TKA_INTERNAL','tka internal':'TKA_INTERNAL','data perkembangan anak/layanan ra':'RA','data perkembangan anak':'RA'}
+export type PeriodInput={id?:string;academicYear:string;semester:1|2;beginDate:string;endDate:string}
+export type PeriodUsage={baseline:number;priorities:number;visits:number;programs:number}
+export type Period=PeriodInput&{id:string;usage:PeriodUsage;used:boolean}
+export type MasterInfo={versionId:string;schemaVersion:string;releaseStatus:string;title:string;purpose:string;asOf:string;language:string;statusNote:string;storagePolicy:any;sourceLimitations:any;statuses:any[];numericScores:any[];themes:any[];indicators:any[];sources:any[];counts:{components:number;indicators:number;rubrics:number;noteOptions:number;evidenceOptions:number;sources:number;supervisionResponses:number};checks:Record<string,boolean>;consistent:boolean}
+export type BaselineInput={id?:string;schoolId:string;periodId:string;sourceType:SourceType;sourceRef:string;dataYear:number;indicatorDefinition:string;valueNum:number|null;numerator:number|null;denominator:number|null;unit:string|null;observedText:string|null;notes:string|null}
+export type Baseline=BaselineInput&{id:string}
+export type BaselineRow=Baseline&{schoolName:string;schoolLevel:string;schoolArchived:0|1;academicYear:string;semester:number;priorityCount:number}
+export type BaselineFilter={schoolId?:string;periodId?:string;sourceType?:SourceType;dataYear?:number;search?:string}
+export type BaselinePriorityRef={id:string;problem:string;priority:'TINGGI'|'SEDANG'|'RENDAH'}
+export type BaselineImportRow={row:number;data:Omit<BaselineInput,'id'|'schoolId'|'periodId'>|null;status:'valid'|'duplicate'|'invalid';messages:string[];duplicateOf?:string}
+export type BaselineImportPreview={token:string;filename:string;schoolId:string;periodId:string;rows:BaselineImportRow[];valid:number;duplicate:number;invalid:number}
+export type BaselineImportResult={success:number;duplicate:number;failed:number}
+export type PriorityLevel='TINGGI'|'SEDANG'|'RENDAH'
+export type PriorityInput={id?:string;schoolId:string;periodId:string;baselineId:string|null;problem:string;rootCause:string|null;priority:PriorityLevel;targetDefinition:string|null;targetValue:number|null;targetUnit:string|null;dueDate:string|null}
+export type Priority=PriorityInput&{id:string}
+export type PriorityRow=Priority&{schoolName:string;schoolLevel:string;schoolArchived:0|1;academicYear:string;semester:number;baselineSource:SourceType|null;baselineDefinition:string|null;baselineValue:number|null;baselineUnit:string|null;baselineText:string|null;baselineDataYear:number|null;baselineRef:string|null;missing:string[]}
+export type PriorityFilter={schoolId?:string;periodId?:string;priority?:PriorityLevel;incompleteOnly?:boolean;search?:string}
+export type SummaryPriority={id:string;problem:string;priority:PriorityLevel;baselineId:string|null;baselineLabel:string|null;baselineSource:SourceType|null;condition:string|null;targetDefinition:string|null;targetValue:number|null;targetUnit:string|null;dueDate:string|null;missing:string[]}
+export type SummarySchool={id:string;name:string;level:string;archived:0|1;baselineCount:number;baselineBySource:Record<SourceType,number>;numericCount:number;textCount:number;withReferenceCount:number;priorityCounts:Record<PriorityLevel,number>;priorityTotal:number;incompletePriorityCount:number;priorities:SummaryPriority[]}
+export type ComparableItem={schoolId:string;schoolName:string;valueNum:number}
+export type ComparableGroup={key:string;level:string;sourceType:SourceType;dataYear:number;unit:string;indicatorDefinition:string;items:ComparableItem[]}
+export type MappingSummary={periodId:string;periodLabel:string|null;entries:SummarySchool[];totals:{schools:number;withBaseline:number;withoutBaseline:number;withPriority:number;withoutPriority:number;incompletePriorities:number};comparableGroups:ComparableGroup[]}
+export type MappingAPI={periods:{list:()=>Promise<Period[]>;save:(input:PeriodInput)=>Promise<Period>;remove:(id:string)=>Promise<void>};master:{get:()=>Promise<MasterInfo>;openReference:(payload:{sourceId:string})=>Promise<void>};baseline:{list:(filter?:BaselineFilter)=>Promise<BaselineRow[]>;detail:(id:string)=>Promise<{baseline:BaselineRow;priorities:BaselinePriorityRef[]}>;save:(input:BaselineInput)=>Promise<BaselineRow>;remove:(id:string)=>Promise<void>;template:()=>Promise<{canceled:boolean}>;export:(filter?:BaselineFilter)=>Promise<{canceled:boolean;count?:number;priorities?:number}>;previewImport:(payload:{schoolId:string;periodId:string})=>Promise<BaselineImportPreview|null>;confirmImport:(payload:{token:string;confirmed:boolean;schoolId:string;periodId:string})=>Promise<BaselineImportResult>};priorities:{list:(filter?:PriorityFilter)=>Promise<PriorityRow[]>;detail:(id:string)=>Promise<PriorityRow>;save:(input:PriorityInput)=>Promise<PriorityRow>;remove:(id:string)=>Promise<void>;summary:(payload:{periodId:string})=>Promise<MappingSummary>;exportSummary:(payload:{periodId:string})=>Promise<{canceled:boolean;count?:number}>}}
+export const periodLabel=(p:{academicYear:string;semester:number})=>`${p.academicYear} · Semester ${p.semester}`
+export const priorityLabel:Record<PriorityLevel,string>={TINGGI:'Tinggi',SEDANG:'Sedang',RENDAH:'Rendah'}
+export const missingLabel:Record<string,string>={baseline:'data awal',root_cause:'akar masalah',target:'target',due_date:'tenggat'}

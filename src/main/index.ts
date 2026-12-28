@@ -3,6 +3,9 @@ import { join } from 'node:path'
 import {pathToFileURL} from 'node:url'
 import { z } from 'zod'
 import {registerSchools} from './ipc/schools'
+import {registerMapping} from './ipc/mapping'
+import {MappingRepository} from './db/repositories/mapping'
+import {MappingService} from './services/mapping'
 import {openProfile,SIMULATION_ACCOUNT} from './db/profile'
 
 app.setName('SI-MANJA 2027')
@@ -32,6 +35,7 @@ else app.whenReady().then(async()=>{
   const expectedUrl=devUrl||pathToFileURL(rendererFile).href
   function guard(event:Electron.IpcMainInvokeEvent){if(event.sender!==window?.webContents||event.senderFrame!==window.webContents.mainFrame||event.senderFrame.url.split('#')[0]!==expectedUrl.split('#')[0])throw Error('IPC_SENDER_REJECTED')}
   registerSchools(profile.db,window,guard)
+  registerMapping(profile.db,new MappingRepository(profile.db),new MappingService(new MappingRepository(profile.db),profile.master),window,guard)
   ipcMain.handle('app:info',(event,...args)=>{guard(event);if(args.length)throw Error('VALIDATION');return profile!.info()})
   ipcMain.handle('simulation:saveProfile',(event,payload)=>{
    guard(event)

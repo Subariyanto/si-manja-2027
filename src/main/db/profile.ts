@@ -64,7 +64,7 @@ export function openProfile(base:string, accountId:string, reference:string) {
   })()
  }catch(e){db.close();throw e}
  return {
-  db,dbPath,profileRoot,profileKey,
+  db,dbPath,profileRoot,profileKey,master,
   info:()=>({accountId,profileKey,dbPath,profileRoot,masterVersion:master.instrument_version,indicatorCount:(db.prepare('SELECT count(*) n FROM master_indicators').get() as any).n,themeCount:master.themes.length,schemaVersion:db.pragma('user_version',{simple:true}) as number,sqliteVersion:(db.prepare('SELECT sqlite_version() v').get() as any).v,profileName:(db.prepare('SELECT name FROM supervisor_profile WHERE singleton=1').get() as any).name,launchCount:Number((db.prepare("SELECT value FROM app_settings WHERE key='launchCount'").get() as any).value)}),
   saveProfile:(name:string)=>db.transaction(()=>{
    db.prepare('UPDATE supervisor_profile SET name=? WHERE singleton=1').run(name)

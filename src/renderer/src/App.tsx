@@ -1,6 +1,8 @@
 import React, { FormEvent, useEffect, useState } from 'react';
 import type { SchoolsAPI, SchoolStats } from '../../shared/schools';
 import SchoolsPage from './SchoolsPage';
+import MappingPage, {SettingsMaster} from './MappingPage';
+import type {MappingAPI} from '../../shared/mapping';
 
 type SimanjaInfo = {
   accountId: string;
@@ -22,6 +24,7 @@ declare global {
       info(): Promise<SimanjaInfo>;
       saveProfile(profile: { name: string }): Promise<void>;
       schools: SchoolsAPI;
+      mapping: MappingAPI;
     };
   }
 }
@@ -146,7 +149,7 @@ export default function App() {
             <article><div className="stat-icon slate"><Icon name="database"/></div><div><strong>DRAF</strong><span>Master data</span></div><small>Versi {info?.masterVersion || '—'}</small></article>
           </div>
           <div className="local-note"><Icon name="database"/><div><strong>Local-first & privat</strong><span>Tahap 2 • data simulasi saja. Fitur supervisi dan backup terenkripsi belum diaktifkan.</span></div><span className="local-pill">MODE SIMULASI</span></div>
-        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pengaturan' ? <section className="settings-page">
+        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pemetaan Mutu' ? <MappingPage api={window.simanja.mapping}/> : active === 'Pengaturan' ? <section className="settings-page">
           <div className="page-intro"><span>PREFERENSI LOKAL</span><h2>Pengaturan profil simulasi</h2><p>Atur identitas profil yang tampil di ruang kerja SI-MANJA pada perangkat ini.</p></div>
           <div className="settings-grid">
             <form className="settings-card" onSubmit={save}>
@@ -157,6 +160,7 @@ export default function App() {
             </form>
             <article className="database-card"><div className="card-title"><div className="stat-icon gold"><Icon name="database"/></div><div><h3>Penyimpanan lokal</h3><p>Informasi teknis basis data profil aktif.</p></div></div><dl><div><dt>Lokasi basis data</dt><dd data-testid="db-path">{loading ? 'Memuat…' : info?.dbPath || 'Tidak tersedia'}</dd></div><div><dt>Versi SQLite</dt><dd>{info?.sqliteVersion || '—'}</dd></div><div><dt>Versi skema</dt><dd>{info?.schemaVersion ?? '—'}</dd></div></dl></article>
           </div>
+          <SettingsMaster api={window.simanja.mapping}/>
         </section> : <section className="placeholder-page"><div className="placeholder-icon"><Icon name={menus.find(m => m[0] === active)?.[1] || 'home'} size={32}/></div><span>MODUL SI-MANJA 2027</span><h2>{active}</h2><p>Kerangka navigasi modul telah tersedia. Fitur pengelolaan data akan dikembangkan pada tahap berikutnya.</p></section>}
       </div>
     </main>
