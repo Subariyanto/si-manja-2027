@@ -3,6 +3,8 @@ import { join } from 'node:path'
 import {pathToFileURL} from 'node:url'
 import { z } from 'zod'
 import {registerSchools} from './ipc/schools'
+import {registerPlanning} from './ipc/planning'
+import {PlanningService} from './services/planning'
 import {registerMapping} from './ipc/mapping'
 import {MappingRepository} from './db/repositories/mapping'
 import {MappingService} from './services/mapping'
@@ -36,6 +38,7 @@ else app.whenReady().then(async()=>{
   function guard(event:Electron.IpcMainInvokeEvent){if(event.sender!==window?.webContents||event.senderFrame!==window.webContents.mainFrame||event.senderFrame.url.split('#')[0]!==expectedUrl.split('#')[0])throw Error('IPC_SENDER_REJECTED')}
   registerSchools(profile.db,window,guard)
   registerMapping(profile.db,new MappingRepository(profile.db),new MappingService(new MappingRepository(profile.db),profile.master),window,guard)
+  registerPlanning(profile.db,new PlanningService(profile.db),window,guard)
   ipcMain.handle('app:info',(event,...args)=>{guard(event);if(args.length)throw Error('VALIDATION');return profile!.info()})
   ipcMain.handle('simulation:saveProfile',(event,payload)=>{
    guard(event)

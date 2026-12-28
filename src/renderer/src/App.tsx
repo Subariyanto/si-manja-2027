@@ -2,6 +2,8 @@ import React, { FormEvent, useEffect, useState } from 'react';
 import type { SchoolsAPI, SchoolStats } from '../../shared/schools';
 import SchoolsPage from './SchoolsPage';
 import MappingPage, {SettingsMaster} from './MappingPage';
+import PlanningPage from './PlanningPage';
+import type {PlanningAPI} from '../../shared/planning';
 import type {MappingAPI} from '../../shared/mapping';
 
 type SimanjaInfo = {
@@ -25,6 +27,7 @@ declare global {
       saveProfile(profile: { name: string }): Promise<void>;
       schools: SchoolsAPI;
       mapping: MappingAPI;
+      planning: PlanningAPI;
     };
   }
 }
@@ -149,7 +152,7 @@ export default function App() {
             <article><div className="stat-icon slate"><Icon name="database"/></div><div><strong>DRAF</strong><span>Master data</span></div><small>Versi {info?.masterVersion || '—'}</small></article>
           </div>
           <div className="local-note"><Icon name="database"/><div><strong>Local-first & privat</strong><span>Tahap 2 • data simulasi saja. Fitur supervisi dan backup terenkripsi belum diaktifkan.</span></div><span className="local-pill">MODE SIMULASI</span></div>
-        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pemetaan Mutu' ? <MappingPage api={window.simanja.mapping}/> : active === 'Pengaturan' ? <section className="settings-page">
+        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pemetaan Mutu' ? <MappingPage api={window.simanja.mapping}/> : active === 'Program Pengawasan' ? <PlanningPage api={window.simanja.planning}/> : active === 'Pengaturan' ? <section className="settings-page">
           <div className="page-intro"><span>PREFERENSI LOKAL</span><h2>Pengaturan profil simulasi</h2><p>Atur identitas profil yang tampil di ruang kerja SI-MANJA pada perangkat ini.</p></div>
           <div className="settings-grid">
             <form className="settings-card" onSubmit={save}>

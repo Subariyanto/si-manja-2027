@@ -1,0 +1,33 @@
+import {BrowserWindow} from 'electron'
+import ExcelJS from 'exceljs'
+import {writeFile,rename,unlink} from 'node:fs/promises'
+import {dirname,join,extname} from 'node:path'
+import {randomUUID} from 'node:crypto'
+import {SOURCE_LABELS} from '../../shared/mapping'
+import {safeWrite} from './mapping-excel'
+const esc=(s:unknown)=>String(s??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
+export function planDocument(data:any,profile:any,kind:string,rpmId?:string){
+ const programs=data.programs||[],targets=data.targets||[],rpms=[...(data.rpms||[]),...(data.unscheduledRpms||[])]
+ const selected=kind==='RPM'?rpms.filter((r:any)=>r.id===rpmId):rpms
+ if(kind==='RPM'&&!selected.length)throw Error('NOT_FOUND: RPM tidak ditemukan pada lingkup rencana')
+ const titles:Record<string,string>={ANNUAL:'Program Pengawasan Tahunan',SEMESTER:'Program Pengawasan Semester',MATRIX:'Matriks Program dan Sasaran',RPM:'Rencana Pengawasan Manajerial',SCHEDULE:'Jadwal dan Rekap Rencana'}
+ const rows:any[][]=[]
+ if(kind==='ANNUAL'||kind==='SEMESTER')for(const p of programs)rows.push([p.title,p.academicYear||p.periodId,p.semester,p.objective,p.status])
+ else if(kind==='MATRIX')for(const t of targets)rows.push([t.schoolName,t.problem||'Sasaran khusus',t.baselineDefinition||t.indicatorDefinition,t.baselineValue??t.baselineText,t.baselineSourceRef||t.reference,t.targetDefinition,t.targetValue,t.targetUnit,t.dueDate,t.successMeasure,rpms.filter((r:any)=>r.targetId===t.id).map((r:any)=>`${r.title} · ${r.scheduledDate||'Belum terjadwal'} · ${r.expectedOutput||'Keluaran belum diisi'}`).join('\n')])
+ else for(const r of selected)rows.push([r.title,r.schoolName,r.programTitle,r.scheduledDate||'Belum terjadwal',Array.isArray(r.functions)?r.functions.join(', '):r.functionsJson||'',r.objective,r.activityPlan,r.expectedOutput,r.successMeasure,r.plannedEvidence])
+ const headers=kind==='ANNUAL'||kind==='SEMESTER'?['Program','Tahun ajaran/periode','Semester','Tujuan','Status rencana']:kind==='MATRIX'?['Madrasah','Masalah','Kondisi awal','Nilai/observasi','Rujukan','Target','Nilai target','Satuan','Tenggat','Ukuran keberhasilan','Kegiatan / jadwal / keluaran rencana']:['Kegiatan','Madrasah','Program','Rencana tanggal','Fungsi 3P','Tujuan','Langkah','Keluaran diharapkan','Indikator rencana','Rencana bukti']
+ const scope=(data.scopeLabel||'')+' · '+(data.periods||[]).map((p:any)=>`${p.academicYear} S${p.semester}: ${p.beginDate}–${p.endDate}`).join('; ')+(data.incompleteLabel?' · '+data.incompleteLabel:'')+' · Bulan jadwal: '+(data.coverageMonths||[]).join(', ')
+ const title=titles[kind]||'Rencana Pengawasan'
+ const note='RENCANA • SIMULASI — Bukan laporan pelaksanaan, bukan bukti keberhasilan. Penutupan administratif tidak menyatakan target tercapai. Ekspor lokal tidak terenkripsi.'
+ const rpmDetails=kind==='RPM'?selected.map((r:any)=>{const t=targets.find((t:any)=>t.id===r.targetId)||{};return `<h2>${esc(r.title)}</h2><p>Madrasah: ${esc(r.schoolName)} (${esc(r.schoolLevel)}) · Program: ${esc(r.programTitle)}<br>Prioritas: ${esc(t.problem)} · Akar masalah: ${esc(t.rootCause)}<br>Kondisi awal: ${esc(t.baselineDefinition)} · ${esc(t.baselineValue??t.baselineText)} ${esc(t.baselineUnit)}<br>Sumber: ${esc((SOURCE_LABELS as any)[t.baselineSourceType]||t.baselineSourceType)} · tahun data ${esc(t.baselineDataYear)} · ${esc(t.baselineSourceRef)}<br>Target rencana: ${esc(t.targetDefinition)} · ${esc(t.targetValue)} ${esc(t.targetUnit)} · tenggat ${esc(t.dueDate)}<br>Metode: ${esc((r.methods||[]).join(', '))}<br>Pihak yang akan dilibatkan: ${esc(r.participants)}</p>`}).join(''):'';
+ const html=`<!doctype html><html lang="id"><head><meta charset="UTF-8"><title>${esc(title)} — RENCANA SIMULASI</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><style>@page{size:A4 landscape;margin:12mm}body{font:10px Arial;color:#14352d}h1{font-size:20px;color:#047857}p{line-height:1.5;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{border:1px solid #b8cec6;padding:5px;vertical-align:top;overflow-wrap:anywhere;white-space:pre-wrap}th{background:#e4f4ec}thead{display:table-header-group}tr{break-inside:avoid}footer{margin-top:20px}.note{padding:8px;background:#fff6dc}</style></head><body><h1>${esc(title)}</h1><b>RENCANA — SIMULASI</b><p>Pengawas: ${esc(profile.name)} · ${esc(profile.institution)}<br>Lingkup: ${esc(scope)}<br>Dibuat dari data SQLite lokal. Tanggal ekspor: ${esc(new Date().toISOString().slice(0,10))}</p><p class="note">${esc(note)}</p>${rpmDetails}<table><thead><tr>${headers.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.length?rows.map(row=>`<tr>${row.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join(''):`<tr><td colspan="${headers.length}">Belum ada rencana pada lingkup ini.</td></tr>`}</tbody></table><footer>Ruang tanda tangan pengawas (kosong):<br><br><br>____________________________<p>Dokumen perencanaan; tidak ada tanda tangan atau bukti pelaksanaan yang dibuat otomatis.</p></footer></body></html>`
+ return {title,note,scope,headers,rows,html}
+}
+export async function exportPlanFile(path:string,format:'PDF'|'XLSX',document:ReturnType<typeof planDocument>){
+ if(format==='XLSX'){const wb=new ExcelJS.Workbook(),ws=wb.addWorksheet('RENCANA SIMULASI');ws.addRow([document.title]);ws.addRow(['RENCANA — SIMULASI']);ws.addRow([document.scope]);ws.addRow([document.note]);ws.addRow(document.headers);document.rows.forEach(r=>ws.addRow(r));ws.columns=document.headers.map(()=>({width:28}));ws.eachRow(r=>{r.alignment={vertical:'top',wrapText:true}});await safeWrite(path,wb);return}
+ if(extname(path).toLowerCase()!=='.pdf')throw Error('FILE_TYPE: gunakan .pdf')
+ const win=new BrowserWindow({show:false,webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,webSecurity:true}})
+ win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',e=>e.preventDefault())
+ const temp=join(dirname(path),'.simanja-'+randomUUID()+'.pdf.tmp')
+ try{await win.loadURL('data:text/html;charset=utf-8,'+encodeURIComponent(document.html));const bytes=await win.webContents.printToPDF({landscape:true,pageSize:'A4',printBackground:true,displayHeaderFooter:true,headerTemplate:'<span></span>',footerTemplate:'<div style="width:100%;text-align:center;font-size:8px">RENCANA / SIMULASI · Halaman <span class="pageNumber"></span> / <span class="totalPages"></span></div>',margins:{top:0.45,bottom:0.45,left:0.45,right:0.45}});await writeFile(temp,bytes,{flag:'wx',mode:0o600});await rename(temp,path)}catch(e){await unlink(temp).catch(()=>{});throw e}finally{win.destroy()}
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "command": "npm run typecheck",
+    "exitCode": 0
+  },
+  {
+    "command": "npm run build",
+    "exitCode": 0
+  },
+  {
+    "command": "npm run test:reference",
+    "exitCode": 0
+  },
+  {
+    "command": "xvfb-run -a npm run test:integration",
+    "exitCode": 0
+  },
+  {
+    "command": "xvfb-run -a npm run test:schools",
+    "exitCode": 0
+  },
+  {
+    "command": "xvfb-run -a npm run test:mapping",
+    "exitCode": 0
+  }
+]

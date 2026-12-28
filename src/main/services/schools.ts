@@ -16,7 +16,7 @@ export class SchoolsService {
    if(data.id&&!old)throw Error('NOT_FOUND: madrasah tidak ditemukan')
    if(this.repo.duplicate(data,data.id))throw Error('DUPLICATE: NSM atau NPSN sudah digunakan, termasuk data arsip')
    const school:School={...data,id:data.id||randomUUID(),archived:old?.archived||0}
-   if(old)this.repo.update(school);else this.repo.insert(school)
+   if(old){const linked=this.repo.db.prepare('SELECT (SELECT count(*) FROM baseline WHERE school_id=?) + (SELECT count(*) FROM priorities WHERE school_id=?) + (SELECT count(*) FROM program_targets WHERE school_id=?) + (SELECT count(*) FROM visits WHERE school_id=?) n').get(old.id,old.id,old.id,old.id) as any;if(linked.n&&(['name','nsm','npsn','level','ownership','principal','address','contact'] as const).some(k=>old[k]!==school[k]))throw Error('SCHOOL_IN_USE: identitas sudah dirujuk; revisi histori belum didukung');this.repo.update(school);}else this.repo.insert(school)
    this.repo.audit(school.id,old?'UPDATE':'CREATE');return school
   })()
  }

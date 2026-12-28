@@ -1,0 +1,53 @@
+{
+  "passed": 12,
+  "tests": [
+    {
+      "name": "Upgrade database Tahap3 berisi data tetap utuh",
+      "status": "passed"
+    },
+    {
+      "name": "Fixture MA TKA agregat2026 dan RA layanan relevan periode2027",
+      "status": "passed"
+    },
+    {
+      "name": "CRUD draf program, stale update, aktivasi belum lengkap ditolak",
+      "status": "passed"
+    },
+    {
+      "name": "Pratinjau dua prioritas, konfirmasi atomik, duplikasi target ditolak",
+      "status": "passed"
+    },
+    {
+      "name": "Edit target tidak mengubah sumber; kelengkapan dan aktivasi valid",
+      "status": "passed"
+    },
+    {
+      "name": "RPM valid, tanggal invalid dan scope periode ditolak, jadwal kosong draf",
+      "status": "passed"
+    },
+    {
+      "name": "Konflik lintas madrasah diperingatkan dan perubahan jadwal wajib alasan",
+      "status": "passed"
+    },
+    {
+      "name": "Aktivasi/penutupan administratif melindungi rencana dan tidak membuat visit",
+      "status": "passed"
+    },
+    {
+      "name": "Ringkasan kalender/tahun ajaran unik, belum terjadwal bukan terlaksana",
+      "status": "passed"
+    },
+    {
+      "name": "Ekspor PDF A4 dan XLSX rencana lokal tanpa tanda tangan palsu",
+      "status": "passed"
+    },
+    {
+      "name": "UI empat tab dan screenshot simulasi",
+      "status": "passed"
+    },
+    {
+      "name": "Persistensi restart, isolasi akun, integrity FK",
+      "status": "passed"
+    }
+  ]
+}

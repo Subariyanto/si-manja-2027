@@ -6,7 +6,7 @@ import {previewSchoolsExcel,writeSchoolsExcel} from '../services/schools-excel'
 import type Database from 'better-sqlite3'
 export function registerSchools(db:Database.Database,window:BrowserWindow,guard:(event:IpcMainInvokeEvent)=>void){
  const service=new SchoolsService(new SchoolsRepository(db))
- const safe=(channel:string,fn:(payload:any)=>unknown)=>ipcMain.handle(channel,async(event,...args)=>{guard(event);if(args.length>1)throw Error('VALIDATION');try{return await fn(args[0])}catch(e){if(e instanceof z.ZodError)throw Error('VALIDATION: '+e.issues.map(i=>i.path.join('.')+': '+i.message).join('; '));const message=e instanceof Error?e.message:'';if(/^(DUPLICATE|NOT_FOUND|PREVIEW_EXPIRED|IMPORT_LIMIT|FILE_INVALID|FILE_TYPE|HEADER_INVALID|SHEET_EMPTY)/.test(message))throw Error(message);throw Error('OPERATION_FAILED: perubahan belum tersimpan atau berkas tidak dapat diproses')}})
+ const safe=(channel:string,fn:(payload:any)=>unknown)=>ipcMain.handle(channel,async(event,...args)=>{guard(event);if(args.length>1)throw Error('VALIDATION');try{return await fn(args[0])}catch(e){if(e instanceof z.ZodError)throw Error('VALIDATION: '+e.issues.map(i=>i.path.join('.')+': '+i.message).join('; '));const message=e instanceof Error?e.message:'';if(/^(SCHOOL_IN_USE|DUPLICATE|NOT_FOUND|PREVIEW_EXPIRED|IMPORT_LIMIT|FILE_INVALID|FILE_TYPE|HEADER_INVALID|SHEET_EMPTY)/.test(message))throw Error(message);throw Error('OPERATION_FAILED: perubahan belum tersimpan atau berkas tidak dapat diproses')}})
  safe('schools:list',p=>service.repo.list(filterSchema.parse(p||{})))
  safe('schools:stats',p=>{z.undefined().parse(p);return service.repo.stats()})
  safe('schools:save',p=>service.save(p))
