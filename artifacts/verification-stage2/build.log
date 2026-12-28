@@ -1,0 +1,31 @@
+COMMAND: npm run build
+START: 2026-12-28T08:30:37.291Z
+
+> si-manja-2027@0.1.0 build
+> electron-vite build
+
+vite v8.4.6 building ssr environment for production...
+transforming...
+✓ 7 modules transformed.
+rendering chunks...
+out/main/index.js  25.39 kB
+
+✓ built in 247ms
+vite v8.4.6 building ssr environment for production...
+transforming...
+✓ 2 modules transformed.
+rendering chunks...
+out/preload/index.js  0.92 kB
+
+✓ built in 61ms
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 17 modules transformed.
+rendering chunks...
+out/renderer/index.html                   0.66 kB
+out/renderer/assets/index-DLYNuwnL.css   16.53 kB
+out/renderer/assets/index-C_h3gVIq.js   608.90 kB
+
+✓ built in 205ms
+
+EXIT_CODE: 0

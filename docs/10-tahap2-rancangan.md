@@ -1,0 +1,13 @@
+# Tahap 2 — Madrasah Binaan: rancangan dan batas
+
+Mulai dari checkpoint stage1-verified. Tabel `schools` sudah memiliki seluruh kolom dan constraint UNIQUE NSM/NPSN; **tidak perlu perubahan skema atau migrasi**, user_version tetap 1. Database lama tidak dihapus. Master dan skema referensi tidak diubah.
+
+Lapisan: renderer → preload API sempit schools.* → IPC guard sender/main frame → validasi Zod strict → SchoolsService → SchoolsRepository → prepared statements SQLite. Identitas/path akun berasal dari main, tidak diterima dari renderer. Audit CREATE/UPDATE/ARCHIVE/REACTIVATE/IMPORT berada dalam transaksi mutasi.
+
+Tidak ada operasi hapus permanen. Arsip hanya mengubah archived; relasi program/kunjungan tetap utuh. NSM/NPSN kosong = NULL, nilai teks digit (nol awal dipertahankan); tidak membuat nomor fiktif, tidak mewajibkan panjang resmi sebelum validasi aturan disepakati. Constraint unik mencakup madrasah arsip.
+
+Excel: dialog native hanya dari main; renderer tidak menerima API baca path bebas. XLSX lokal maksimum 10 MB, 5000 baris, 32 kolom, maksimal 300 entri ZIP/40 MB total isi terdeklarasi/20 MB per entri, file reguler bukan symlink; header template wajib. Angka NSM/NPSN/kontak bertipe numerik ditolak (risiko nol awal hilang), formula/link/rich text ditolak. Parser ExcelJS tidak mengeksekusi formula. Pratinjau di main mempunyai token acak, kedaluwarsa 15 menit, hanya satu preview terakhir. Konfirmasi harus literal true. Hanya baris valid disimpan, duplikat tidak ditimpa; cek duplikat ulang saat commit. Impor semua baris valid dan audit dilakukan dalam satu transaksi. Kegagalan storage membatalkan seluruh transaksi; bukan laporan sukses parsial palsu. Ekspor semua madrasah termasuk arsip berupa daftar identitas, bukan backup database. Template tidak berisi contoh nomor fiktif. Berkas ditulis melalui staging pada direktori tujuan dan rename.
+
+Tahap ini tidak membuka fitur pemetaan, program atau supervisi. Detail hanya membaca riwayat yang benar-benar tersimpan. Data simulasi saja; tidak ada klien VPS, telemetry, browser storage atau sinkronisasi. Backup terenkripsi/restore dan enkripsi aktif tetap fase pengamanan sebelum produksi. Pengujian Linux headless, bukan sertifikasi Windows/macOS.
+
+Audit dependensi awal mendeteksi advisori unzipper dan uuid bawaan ExcelJS. Override terkunci unzipper 0.12.5 dan uuid 11.1.1 diterapkan, audit runtime menjadi 0 temuan. Batas ZIP berdasarkan ukuran terdeklarasi adalah mitigasi awal, bukan bukti tahan seluruh arsip berbahaya; hardening parsing berisolasi tetap sebelum produksi. Dialog native dimock pada proses pengujian saja agar pemilihan file reproducible; UX dialog OS target tetap perlu QA Windows/macOS.

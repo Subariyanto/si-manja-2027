@@ -1,0 +1,9 @@
+export type SchoolInput={id?:string;name:string;nsm:string|null;npsn:string|null;level:'RA'|'MI'|'MTs'|'MA'|'MAK';ownership:'NEGERI'|'SWASTA';principal:string|null;address:string|null;contact:string|null}
+export type School=SchoolInput&{id:string;archived:0|1}
+export type SchoolFilter={search?:string;level?:string;ownership?:string;archived?:'active'|'archived'|'all'}
+export type SchoolStats={total:number;RA:number;MI:number;MTs:number;MA:number;MAK:number}
+export type ImportRow={row:number;data:SchoolInput|null;status:'valid'|'duplicate'|'invalid';messages:string[]}
+export type ImportPreview={token:string;filename:string;rows:ImportRow[];valid:number;duplicate:number;invalid:number}
+export type ImportResult={success:number;duplicate:number;failed:number}
+export type SchoolDetail={school:School;history:{id:string;visit_date:string;mode:string;state:string}[]}
+export type SchoolsAPI={list:(filter?:SchoolFilter)=>Promise<School[]>;stats:()=>Promise<SchoolStats>;save:(data:SchoolInput)=>Promise<School>;archive:(data:{id:string;archived:boolean})=>Promise<void>;detail:(id:string)=>Promise<SchoolDetail>;template:()=>Promise<{canceled:boolean}>;export:()=>Promise<{canceled:boolean;count?:number}>;previewImport:()=>Promise<ImportPreview|null>;confirmImport:(data:{token:string;confirmed:boolean})=>Promise<ImportResult>}

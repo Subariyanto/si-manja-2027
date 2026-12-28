@@ -1,0 +1,24 @@
+COMMAND: xvfb-run -a npm run test:schools
+START: 2026-12-28T08:30:45.528Z
+
+> si-manja-2027@0.1.0 test:schools
+> node tests/integration/schools.cjs
+
+LULUS - Tambah dan edit menyimpan seluruh 8 field, null kosong, serta UUID
+LULUS - Validasi field wajib dan payload ketat menolak data cacat
+LULUS - NSM/NPSN duplikat ditolak termasuk milik madrasah arsip
+LULUS - Nol awal identitas dipertahankan sebagai teks
+LULUS - Excel valid menghasilkan pratinjau lalu konfirmasi menyimpan baris valid
+LULUS - Pratinjau impor menandai invalid, identitas numerik, serta duplikat database/intra-berkas
+LULUS - Impor menolak tanpa konfirmasi/token palsu, menghitung hasil, dan rollback atomik
+LULUS - Ekspor dan template XLSX dapat diparse dengan header persis
+LULUS - Pencarian dan filter jenjang/status/arsip bekerja dan lolos ownership
+LULUS - Arsip dan aktivasi kembali tidak menghapus madrasah
+LULUS - Relasi visit/program terlindungi dan tetap ada setelah arsip
+LULUS - Data madrasah bertahan setelah restart Electron
+LULUS - Akun berbeda terisolasi pada database berbeda
+LULUS - Statistik API dan hitungan dashboard memakai jumlah aktif aktual
+LULUS - UI formulir, tabel, impor, dan screenshot Stage 2 berfungsi
+TOTAL MADRASAH: 15/15 lulus
+
+EXIT_CODE: 0

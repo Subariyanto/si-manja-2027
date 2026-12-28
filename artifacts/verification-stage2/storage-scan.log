@@ -1,0 +1,5 @@
+COMMAND: node tests/verify-storage.cjs
+START: 2026-12-28T08:30:51.616Z
+PASS: no localStorage/sessionStorage/IndexedDB references in application source or built bundles; 21 files scanned
+
+EXIT_CODE: 0

@@ -1,0 +1,24 @@
+COMMAND: xvfb-run -a npm run test:integration
+START: 2026-12-28T08:30:38.892Z
+
+> si-manja-2027@0.1.0 test:integration
+> node tests/integration/electron.cjs
+
+LULUS - Electron berjalan dan DB/folder fisik otomatis terbentuk
+LULUS - Master 8 komponen /24 indikator dan skema v1 dimuat
+LULUS - sandbox/contextIsolation aktif; Node tidak tersedia di renderer
+LULUS - Delapan menu navigasi berfungsi
+LULUS - Simpan profil via UI dan baca melalui IPC
+LULUS - Payload IPC invalid/ID akun dari renderer ditolak
+LULUS - CSP menolak jaringan eksternal sebelum pengiriman
+LULUS - Tutup/buka ulang dan hapus cache tidak menghilangkan data SQLite
+LULUS - Lokasi DB terlihat dan screenshot awal tersimpan
+LULUS - Dua identitas simulasi mempunyai DB dan profil terpisah
+LULUS - WAL, foreign key dan integritas DB valid
+LULUS - Transaksi gagal rollback tanpa merusak profil
+LULUS - Migrasi v1 memiliki hash acuan yang tepat
+LULUS - Account mismatch ditolak tanpa membuat DB kosong
+LULUS - DB rusak tidak ditimpa/diganti diam-diam
+TOTAL INTEGRASI: 15/15 lulus
+
+EXIT_CODE: 0
