@@ -1,0 +1,44 @@
+(node:1356582) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS [10] real tagged Stage6 SQLite upgrades additively while schemaVersion4 and old migrations remain
+UNEXPECTED REJECTION TEXT Error: page.evaluate: Error: Error invoking remote method 'reports:preview': [
+  {
+    "origin": "number",
+    "code": "too_big",
+    "maximum": 4,
+    "inclusive": true,
+    "path": [
+      "quarter"
+    ],
+    "message": "Too big: expected number to be <=4"
+  },
+  {
+    "code": "custom",
+    "message": "QUARTER_REQUIRES_YEAR",
+    "path": []
+  }
+]
+FAIL [1] five empty report kinds and invalid/date/semester/quarter filters expose no fabricated facts
+AssertionError [ERR_ASSERTION]: expected rejection /VALIDATION|INVALID|NOT_FOUND|STALE|EXPIRED|REQUIRED|SCOPE|SELECT|SNAPSHOT|HASH|ACCOUNT|FILE|ENOENT|EACCES|PERMISSION|METADATA|OPERATION_FAILED|Unrecognized|Invalid|invalid|MISMATCH/i
+    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:60:815
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:60:2)
+PASS [2/3] fixture snapshot has original identities, canonical hash, four scope 1/2/3/BB
+PASS [2] active profile and school changes do not rewrite historical report identity or master
+PASS [2] corrupt final snapshot blocked at preview and already-reviewed export, no success metadata
+PASS [3] BT BB TR zero unconfirmed and outside scope preserve source metric denominators
+PASS [4] independent visits are two activities/one school, correction draft does not supersede; final correction deduplicates
+PASS [5] program plans remain separate from actual RPM realization; two finals do not realize one RPM twice
+PASS [6] exact RTL 3/5 administrative 60%, valid closure guards and immutable evaluation snapshots
+PASS [7] RHK requires explicit scoped actual activity selection and contains original references only
+PASS [8] actual five-kind PDF/XLSX parsed by pdfinfo pdftotext and ExcelJS with source numbers and text
+PASS [8] long factual note PDF spans pages and preserves final sentinels; user-like formula text remains literal
+PASS [9] native cancellation and rejected overwrite leave bytes/history unchanged; invalid paths and inputs fail closed
+PASS [9] destination disappearance during PDF generation fails without success metadata or process staging residue
+PASS [9] source change during native chooser invalidates preview; no export or log succeeds
+PASS [1/UI] five actual report previews expose source/filter controls and screenshot asserted kind content
+PASS [1/UI] native dialog cancellation in actual UI does not claim saved or add history
+PASS [10] exports never mutate frozen source rows, browser storage absent and runtime security preserved
+PASS [10] metadata history survives restart; tokens expire across restart/account and open path integrity restricted
+PASS [10] legacy 172-file hashes, master/schema references and stage1 through stage6 tag targets unchanged
+Stage7 reports 19/20; evidence /home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-vhKKcz

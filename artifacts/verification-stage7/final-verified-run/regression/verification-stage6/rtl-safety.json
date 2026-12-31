@@ -1,0 +1,57 @@
+{
+  "suite": "rtl-safety",
+  "root": "/tmp/simanja-rtl-hGspDp",
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "tests": [
+    {
+      "name": "independent real FINAL supervision fixture, immutable origin and strict input shape",
+      "status": "passed"
+    },
+    {
+      "name": "numeric MIN MAX EXACT RANGE boundaries, zero and missing data never fabricated",
+      "status": "passed"
+    },
+    {
+      "name": "noncomparable definition/unit/source and renderer comparable=false cannot claim achieved",
+      "status": "passed"
+    },
+    {
+      "name": "account identity guard rejects existing-profile mismatch",
+      "status": "passed"
+    },
+    {
+      "name": "transaction fault rolls back verification, aggregate revision and audit atomically",
+      "status": "passed"
+    },
+    {
+      "name": "target locked after verification; linked followup requires same finding and reason",
+      "status": "passed"
+    },
+    {
+      "name": "closure fault rolls back closure snapshot, state, revisions and audit",
+      "status": "passed"
+    },
+    {
+      "name": "CLOSED raw SQL locks progress/verifications/links/files/targets and snapshot deletion",
+      "status": "passed"
+    },
+    {
+      "name": "evaluation stale/double-click and audit failure roll back snapshot and cycle candidates",
+      "status": "passed"
+    },
+    {
+      "name": "actual tagged Stage5 v3 upgrades to v4 preserving existing data and v1-v3 hashes",
+      "status": "passed"
+    },
+    {
+      "name": "actual Stage5 migration injected ledger failure rolls back every v4 DDL and user_version",
+      "status": "passed"
+    },
+    {
+      "name": "v4 migration hash tamper rejects startup without repair or partial migration",
+      "status": "passed"
+    }
+  ]
+}

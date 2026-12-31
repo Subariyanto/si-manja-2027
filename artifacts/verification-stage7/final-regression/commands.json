@@ -1,0 +1,91 @@
+[
+  {
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "seconds": 0.9
+  },
+  {
+    "command": "npm run build",
+    "exitCode": 0,
+    "seconds": 1.1
+  },
+  {
+    "command": "npm run test:reference",
+    "exitCode": 0,
+    "seconds": 0.4
+  },
+  {
+    "command": "xvfb-run -a npm run test:integration",
+    "exitCode": 0,
+    "seconds": 7.9
+  },
+  {
+    "command": "xvfb-run -a npm run test:schools",
+    "exitCode": 0,
+    "seconds": 7.0
+  },
+  {
+    "command": "xvfb-run -a npm run test:mapping",
+    "exitCode": 0,
+    "seconds": 7.1
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/history-gate.cjs",
+    "exitCode": 0,
+    "seconds": 6.3
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/planning.cjs",
+    "exitCode": 0,
+    "seconds": 5.5
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/planning-safety.cjs",
+    "exitCode": 0,
+    "seconds": 4.8
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision.cjs",
+    "exitCode": 0,
+    "seconds": 5.7
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision-safety.cjs",
+    "exitCode": 0,
+    "seconds": 14.9
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision-ui.cjs",
+    "exitCode": 0,
+    "seconds": 19.1
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl.cjs",
+    "exitCode": 0,
+    "seconds": 11.0
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl-safety.cjs",
+    "exitCode": 0,
+    "seconds": 10.3
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl-evidence.cjs",
+    "exitCode": 0,
+    "seconds": 3.2
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl-ui.cjs",
+    "exitCode": 0,
+    "seconds": 21.9
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl6a-regression.cjs",
+    "exitCode": 0,
+    "seconds": 9.9
+  },
+  {
+    "command": "npm audit --omit=dev --json",
+    "exitCode": 0
+  }
+]

@@ -1,0 +1,19 @@
+Title:           Rekapitulasi Supervisi
+Creator:         Chromium
+Producer:        Skia/PDF m156
+CreationDate:    Thu Dec 31 02:06:10 2026 UTC
+ModDate:         Thu Dec 31 02:06:10 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           6
+Encrypted:       no
+Page size:       841.92 x 594.96 pts (A4)
+Page rot:        0
+File size:       62148 bytes
+Optimized:       no
+PDF version:     1.4

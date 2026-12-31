@@ -1,0 +1,527 @@
+Tindak Lanjut dan Evaluasi
+ SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+Waktu data: 2026-12-31T02:06:12.069Z · Kalender Asia/Jakarta
+
+Identitas: {"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas
+Madrasah Kabupaten Jember","district":"Jember"}
+Filter: {"kind":"RTL","schoolId":"8c861052-1242-4df8-a703-529c5f51d7af"}
+
+
+Temuan terkonfirmasi dan keputusan pengawas
+
+        Madrasah                  Temuan                 Rekomendasi                Tindakan tercatat      Keputusan terakhir               Alasan
+
+ SIMULASI RTL MA           SIMULASI temuan           SIMULASI telaah            1                          CREATE                   Explicit confirmed
+ daee7bf8                  SM04                      lanjut                                                                         action
+
+ SIMULASI RTL MA           SIMULASI temuan           SIMULASI telaah            1                          CREATE                   Explicit confirmed
+ daee7bf8                  SM01                      lanjut                                                                         action
+
+ SIMULASI RTL MA           SIMULASI temuan           SIMULASI telaah            1                          CREATE                   Explicit confirmed
+ daee7bf8                  SM03                      lanjut                                                                         action
+
+ SIMULASI RTL MA           SIMULASI temuan           SIMULASI telaah            1                          CREATE                   Explicit confirmed
+ daee7bf8                  SM05                      lanjut                                                                         action
+
+ SIMULASI RTL MA           SIMULASI temuan           SIMULASI telaah            1                          CREATE                   Explicit confirmed
+ daee7bf8                  SM02                      lanjut                                                                         action
+
+
+
+Kondisi aktual RTL — bukan klaim kondisi historis
+
+   ID      Madra       Temu      Tinda       PIC      Tengg     Target     Defini      Progr     Verifik   Kesim     Hasil     Status     Integri    Sumb
+            sah          an       kan                   at                  si /         es        asi     pulan     aktual                 tas         er
+                      terkon                                               pemb        aktual      sah                                                final
+                      firmas                                               andin                 terakh
+                          i                                                 g/                      ir
+                                                                           satua
+                                                                             n
+
+ 1487a     SIMUL      SIMUL     SIMUL      SIMUL     2026-      SIMUL     {"basel      2026-     2026-     TERC      SIMUL     CLOS       CLOS       1dc9a
+ b06-      ASI        ASI       ASI        ASI       12-15      ASI       ineDes       12-31:    12-31     APAI      ASI       ED         ED         7de-
+ b9c4-     RTL        temua     telaah     penan                jumlah    criptio      SIMUL                         hasil                valid      79f6-
+ 4085-     MA         n         ulang      ggung                dokum     n":"SI       ASI                           pengu                           4654-
+ 819c-     daee7      SM01      dokum      jawab                en        MULA         pelaks                        kuran                           a111-
+ e5a99     bf8                  en                              ditelaa   SI           anaan                         fixture                         441dfa
+ 0cf4e2                                                         h         baseli       dicatat                                                       46ffc8
+ 9                                                                        ne nol       eksplis
+                                                                          dokum        it
+                                                                          en","b
+                                                                          aselin
+                                                                          eValue
+                                                                          ":0,"co
+                                                                          mpara
+                                                                          bility":"
+                                                                          SIMUL
+                                                                          ASI
+                                                                          definisi
+                                                                          , unit,
+                                                                          popula
+                                                                          si dan
+                                                                          metod
+                                                                          e
+                                                                          sama",
+                                                                          "criteri
+                                                                          a":"SI
+                                                                          MULA
+                                                                          SI
+                                                                          pengu
+                                                                          kuran
+                                                                          jumlah
+                                                                          dokum
+                                                                          en
+                                                                          sesuai
+                                                                          registe
+                                                                          r","defi
+                                                                          nition":
+                                                                          "SIMU
+                                                                          LASI
+
+
+ SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1487ab06-b9c4-4085-819c-e5a990cf4e29","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+                         441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca59 · Halaman 1 / 6
+  ID      Madra       Temu      Tinda       PIC      Tengg     Target     Defini     Progr     Verifik   Kesim      Hasil     Status     Integri    Sumb
+           sah          an       kan                   at                  si /        es        asi     pulan      aktual                 tas         er
+                     terkon                                               pemb       aktual      sah                                                 final
+                     firmas                                               andin                terakh
+                         i                                                 g/                     ir
+                                                                          satua
+                                                                            n
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         ditelaa
+                                                                         h","dir
+                                                                         ection"
+                                                                         :"MIN",
+                                                                         "kind":
+                                                                         "NUM
+                                                                         ERIC",
+                                                                         "sourc
+                                                                         e":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         registe
+                                                                         r
+                                                                         fixture
+                                                                         lokal","
+                                                                         unit":"
+                                                                         dokum
+                                                                         en","u
+                                                                         pperV
+                                                                         alue":n
+                                                                         ull,"val
+                                                                         ue":5}
+
+18ab3     SIMUL      SIMUL     SIMUL      SIMUL     2026-      SIMUL     {"basel     2026-     2026-     TERC       SIMUL     CLOS       CLOS      1dc9a
+14b-      ASI        ASI       ASI        ASI       12-15      ASI       ineDes      12-31:    12-31     APAI       ASI       ED         ED        7de-
+fc5f-     RTL        temua     telaah     penan                jumlah    criptio     SIMUL                          hasil                valid     79f6-
+46b7-     MA         n         ulang      ggung                dokum     n":"SI      ASI                            pengu                          4654-
+88dc-     daee7      SM02      dokum      jawab                en        MULA        pelaks                         kuran                          a111-
+f82722    bf8                  en                              ditelaa   SI          anaan                          fixture                        441dfa
+2b985                                                          h         baseli      dicatat                                                       46ffc8
+1                                                                        ne nol      eksplis
+                                                                         dokum       it
+                                                                         en","b
+                                                                         aselin
+                                                                         eValue
+                                                                         ":0,"co
+                                                                         mpara
+                                                                         bility":"
+                                                                         SIMUL
+                                                                         ASI
+                                                                         definisi
+                                                                         , unit,
+                                                                         popula
+                                                                         si dan
+                                                                         metod
+                                                                         e
+                                                                         sama",
+                                                                         "criteri
+                                                                         a":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         pengu
+                                                                         kuran
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         sesuai
+                                                                         registe
+                                                                         r","defi
+                                                                         nition":
+                                                                         "SIMU
+                                                                         LASI
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         ditelaa
+                                                                         h","dir
+                                                                         ection"
+                                                                         :"MIN",
+                                                                         "kind":
+                                                                         "NUM
+                                                                         ERIC",
+                                                                         "sourc
+                                                                         e":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         registe
+                                                                         r
+                                                                         fixture
+                                                                         lokal","
+
+
+SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1487ab06-b9c4-4085-819c-e5a990cf4e29","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+                        441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca59 · Halaman 2 / 6
+  ID      Madra       Temu      Tinda       PIC      Tengg     Target     Defini     Progr     Verifik   Kesim      Hasil     Status     Integri    Sumb
+           sah          an       kan                   at                  si /        es        asi     pulan      aktual                 tas         er
+                     terkon                                               pemb       aktual      sah                                                 final
+                     firmas                                               andin                terakh
+                         i                                                 g/                     ir
+                                                                          satua
+                                                                            n
+                                                                         unit":"
+                                                                         dokum
+                                                                         en","u
+                                                                         pperV
+                                                                         alue":n
+                                                                         ull,"val
+                                                                         ue":5}
+
+5c1a8     SIMUL      SIMUL     SIMUL      SIMUL     2026-      SIMUL     {"basel     2026-     —         BELU       Belum     REVIE      Opera     1dc9a
+765-      ASI        ASI       ASI        ASI       12-15      ASI       ineDes      12-31:              M_TE       terukur   W          sional    7de-
+fcdf-     RTL        temua     telaah     penan                jumlah    criptio     SIMUL               RUKU       /                              79f6-
+435b-     MA         n         ulang      ggung                dokum     n":"SI      ASI                 R          verifik                        4654-
+81d5-     daee7      SM04      dokum      jawab                en        MULA        pelaks                         asi                            a111-
+b7a14     bf8                  en                              ditelaa   SI          anaan                          tidak                          441dfa
+18e88                                                          h         baseli      dicatat                        berlak                         46ffc8
+6e                                                                       ne nol      eksplis                        u
+                                                                         dokum       it
+                                                                         en","b      2026-
+                                                                         aselin      12-31:
+                                                                         eValue      SIMUL
+                                                                         ":0,"co     ASI
+                                                                         mpara       progre
+                                                                         bility":"   s baru
+                                                                         SIMUL       pada
+                                                                         ASI         tangga
+                                                                         definisi    l sama
+                                                                         , unit,     memb
+                                                                         popula      atalka
+                                                                         si dan      n
+                                                                         metod       verifik
+                                                                         e           asi
+                                                                         sama",      sebelu
+                                                                         "criteri    mnya
+                                                                         a":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         pengu
+                                                                         kuran
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         sesuai
+                                                                         registe
+                                                                         r","defi
+                                                                         nition":
+                                                                         "SIMU
+                                                                         LASI
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         ditelaa
+                                                                         h","dir
+                                                                         ection"
+                                                                         :"MIN",
+                                                                         "kind":
+                                                                         "NUM
+                                                                         ERIC",
+                                                                         "sourc
+                                                                         e":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         registe
+                                                                         r
+                                                                         fixture
+                                                                         lokal","
+                                                                         unit":"
+                                                                         dokum
+                                                                         en","u
+                                                                         pperV
+                                                                         alue":n
+                                                                         ull,"val
+                                                                         ue":5}
+
+a5c36     SIMUL      SIMUL     SIMUL      SIMUL     2026-      SIMUL     {"basel     2026-     2026-     TERC       SIMUL     CLOS       CLOS      1dc9a
+93e-      ASI        ASI       ASI        ASI       12-15      ASI       ineDes      12-31:    12-31     APAI       ASI       ED         ED        7de-
+c02c-     RTL        temua     telaah     penan                jumlah    criptio     SIMUL                          hasil                valid     79f6-
+48ae-     MA         n         ulang      ggung                dokum     n":"SI      ASI                            pengu                          4654-
+b6ce-     daee7      SM03      dokum      jawab                en        MULA        pelaks                         kuran                          a111-
+ca9c5f    bf8                  en                              ditelaa   SI          anaan                          fixture                        441dfa
+48233                                                          h         baseli      dicatat                                                       46ffc8
+7                                                                        ne nol      eksplis
+                                                                         dokum       it
+                                                                         en","b
+
+SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1487ab06-b9c4-4085-819c-e5a990cf4e29","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+                        441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca59 · Halaman 3 / 6
+  ID      Madra       Temu      Tinda       PIC      Tengg     Target     Defini     Progr     Verifik   Kesim      Hasil     Status     Integri    Sumb
+           sah          an       kan                   at                  si /        es        asi     pulan      aktual                 tas         er
+                     terkon                                               pemb       aktual      sah                                                 final
+                     firmas                                               andin                terakh
+                         i                                                 g/                     ir
+                                                                          satua
+                                                                            n
+                                                                         aselin
+                                                                         eValue
+                                                                         ":0,"co
+                                                                         mpara
+                                                                         bility":"
+                                                                         SIMUL
+                                                                         ASI
+                                                                         definisi
+                                                                         , unit,
+                                                                         popula
+                                                                         si dan
+                                                                         metod
+                                                                         e
+                                                                         sama",
+                                                                         "criteri
+                                                                         a":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         pengu
+                                                                         kuran
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         sesuai
+                                                                         registe
+                                                                         r","defi
+                                                                         nition":
+                                                                         "SIMU
+                                                                         LASI
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         ditelaa
+                                                                         h","dir
+                                                                         ection"
+                                                                         :"MIN",
+                                                                         "kind":
+                                                                         "NUM
+                                                                         ERIC",
+                                                                         "sourc
+                                                                         e":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         registe
+                                                                         r
+                                                                         fixture
+                                                                         lokal","
+                                                                         unit":"
+                                                                         dokum
+                                                                         en","u
+                                                                         pperV
+                                                                         alue":n
+                                                                         ull,"val
+                                                                         ue":5}
+
+ce72b     SIMUL      SIMUL     SIMUL      SIMUL     2026-      SIMUL     {"basel               —         BELU       Belum     OPEN       Opera     1dc9a
+0de-      ASI        ASI       ASI        ASI       12-15      ASI       ineDes                          M_TE       terukur              sional    7de-
+b86c-     RTL        temua     telaah     penan                jumlah    criptio                         RUKU       /                              79f6-
+4eeb-     MA         n         ulang      ggung                dokum     n":"SI                          R          verifik                        4654-
+92d5-     daee7      SM05      dokum      jawab                en        MULA                                       asi                            a111-
+5214e     bf8                  en                              ditelaa   SI                                         tidak                          441dfa
+da0ba                                                          h         baseli                                     berlak                         46ffc8
+1a                                                                       ne nol                                     u
+                                                                         dokum
+                                                                         en","b
+                                                                         aselin
+                                                                         eValue
+                                                                         ":0,"co
+                                                                         mpara
+                                                                         bility":"
+                                                                         SIMUL
+                                                                         ASI
+                                                                         definisi
+                                                                         , unit,
+                                                                         popula
+                                                                         si dan
+                                                                         metod
+                                                                         e
+                                                                         sama",
+                                                                         "criteri
+                                                                         a":"SI
+                                                                         MULA
+                                                                         SI
+
+
+SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1487ab06-b9c4-4085-819c-e5a990cf4e29","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+                        441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca59 · Halaman 4 / 6
+    ID     Madra       Temu       Tinda       PIC    Tengg     Target     Defini    Progr         Verifik   Kesim      Hasil    Status     Integri     Sumb
+            sah          an        kan                 at                  si /       es            asi     pulan      aktual                tas          er
+                      terkon                                              pemb      aktual          sah                                                 final
+                      firmas                                              andin                   terakh
+                          i                                                g/                        ir
+                                                                          satua
+                                                                            n
+                                                                         pengu
+                                                                         kuran
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         sesuai
+                                                                         registe
+                                                                         r","defi
+                                                                         nition":
+                                                                         "SIMU
+                                                                         LASI
+                                                                         jumlah
+                                                                         dokum
+                                                                         en
+                                                                         ditelaa
+                                                                         h","dir
+                                                                         ection"
+                                                                         :"MIN",
+                                                                         "kind":
+                                                                         "NUM
+                                                                         ERIC",
+                                                                         "sourc
+                                                                         e":"SI
+                                                                         MULA
+                                                                         SI
+                                                                         registe
+                                                                         r
+                                                                         fixture
+                                                                         lokal","
+                                                                         unit":"
+                                                                         dokum
+                                                                         en","u
+                                                                         pperV
+                                                                         alue":n
+                                                                         ull,"val
+                                                                         ue":5}
+
+
+
+Pembentuk penyelesaian operasional
+
+ Temuan         Tindaka        OPEN       IN_PRO     REVIEW       CLOSED       Terlamb          Belum       Legacy       Penyebu    Penyele           Penyele
+  dalam            n                      GRESS                    valid          at           terukur      dikecual        t        saian             saian
+ cakupan        operasio                                                       operasio       operasio        ikan                    (%)              (%) —
+                  nal                                                            nal             nal                                                 tampilan
+                                                                                                                                                     Indonesi
+                                                                                                                                                         a
+
+5               5          1              0         1             3            2              2             0            5          60,0             60,0%
+
+
+
+Snapshot evaluasi terkonfirmasi tersimpan (tidak diubah)
+
+           ID                  Tanggal snapshot            SHA-256                  Revisi saat                  Filter asli                 Alasan
+                                                                                    konfirmasi
+
+5dbbcb30-d9b3-             2026-12-                 652488243681e8f7b0         49                           {"periodId":"40a7f46b   SIMULASI evaluasi
+43e3-bbe7-                 31T02:06:08.896Z         afeadb4faff0ca1bf951                                    -1afe-4c3a-a5de-        laporan ditinjau
+89797ca9b789                                        3a8dacd3549aa3420                                       52e73138c526","scho
+                                                    b2f8bb86f                                               olId":"8c861052-
+                                                                                                            1242-4df8-a703-
+                                                                                                            529c5f51d7af"}
+
+
+
+Sumber dan filter
+
+                                 Keterangan                                                                         Nilai
+
+Jenis                                                                          Tindak Lanjut dan Evaluasi
+
+Filter                                                                         {"kind":"RTL","schoolId":"8c861052-1242-4df8-a703-529c5f51d7af"}
+
+Zona waktu kalender                                                            Asia/Jakarta
+
+Sumber                                                                         rtl:1487ab06-b9c4-4085-819c-e5a990cf4e29
+                                                                               report_snapshot:1dc9a7de-79f6-4654-a111-441dfa46ffc8 /
+                                                                               6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e
+
+
+SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1487ab06-b9c4-4085-819c-e5a990cf4e29","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+                        441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca59 · Halaman 5 / 6
+                                Keterangan                                                                         Nilai
+                                                                                5ec45 / SI-MANJA-2027-T2-v0.1
+                                                                                rtl:18ab314b-fc5f-46b7-88dc-f827222b9851
+                                                                                report_snapshot:1dc9a7de-79f6-4654-a111-441dfa46ffc8 /
+                                                                                6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e
+                                                                                5ec45 / SI-MANJA-2027-T2-v0.1
+                                                                                rtl:5c1a8765-fcdf-435b-81d5-b7a1418e886e
+                                                                                report_snapshot:1dc9a7de-79f6-4654-a111-441dfa46ffc8 /
+                                                                                6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e
+                                                                                5ec45 / SI-MANJA-2027-T2-v0.1
+                                                                                rtl:a5c3693e-c02c-48ae-b6ce-ca9c5f482337
+                                                                                report_snapshot:1dc9a7de-79f6-4654-a111-441dfa46ffc8 /
+                                                                                6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e
+                                                                                5ec45 / SI-MANJA-2027-T2-v0.1
+                                                                                rtl:ce72b0de-b86c-4eeb-92d5-5214eda0ba1a
+                                                                                report_snapshot:1dc9a7de-79f6-4654-a111-441dfa46ffc8 /
+                                                                                6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e
+                                                                                5ec45 / SI-MANJA-2027-T2-v0.1
+                                                                                rtl_evaluation_snapshot:5dbbcb30-d9b3-43e3-bbe7-89797ca9b789 /
+                                                                                652488243681e8f7b0afeadb4faff0ca1bf9513a8dacd3549aa3420b2f8bb
+                                                                                86f
+
+
+
+Legenda dan batas penggunaan
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+Kondisi aktual per 2026-12-31; tanggal filter mengikuti kunjungan sumber, bukan klaim kondisi RTL pada masa lampau. Penyelesaian =
+CLOSED valid / tindakan operasional; legacy v3 (0) dikecualikan karena tidak memiliki dasar penutupan terpercaya. Persentase
+tindakan selesai bukan peningkatan mutu. Progres baru termasuk tanggal sama membatalkan verifikasi lama.
+
+Mencetak tidak membuat atau menimpa snapshot evaluasi dan tidak mengubah prioritas/program. Snapshot evaluasi lama hanya
+rujukan immutable; tabel kondisi aktual di atas dihitung terpisah.
+
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil
+numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+Sumber: [{"type":"rtl","id":"1487ab06-b9c4-4085-819c-e5a990cf4e29","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-
+a111-441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e5ec45","version":"SI-MANJA-
+2027-T2-v0.1"},{"type":"rtl","id":"18ab314b-fc5f-46b7-88dc-f827222b9851","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-
+4654-a111-441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e5ec45","version":"SI-
+MANJA-2027-T2-v0.1"},{"type":"rtl","id":"5c1a8765-fcdf-435b-81d5-b7a1418e886e","revision":5},
+{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e5ec45","version":"SI-MANJA-2027-T2-
+v0.1"},{"type":"rtl","id":"a5c3693e-c02c-48ae-b6ce-ca9c5f482337","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e5ec45","version":"SI-MANJA-2027-T2-
+v0.1"},{"type":"rtl","id":"ce72b0de-b86c-4eeb-92d5-5214eda0ba1a","revision":0},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-
+a111-441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca592e5ec45","version":"SI-MANJA-
+2027-T2-v0.1"},{"type":"rtl_evaluation_snapshot","id":"5dbbcb30-d9b3-43e3-bbe7-
+89797ca9b789","sha256":"652488243681e8f7b0afeadb4faff0ca1bf9513a8dacd3549aa3420b2f8bb86f","revision":49}]
+Revisi sumber: "ff4afff363864541502542b2b466e87dc91980a7b7d8f80d93db40603c514dd4"
+
+
+Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+____________________________
+
+
+
+
+ SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1487ab06-b9c4-4085-819c-e5a990cf4e29","revision":5},{"type":"report_snapshot","id":"1dc9a7de-79f6-4654-a111-
+                         441dfa46ffc8","sha256":"6e41e335ddbb99606dbf4471b8e68b6523f75e8766de93003f4c1ca59 · Halaman 6 / 6
+

@@ -1,0 +1,588 @@
+Rekapitulasi Supervisi
+SIMULASI
+Waktu data
+2026-12-31T01:56:57.016Z
+Filter
+{"kind":"RECAP","schoolId":"8f99c6a0-9c82-4305-aee6-384e288dcfeb","year":2026,"quarter":4}
+Identitas
+{"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas Madrasah Kabupaten Jember","district":"Jember"}
+Sumber
+[{"type":"report_snapshot","id":"8dc2c2be-4f66-4624-8cb4-6e95148288b3","sha256":"20dc7308a3b250626d861313fe5352ea05a84a012f9282ccbe55d2a8ddd7e2f6","version":"SI-MANJA-2027-T2-v0.1","revision":10}]
+Revisi
+"fc4cef2159a3e00356773a3000e849e2487757e67d2f5cac448e81471d29b193"
+Ekspor lokal belum terenkripsi; bukan backup DB.
+Master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan.
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+Basis cakupan: madrasah aktif saat ini ditambah madrasah historis dalam hasil final efektif; status binaan historis tidak tersedia. Jumlah kunjungan berbeda dari jumlah madrasah. Agregat dipisah versi master dan lingkup; tidak ada pemeringkatan mutu.
+Rekapitulasi Supervisi
+SIMULASI
+Madrasah basis cakupan
+Madrasah disupervisi unik
+Belum dikunjungi
+Final efektif
+Draf
+Ber-RPM
+Langsung
+Lingkup penuh
+Lingkup terpilih
+1
+1
+0
+1
+0
+0
+1
+0
+1
+Rekapitulasi Supervisi
+SIMULASI
+Madrasah (identitas snapshot)
+Versi
+Lingkup
+Kunjungan
+Tanggal terakhir
+Jumlah skor
+Numerik
+Penyebut cakupan
+Capaian (%)
+Cakupan (%)
+Temuan terkonfirmasi
+Status RTL
+Capaian (%) — tampilan Indonesia
+Cakupan (%) — tampilan Indonesia
+SIMULASI HISTORIS METRIK
+SI-MANJA-2027-T2-v0.1
+SELECTED (SM01, SM02, SM03, SM04)
+1
+2026-11-03
+6
+3
+4
+66.7
+75
+0
+Belum ada tindakan
+66,7%
+75,0%
+Rekapitulasi Supervisi
+SIMULASI
+Lingkup
+Observasi numerik
+Jumlah skor
+Penyebut capaian
+Penyebut cakupan
+BT / belum konfirmasi
+BB
+TR
+Capaian (%)
+Cakupan (%)
+Capaian (%) — tampilan Indonesia
+Cakupan (%) — tampilan Indonesia
+4
+3
+6
+9
+4
+0
+1
+0
+66.7
+75
+66,7%
+75,0%
+Rekapitulasi Supervisi
+SIMULASI
+Kode
+Nama
+Observasi dalam lingkup
+Numerik
+Jumlah skor
+Penyebut capaian
+Penyebut cakupan
+BT
+BB
+TR
+Capaian (%)
+Cakupan (%)
+Capaian (%) — tampilan Indonesia
+Cakupan (%) — tampilan Indonesia
+T01
+Perencanaan berbasis data dan SPMI
+3
+3
+6
+9
+3
+0
+0
+0
+66.7
+100
+66,7%
+100,0%
+T02
+Kurikulum, pembelajaran dan asesmen
+1
+0
+0
+0
+1
+0
+1
+0
+Belum dapat dihitung
+0
+Belum dapat dihitung
+0,0%
+T03
+Capaian lulusan dan layanan murid
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+T04
+GTK dan pengembangan kompetensi
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+T05
+Sarpras dan lingkungan aman/inklusif
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+T06
+Pembiayaan dan akuntabilitas
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+T07
+Kepemimpinan, kemitraan dan tata kelola
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+T08
+Pengawasan internal dan perbaikan mutu
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Rekapitulasi Supervisi
+SIMULASI
+Kode
+Nama
+Observasi dalam lingkup
+Numerik
+Jumlah skor
+Penyebut capaian
+Penyebut cakupan
+BT
+BB
+TR
+Capaian (%)
+Cakupan (%)
+Capaian (%) — tampilan Indonesia
+Cakupan (%) — tampilan Indonesia
+SM01
+Data kondisi awal valid dan relevan
+1
+1
+1
+3
+1
+0
+0
+0
+33.3
+100
+33,3%
+100,0%
+SM02
+Identifikasi masalah, akar masalah, prioritas serta target mutu
+1
+1
+2
+3
+1
+0
+0
+0
+66.7
+100
+66,7%
+100,0%
+SM03
+Keterkaitan RKM/RKT/RKAM dan kebutuhan mutu
+1
+1
+3
+3
+1
+0
+0
+0
+100
+100
+100,0%
+100,0%
+SM04
+Kurikulum madrasah disusun dan ditinjau sesuai ketentuan
+1
+0
+0
+0
+1
+0
+1
+0
+Belum dapat dihitung
+0
+Belum dapat dihitung
+0,0%
+SM05
+Fasilitasi Pembelajaran Mendalam, KBC dan program kurikuler
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM06
+Sistem dukungan asesmen serta tindak lanjut hasilnya
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM07
+Analisis capaian hasil belajar/perkembangan sesuai jenjang
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM08
+Akses, partisipasi, kehadiran dan pemerataan layanan
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM09
+Intervensi perbaikan berdasarkan hasil dan pemantauan
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM10
+Pemetaan kebutuhan, distribusi dan penugasan GTK
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM11
+Program PKB/komunitas belajar sesuai kebutuhan
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM12
+Bukti penerapan dan tindak lanjut pengembangan kompetensi
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM13
+Pendataan dan kelayakan sarana-prasarana
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM14
+Pemeliharaan, pemanfaatan dan aksesibilitas
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM15
+Budaya aman, sehat, inklusif dan mekanisme penanganan masalah
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM16
+Perencanaan anggaran sesuai prioritas
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM17
+Pelaksanaan dan penggunaan dana sesuai ketentuan yang berlaku
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM18
+Pelaporan, transparansi, pertanggungjawaban dan tindak lanjut
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM19
+Pembagian tugas, koordinasi dan kepemimpinan
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM20
+Keterlibatan komite/orang tua/mitra sesuai konteks
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM21
+Tertib administrasi, data dan pengendalian akses
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM22
+Program dan pelaksanaan supervisi internal kepala madrasah
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM23
+Evaluasi hasil dan rekomendasi berbasis bukti
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+SM24
+Pelaksanaan, verifikasi serta pengendalian tindak lanjut
+0
+0
+0
+0
+0
+0
+0
+0
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Belum dapat dihitung
+Rekapitulasi Supervisi
+SIMULASI
+Keterangan
+Nilai
+Jenis
+Rekapitulasi Supervisi
+Filter
+{"kind":"RECAP","quarter":4,"schoolId":"8f99c6a0-9c82-4305-aee6-384e288dcfeb","year":2026}
+Zona waktu kalender
+Asia/Jakarta
+Sumber
+report_snapshot:8dc2c2be-4f66-4624-8cb4-6e95148288b3 / 20dc7308a3b250626d861313fe5352ea05a84a012f9282ccbe55d2a8ddd7e2f6 / SI-MANJA-2027-T2-v0.1

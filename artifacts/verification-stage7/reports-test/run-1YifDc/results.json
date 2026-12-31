@@ -1,0 +1,276 @@
+{
+  "suite": "Stage7 reports real Electron",
+  "root": "/tmp/simanja-rtl-Tsdpw0",
+  "out": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc",
+  "dbPath": "/tmp/simanja-rtl-Tsdpw0/Profiles/9a85be1bc15a5ea1b5b8d8b85cb3cb38aac602ad3c53e1c1740ea7710303f98d/Data/simanja.db",
+  "account": "STAGE7-REPORTS-SIMULATION",
+  "passed": 20,
+  "failed": 0,
+  "total": 20,
+  "tests": [
+    {
+      "family": "10",
+      "name": "real tagged Stage6 SQLite upgrades additively while schemaVersion4 and old migrations remain",
+      "status": "passed"
+    },
+    {
+      "family": "1",
+      "name": "five empty report kinds and invalid/date/semester/quarter filters expose no fabricated facts",
+      "status": "passed"
+    },
+    {
+      "family": "2/3",
+      "name": "fixture snapshot has original identities, canonical hash, four scope 1/2/3/BB",
+      "status": "passed"
+    },
+    {
+      "family": "2",
+      "name": "active profile and school changes do not rewrite historical report identity or master",
+      "status": "passed"
+    },
+    {
+      "family": "2",
+      "name": "corrupt final snapshot blocked at preview and already-reviewed export, no success metadata",
+      "status": "passed"
+    },
+    {
+      "family": "3",
+      "name": "BT BB TR zero unconfirmed and outside scope preserve source metric denominators",
+      "status": "passed"
+    },
+    {
+      "family": "4",
+      "name": "independent visits are two activities/one school, correction draft does not supersede; final correction deduplicates",
+      "status": "passed"
+    },
+    {
+      "family": "5",
+      "name": "program plans remain separate from actual RPM realization; two finals do not realize one RPM twice",
+      "status": "passed"
+    },
+    {
+      "family": "6",
+      "name": "exact RTL 3/5 administrative 60%, valid closure guards and immutable evaluation snapshots",
+      "status": "passed"
+    },
+    {
+      "family": "7",
+      "name": "RHK requires explicit scoped actual activity selection and contains original references only",
+      "status": "passed"
+    },
+    {
+      "family": "8",
+      "name": "actual five-kind PDF/XLSX parsed by pdfinfo pdftotext and ExcelJS with source numbers and text",
+      "status": "passed"
+    },
+    {
+      "family": "8",
+      "name": "long factual note PDF spans pages and preserves final sentinels; user-like formula text remains literal",
+      "status": "passed"
+    },
+    {
+      "family": "9",
+      "name": "native cancellation and rejected overwrite leave bytes/history unchanged; invalid paths and inputs fail closed",
+      "status": "passed"
+    },
+    {
+      "family": "9",
+      "name": "destination disappearance during PDF generation fails without success metadata or process staging residue",
+      "status": "passed"
+    },
+    {
+      "family": "9",
+      "name": "source change during native chooser invalidates preview; no export or log succeeds",
+      "status": "passed"
+    },
+    {
+      "family": "1/UI",
+      "name": "five actual report previews expose source/filter controls and screenshot asserted kind content",
+      "status": "passed"
+    },
+    {
+      "family": "1/UI",
+      "name": "native dialog cancellation in actual UI does not claim saved or add history",
+      "status": "passed"
+    },
+    {
+      "family": "10",
+      "name": "exports never mutate frozen source rows, browser storage absent and runtime security preserved",
+      "status": "passed"
+    },
+    {
+      "family": "10",
+      "name": "metadata history survives restart; tokens expire across restart/account and open path integrity restricted",
+      "status": "passed"
+    },
+    {
+      "family": "10",
+      "name": "legacy 172-file hashes, master/schema references and stage1 through stage6 tag targets unchanged",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "ui-supervision",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/ui-supervision.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-recap",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/ui-recap.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-program",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/ui-program.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-rtl",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/ui-rtl.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-rhk",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/ui-rhk.png",
+      "source": "actual Electron renderer"
+    }
+  ],
+  "exports": [
+    {
+      "kind": "SUPERVISION",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-supervision.pdf",
+      "sha256": "1b37de0d525a097b95e332e9a41122dd178264de557b1525eb3c732128faee9b",
+      "size": 54263,
+      "token": "762e00c2-e3b7-4213-8c2b-1a7048779949"
+    },
+    {
+      "kind": "SUPERVISION",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-supervision.xlsx",
+      "sha256": "68ee3d13ed7f736588eef2492ab61282b1f16114da6a96ae5a854433e4b8b1bd",
+      "size": 22274,
+      "token": "762e00c2-e3b7-4213-8c2b-1a7048779949"
+    },
+    {
+      "kind": "RECAP",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-recap.pdf",
+      "sha256": "5d6a862c3e4d5c75c9912bf57370f563a1aa2fb51393a3bccb35789c4a9e7023",
+      "size": 62098,
+      "token": "9b60c4df-2733-4b90-a2d0-cd38644c96af"
+    },
+    {
+      "kind": "RECAP",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-recap.xlsx",
+      "sha256": "6c72a43bba85c1b51af846034925c12890b045489b0a5c924085b644dab9e49e",
+      "size": 15648,
+      "token": "9b60c4df-2733-4b90-a2d0-cd38644c96af"
+    },
+    {
+      "kind": "PROGRAM",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-program.pdf",
+      "sha256": "248933d5c64cf63cdc6082856d8e91cee81dc7ba66eb4e1578b6f69488f425a7",
+      "size": 49433,
+      "token": "099e4b31-1a6f-42df-b45c-64dddbb19d5d"
+    },
+    {
+      "kind": "PROGRAM",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-program.xlsx",
+      "sha256": "60c4e190811a685147fac3820e59638f8f3d406df4885908074521cc49fec80a",
+      "size": 13948,
+      "token": "099e4b31-1a6f-42df-b45c-64dddbb19d5d"
+    },
+    {
+      "kind": "RTL",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-rtl.pdf",
+      "sha256": "24baafef3a21c0592052b01f52733509d3ecdbbcf167477730250adbef9ac89c",
+      "size": 62567,
+      "token": "ec0d058b-893d-46b6-a342-e989ce255cb0"
+    },
+    {
+      "kind": "RTL",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-rtl.xlsx",
+      "sha256": "48eeb931c0891000ab096cc5af098f37194fda9c0b0bf90466bc54ca9d2b2525",
+      "size": 13515,
+      "token": "ec0d058b-893d-46b6-a342-e989ce255cb0"
+    },
+    {
+      "kind": "RHK",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-rhk.pdf",
+      "sha256": "e00e126e183190e21a857b32bf46f466791270c73ad6101c3cc7a68c0657da5c",
+      "size": 40587,
+      "token": "f6029ef8-0662-4ef6-b016-fff7ea749799"
+    },
+    {
+      "kind": "RHK",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/sample-rhk.xlsx",
+      "sha256": "b67ca24bf677c4d87c58352438211038d5cd1dbf42215fb07c460227227bdca3",
+      "size": 9585,
+      "token": "f6029ef8-0662-4ef6-b016-fff7ea749799"
+    },
+    {
+      "kind": "SUPERVISION",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/long-supervision.pdf",
+      "sha256": "334e85c535796703e99174228122e3abfeb1b4954b1ff712f661812225560d75",
+      "size": 70330,
+      "token": "41fb0e2b-08a8-4a01-a385-ad9594e5538c"
+    },
+    {
+      "kind": "SUPERVISION",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/long-supervision.xlsx",
+      "sha256": "9adc62fa1aa1ed7eb916abbd0c6ff931d300b05e32d894ba7fb250e5542048f0",
+      "size": 22500,
+      "token": "41fb0e2b-08a8-4a01-a385-ad9594e5538c"
+    },
+    {
+      "kind": "RHK",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/formula-61.xlsx",
+      "sha256": "8423a04eb30fd99d8737488768eb479ea0bdb285cdccf3d727918cb3b9ee43c2",
+      "size": 9579,
+      "token": "e521fd62-c836-464c-a77b-71815e80d36d"
+    },
+    {
+      "kind": "RHK",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/formula-43.xlsx",
+      "sha256": "bced228310a603e9648865b2c2e5cc4b281791070e5f3c0f9cf2850e7438dd35",
+      "size": 9578,
+      "token": "01dfbe05-a09f-4791-92a1-e021cd5b0702"
+    },
+    {
+      "kind": "RHK",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/formula-45.xlsx",
+      "sha256": "edf0130cff16fb4d6cbcb75046ddfeddd10fbb1be48ca099263ae0eff0f5f5ca",
+      "size": 9576,
+      "token": "d8fa6fe0-c9a2-42c7-8ea0-e8d199def720"
+    },
+    {
+      "kind": "RHK",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-1YifDc/formula-64.xlsx",
+      "sha256": "7c50662a51bcb1d9fec176a6658f1c4d82d1dabe87f29295772ba1af5af526ea",
+      "size": 9580,
+      "token": "fbde93b6-28d9-4638-bf22-42bf97058f93"
+    }
+  ],
+  "rendererErrors": [],
+  "consoleErrors": [],
+  "limitations": [
+    "Native save/open/overwrite dialogs and shell launch mocked inside real Electron main process.",
+    "Linux headless export parsing is not native Windows/macOS print/overwrite QA.",
+    "PDF page render is evidence for human visual QA; automated parsing cannot certify absence of all visual overlap."
+  ]
+}

@@ -1,0 +1,212 @@
+Tindak Lanjut dan Evaluasi
+SIMULASI
+Waktu data
+2026-12-31T02:15:44.732Z
+Filter
+{"kind":"RTL","schoolId":"9885d101-a810-477a-b12b-731b0a1db9dc"}
+Identitas
+{"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas Madrasah Kabupaten Jember","district":"Jember"}
+Sumber
+[{"type":"rtl","id":"4a3b3818-2c18-4133-b17f-c72676b94e7e","revision":5},{"type":"report_snapshot","id":"ac74e713-0730-447a-bb26-03274292dc52","sha256":"9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3","version":"SI-MANJA-2027-T2-v0.1"},{"type":"rtl","id":"5e2067c1-099c-49c2-a013-c21edb115768","revision":5},{"type":"report_snapshot","id":"ac74e713-0730-447a-bb26-03274292dc52","sha256":"9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3","version":"SI-MANJA-2027-T2-v0.1"},{"type":"rtl","id":"6495ecaa-0f11-4cdb-abf4-795005d2584f","revision":0},{"type":"report_snapshot","id":"ac74e713-0730-447a-bb26-03274292dc52","sha256":"9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3","version":"SI-MANJA-2027-T2-v0.1"},{"type":"rtl","id":"a0abedb6-34d6-4e5f-821a-ba7656fb678a","revision":5},{"type":"report_snapshot","id":"ac74e713-0730-447a-bb26-03274292dc52","sha256":"9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3","version":"SI-MANJA-2027-T2-v0.1"},{"type":"rtl","id":"c0e446bc-c539-4310-a5e9-1b69b89666b9","revision":5},{"type":"report_snapshot","id":"ac74e713-0730-447a-bb26-03274292dc52","sha256":"9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3","version":"SI-MANJA-2027-T2-v0.1"},{"type":"rtl_evaluation_snapshot","id":"e8f7a1fe-8a6b-44c7-b671-263f114e7d7b","sha256":"d9f113112b62f2d9d1d50c390c5bcf088ce294b0aed63d2f1f02e9e56698d103","revision":49}]
+Revisi
+"01eea85ead479dc0c6a232a911217f35220cd24c04ee2e6af30686a239d08814"
+Ekspor lokal belum terenkripsi; bukan backup DB.
+Master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan.
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+Kondisi aktual per 2026-12-31; tanggal filter mengikuti kunjungan sumber, bukan klaim kondisi RTL pada masa lampau. Penyelesaian = CLOSED valid / tindakan operasional; legacy v3 (0) dikecualikan karena tidak memiliki dasar penutupan terpercaya. Persentase tindakan selesai bukan peningkatan mutu. Progres baru termasuk tanggal sama membatalkan verifikasi lama.
+Mencetak tidak membuat atau menimpa snapshot evaluasi dan tidak mengubah prioritas/program. Snapshot evaluasi lama hanya rujukan immutable; tabel kondisi aktual di atas dihitung terpisah.
+Tindak Lanjut dan Evaluasi
+SIMULASI
+Madrasah
+Temuan
+Rekomendasi
+Tindakan tercatat
+Keputusan terakhir
+Alasan
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM03
+SIMULASI telaah lanjut
+1
+CREATE
+Explicit confirmed action
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM04
+SIMULASI telaah lanjut
+1
+CREATE
+Explicit confirmed action
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM05
+SIMULASI telaah lanjut
+1
+CREATE
+Explicit confirmed action
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM02
+SIMULASI telaah lanjut
+1
+CREATE
+Explicit confirmed action
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM01
+SIMULASI telaah lanjut
+1
+CREATE
+Explicit confirmed action
+Tindak Lanjut dan Evaluasi
+SIMULASI
+ID
+Madrasah
+Temuan terkonfirmasi
+Tindakan
+PIC
+Tenggat
+Target
+Definisi / pembanding / satuan
+Progres aktual
+Verifikasi sah terakhir
+Kesimpulan
+Hasil aktual
+Status
+Integritas
+Sumber final
+4a3b3818-2c18-4133-b17f-c72676b94e7e
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM03
+SIMULASI telaah ulang dokumen
+SIMULASI penanggung jawab
+2026-12-15
+SIMULASI jumlah dokumen ditelaah
+{"baselineDescription":"SIMULASI baseline nol dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit, populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah dokumen sesuai register","definition":"SIMULASI jumlah dokumen ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+2026-12-31
+TERCAPAI
+SIMULASI hasil pengukuran fixture
+CLOSED
+CLOSED valid
+ac74e713-0730-447a-bb26-03274292dc52
+5e2067c1-099c-49c2-a013-c21edb115768
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM02
+SIMULASI telaah ulang dokumen
+SIMULASI penanggung jawab
+2026-12-15
+SIMULASI jumlah dokumen ditelaah
+{"baselineDescription":"SIMULASI baseline nol dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit, populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah dokumen sesuai register","definition":"SIMULASI jumlah dokumen ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+2026-12-31
+TERCAPAI
+SIMULASI hasil pengukuran fixture
+CLOSED
+CLOSED valid
+ac74e713-0730-447a-bb26-03274292dc52
+6495ecaa-0f11-4cdb-abf4-795005d2584f
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM05
+SIMULASI telaah ulang dokumen
+SIMULASI penanggung jawab
+2026-12-15
+SIMULASI jumlah dokumen ditelaah
+{"baselineDescription":"SIMULASI baseline nol dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit, populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah dokumen sesuai register","definition":"SIMULASI jumlah dokumen ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+
+BELUM_TERUKUR
+Belum terukur / verifikasi tidak berlaku
+OPEN
+Operasional
+ac74e713-0730-447a-bb26-03274292dc52
+a0abedb6-34d6-4e5f-821a-ba7656fb678a
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM01
+SIMULASI telaah ulang dokumen
+SIMULASI penanggung jawab
+2026-12-15
+SIMULASI jumlah dokumen ditelaah
+{"baselineDescription":"SIMULASI baseline nol dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit, populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah dokumen sesuai register","definition":"SIMULASI jumlah dokumen ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+2026-12-31
+TERCAPAI
+SIMULASI hasil pengukuran fixture
+CLOSED
+CLOSED valid
+ac74e713-0730-447a-bb26-03274292dc52
+c0e446bc-c539-4310-a5e9-1b69b89666b9
+SIMULASI RTL MA d8ce5d69
+SIMULASI temuan SM04
+SIMULASI telaah ulang dokumen
+SIMULASI penanggung jawab
+2026-12-15
+SIMULASI jumlah dokumen ditelaah
+{"baselineDescription":"SIMULASI baseline nol dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit, populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah dokumen sesuai register","definition":"SIMULASI jumlah dokumen ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+2026-12-31: SIMULASI progres baru pada tanggal sama membatalkan verifikasi sebelumnya
+BELUM_TERUKUR
+Belum terukur / verifikasi tidak berlaku
+REVIEW
+Operasional
+ac74e713-0730-447a-bb26-03274292dc52
+Tindak Lanjut dan Evaluasi
+SIMULASI
+Temuan dalam cakupan
+Tindakan operasional
+OPEN
+IN_PROGRESS
+REVIEW
+CLOSED valid
+Terlambat operasional
+Belum terukur operasional
+Legacy dikecualikan
+Penyebut
+Penyelesaian (%)
+Penyelesaian (%) — tampilan Indonesia
+5
+5
+1
+0
+1
+3
+2
+2
+0
+5
+60
+60,0%
+Tindak Lanjut dan Evaluasi
+SIMULASI
+ID
+Tanggal snapshot
+SHA-256
+Revisi saat konfirmasi
+Filter asli
+Alasan
+e8f7a1fe-8a6b-44c7-b671-263f114e7d7b
+2026-12-31T02:15:40.532Z
+d9f113112b62f2d9d1d50c390c5bcf088ce294b0aed63d2f1f02e9e56698d103
+49
+{"periodId":"dd71737f-5b52-4f18-b130-f367f743fc0f","schoolId":"9885d101-a810-477a-b12b-731b0a1db9dc"}
+SIMULASI evaluasi laporan ditinjau
+Tindak Lanjut dan Evaluasi
+SIMULASI
+Keterangan
+Nilai
+Jenis
+Tindak Lanjut dan Evaluasi
+Filter
+{"kind":"RTL","schoolId":"9885d101-a810-477a-b12b-731b0a1db9dc"}
+Zona waktu kalender
+Asia/Jakarta
+Sumber
+rtl:4a3b3818-2c18-4133-b17f-c72676b94e7e
+report_snapshot:ac74e713-0730-447a-bb26-03274292dc52 / 9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3 / SI-MANJA-2027-T2-v0.1
+rtl:5e2067c1-099c-49c2-a013-c21edb115768
+report_snapshot:ac74e713-0730-447a-bb26-03274292dc52 / 9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3 / SI-MANJA-2027-T2-v0.1
+rtl:6495ecaa-0f11-4cdb-abf4-795005d2584f
+report_snapshot:ac74e713-0730-447a-bb26-03274292dc52 / 9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3 / SI-MANJA-2027-T2-v0.1
+rtl:a0abedb6-34d6-4e5f-821a-ba7656fb678a
+report_snapshot:ac74e713-0730-447a-bb26-03274292dc52 / 9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3 / SI-MANJA-2027-T2-v0.1
+rtl:c0e446bc-c539-4310-a5e9-1b69b89666b9
+report_snapshot:ac74e713-0730-447a-bb26-03274292dc52 / 9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3 / SI-MANJA-2027-T2-v0.1
+rtl_evaluation_snapshot:e8f7a1fe-8a6b-44c7-b671-263f114e7d7b / d9f113112b62f2d9d1d50c390c5bcf088ce294b0aed63d2f1f02e9e56698d103

@@ -1,0 +1,1316 @@
+      Rekapitulasi Supervisi
+        SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+      Waktu data: 2026-12-31T02:09:29.701Z · Kalender Asia/Jakarta
+
+      Identitas: {"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas Madrasah Kabupaten Jember","district":"Jember"}
+      Filter: {"kind":"RECAP","schoolId":"5bdbf6ca-f030-451b-b646-b55ce35a31fc","year":2026,"quarter":4}
+
+
+      Cakupan operasional — bukan binaan historis
+      Rincian 1
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Madrasah basis cakupan                                                                                            1
+
+        Madrasah disupervisi unik                                                                                         1
+
+        Belum dikunjungi                                                                                                  0
+
+        Final efektif                                                                                                     1
+
+        Draf                                                                                                              0
+
+        Ber-RPM                                                                                                           0
+
+        Langsung                                                                                                          1
+
+        Lingkup penuh                                                                                                     0
+
+        Lingkup terpilih                                                                                                  1
+
+
+
+      Per madrasah / versi / lingkup
+      Rincian 1
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Madrasah (identitas snapshot)                                                                                     SIMULASI HISTORIS METRIK
+
+        Versi                                                                                                             SI-MANJA-2027-T2-v0.1
+
+        Lingkup                                                                                                           SELECTED (SM01, SM02, SM03, SM04)
+
+        Kunjungan                                                                                                         1
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 1 / 23
+                                                         Keterangan                                                                                                            Nilai
+
+        Tanggal terakhir                                                                                                  2026-11-03
+
+        Jumlah skor                                                                                                       6
+
+        Numerik                                                                                                           3
+
+        Penyebut cakupan                                                                                                  4
+
+        Capaian (%)                                                                                                       66,7
+
+        Cakupan (%)                                                                                                       75,0
+
+        Temuan terkonfirmasi                                                                                              0
+
+        Status RTL                                                                                                        Belum ada tindakan
+
+        Capaian (%) — tampilan Indonesia                                                                                  66,7%
+
+        Cakupan (%) — tampilan Indonesia                                                                                  75,0%
+
+
+
+      Pembentuk agregat SI-MANJA-2027-T2-v0.1 / SELECTED / SM01,SM02,SM03,SM04
+      Rincian 1
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Lingkup                                                                                                           4
+
+        Observasi numerik                                                                                                 3
+
+        Jumlah skor                                                                                                       6
+
+        Penyebut capaian                                                                                                  9
+
+        Penyebut cakupan                                                                                                  4
+
+        BT / belum konfirmasi                                                                                             0
+
+        BB                                                                                                                1
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       66,7
+
+        Cakupan (%)                                                                                                       75,0
+
+        Capaian (%) — tampilan Indonesia                                                                                  66,7%
+
+        Cakupan (%) — tampilan Indonesia                                                                                  75,0%
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 2 / 23
+      Komponen — SI-MANJA-2027-T2-v0.1 / SELECTED / SM01,SM02,SM03,SM04
+      Rincian 1
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T01
+
+        Nama                                                                                                              Perencanaan berbasis data dan SPMI
+
+        Observasi dalam lingkup                                                                                           3
+
+        Numerik                                                                                                           3
+
+        Jumlah skor                                                                                                       6
+
+        Penyebut capaian                                                                                                  9
+
+        Penyebut cakupan                                                                                                  3
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       66,7
+
+        Cakupan (%)                                                                                                       100,0
+
+        Capaian (%) — tampilan Indonesia                                                                                  66,7%
+
+        Cakupan (%) — tampilan Indonesia                                                                                  100,0%
+
+
+      Rincian 2
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T02
+
+        Nama                                                                                                              Kurikulum, pembelajaran dan asesmen
+
+        Observasi dalam lingkup                                                                                           1
+
+        Numerik                                                                                                           0
+
+        Jumlah skor                                                                                                       0
+
+        Penyebut capaian                                                                                                  0
+
+        Penyebut cakupan                                                                                                  1
+
+        BT                                                                                                                0
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 3 / 23
+                                                         Keterangan                                                                                                            Nilai
+
+        BB                                                                                                                1
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       Belum dapat dihitung
+
+        Cakupan (%)                                                                                                       0,0
+
+        Capaian (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+        Cakupan (%) — tampilan Indonesia                                                                                  0,0%
+
+
+      Rincian 3
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T03
+
+        Nama                                                                                                              Capaian lulusan dan layanan murid
+
+        Observasi dalam lingkup                                                                                           0
+
+        Numerik                                                                                                           0
+
+        Jumlah skor                                                                                                       0
+
+        Penyebut capaian                                                                                                  0
+
+        Penyebut cakupan                                                                                                  0
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       Belum dapat dihitung
+
+        Cakupan (%)                                                                                                       Belum dapat dihitung
+
+        Capaian (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+        Cakupan (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+
+      Rincian 4
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T04
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 4 / 23
+                                                         Keterangan                                                                                                            Nilai
+
+        Nama                                                                                                              GTK dan pengembangan kompetensi
+
+        Observasi dalam lingkup                                                                                           0
+
+        Numerik                                                                                                           0
+
+        Jumlah skor                                                                                                       0
+
+        Penyebut capaian                                                                                                  0
+
+        Penyebut cakupan                                                                                                  0
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       Belum dapat dihitung
+
+        Cakupan (%)                                                                                                       Belum dapat dihitung
+
+        Capaian (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+        Cakupan (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+
+      Rincian 5
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T05
+
+        Nama                                                                                                              Sarpras dan lingkungan aman/inklusif
+
+        Observasi dalam lingkup                                                                                           0
+
+        Numerik                                                                                                           0
+
+        Jumlah skor                                                                                                       0
+
+        Penyebut capaian                                                                                                  0
+
+        Penyebut cakupan                                                                                                  0
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       Belum dapat dihitung
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 5 / 23
+                                                         Keterangan                                                                                                            Nilai
+
+        Cakupan (%)                                                                                                       Belum dapat dihitung
+
+        Capaian (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+        Cakupan (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+
+      Rincian 6
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T06
+
+        Nama                                                                                                              Pembiayaan dan akuntabilitas
+
+        Observasi dalam lingkup                                                                                           0
+
+        Numerik                                                                                                           0
+
+        Jumlah skor                                                                                                       0
+
+        Penyebut capaian                                                                                                  0
+
+        Penyebut cakupan                                                                                                  0
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       Belum dapat dihitung
+
+        Cakupan (%)                                                                                                       Belum dapat dihitung
+
+        Capaian (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+        Cakupan (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+
+      Rincian 7
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T07
+
+        Nama                                                                                                              Kepemimpinan, kemitraan dan tata kelola
+
+        Observasi dalam lingkup                                                                                           0
+
+        Numerik                                                                                                           0
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 6 / 23
+                                                         Keterangan                                                                                                            Nilai
+
+        Jumlah skor                                                                                                       0
+
+        Penyebut capaian                                                                                                  0
+
+        Penyebut cakupan                                                                                                  0
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       Belum dapat dihitung
+
+        Cakupan (%)                                                                                                       Belum dapat dihitung
+
+        Capaian (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+        Cakupan (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+
+      Rincian 8
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              T08
+
+        Nama                                                                                                              Pengawasan internal dan perbaikan mutu
+
+        Observasi dalam lingkup                                                                                           0
+
+        Numerik                                                                                                           0
+
+        Jumlah skor                                                                                                       0
+
+        Penyebut capaian                                                                                                  0
+
+        Penyebut cakupan                                                                                                  0
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       Belum dapat dihitung
+
+        Cakupan (%)                                                                                                       Belum dapat dihitung
+
+        Capaian (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+        Cakupan (%) — tampilan Indonesia                                                                                  Belum dapat dihitung
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 7 / 23
+      Indikator — SI-MANJA-2027-T2-v0.1 / SELECTED / SM01,SM02,SM03,SM04
+      Rincian 1
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              SM01
+
+        Nama                                                                                                              Data kondisi awal valid dan relevan
+
+        Observasi dalam lingkup                                                                                           1
+
+        Numerik                                                                                                           1
+
+        Jumlah skor                                                                                                       1
+
+        Penyebut capaian                                                                                                  3
+
+        Penyebut cakupan                                                                                                  1
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       33,3
+
+        Cakupan (%)                                                                                                       100,0
+
+        Capaian (%) — tampilan Indonesia                                                                                  33,3%
+
+        Cakupan (%) — tampilan Indonesia                                                                                  100,0%
+
+
+      Rincian 2
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              SM02
+
+        Nama                                                                                                              Identifikasi masalah, akar masalah, prioritas serta target mutu
+
+        Observasi dalam lingkup                                                                                           1
+
+        Numerik                                                                                                           1
+
+        Jumlah skor                                                                                                       2
+
+        Penyebut capaian                                                                                                  3
+
+        Penyebut cakupan                                                                                                  1
+
+        BT                                                                                                                0
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 8 / 23
+                                                         Keterangan                                                                                                            Nilai
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       66,7
+
+        Cakupan (%)                                                                                                       100,0
+
+        Capaian (%) — tampilan Indonesia                                                                                  66,7%
+
+        Cakupan (%) — tampilan Indonesia                                                                                  100,0%
+
+
+      Rincian 3
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              SM03
+
+        Nama                                                                                                              Keterkaitan RKM/RKT/RKAM dan kebutuhan mutu
+
+        Observasi dalam lingkup                                                                                           1
+
+        Numerik                                                                                                           1
+
+        Jumlah skor                                                                                                       3
+
+        Penyebut capaian                                                                                                  3
+
+        Penyebut cakupan                                                                                                  1
+
+        BT                                                                                                                0
+
+        BB                                                                                                                0
+
+        TR                                                                                                                0
+
+        Capaian (%)                                                                                                       100,0
+
+        Cakupan (%)                                                                                                       100,0
+
+        Capaian (%) — tampilan Indonesia                                                                                  100,0%
+
+        Cakupan (%) — tampilan Indonesia                                                                                  100,0%
+
+
+      Rincian 4
+
+                                                         Keterangan                                                                                                            Nilai
+
+        Kode                                                                                                              SM04
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 9 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Nama                                                                                                             Kurikulum madrasah disusun dan ditinjau sesuai ketentuan
+
+         Observasi dalam lingkup                                                                                          1
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 1
+
+         BT                                                                                                               0
+
+         BB                                                                                                               1
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      0,0
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 0,0%
+
+
+       Rincian 5
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM05
+
+         Nama                                                                                                             Fasilitasi Pembelajaran Mendalam, KBC dan program kurikuler
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 10 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 6
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM06
+
+         Nama                                                                                                             Sistem dukungan asesmen serta tindak lanjut hasilnya
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 7
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM07
+
+         Nama                                                                                                             Analisis capaian hasil belajar/perkembangan sesuai jenjang
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 11 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 8
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM08
+
+         Nama                                                                                                             Akses, partisipasi, kehadiran dan pemerataan layanan
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 12 / 23
+       Rincian 9
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM09
+
+         Nama                                                                                                             Intervensi perbaikan berdasarkan hasil dan pemantauan
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 10
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM10
+
+         Nama                                                                                                             Pemetaan kebutuhan, distribusi dan penugasan GTK
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 13 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 11
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM11
+
+         Nama                                                                                                             Program PKB/komunitas belajar sesuai kebutuhan
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 12
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM12
+
+         Nama                                                                                                             Bukti penerapan dan tindak lanjut pengembangan kompetensi
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 14 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 13
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM13
+
+         Nama                                                                                                             Pendataan dan kelayakan sarana-prasarana
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 15 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 14
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM14
+
+         Nama                                                                                                             Pemeliharaan, pemanfaatan dan aksesibilitas
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 15
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM15
+
+         Nama                                                                                                             Budaya aman, sehat, inklusif dan mekanisme penanganan masalah
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 16 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 16
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM16
+
+         Nama                                                                                                             Perencanaan anggaran sesuai prioritas
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 17
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 17 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM17
+
+         Nama                                                                                                             Pelaksanaan dan penggunaan dana sesuai ketentuan yang berlaku
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 18
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM18
+
+         Nama                                                                                                             Pelaporan, transparansi, pertanggungjawaban dan tindak lanjut
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 18 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 19
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM19
+
+         Nama                                                                                                             Pembagian tugas, koordinasi dan kepemimpinan
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 20
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM20
+
+         Nama                                                                                                             Keterlibatan komite/orang tua/mitra sesuai konteks
+
+         Observasi dalam lingkup                                                                                          0
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 19 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 21
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM21
+
+         Nama                                                                                                             Tertib administrasi, data dan pengendalian akses
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 20 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 22
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM22
+
+         Nama                                                                                                             Program dan pelaksanaan supervisi internal kepala madrasah
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 23
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM23
+
+         Nama                                                                                                             Evaluasi hasil dan rekomendasi berbasis bukti
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 21 / 23
+                                                          Keterangan                                                                                                           Nilai
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+       Rincian 24
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Kode                                                                                                             SM24
+
+         Nama                                                                                                             Pelaksanaan, verifikasi serta pengendalian tindak lanjut
+
+         Observasi dalam lingkup                                                                                          0
+
+         Numerik                                                                                                          0
+
+         Jumlah skor                                                                                                      0
+
+         Penyebut capaian                                                                                                 0
+
+         Penyebut cakupan                                                                                                 0
+
+         BT                                                                                                               0
+
+         BB                                                                                                               0
+
+         TR                                                                                                               0
+
+         Capaian (%)                                                                                                      Belum dapat dihitung
+
+         Cakupan (%)                                                                                                      Belum dapat dihitung
+
+         Capaian (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+         Cakupan (%) — tampilan Indonesia                                                                                 Belum dapat dihitung
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 22 / 23
+       Sumber dan filter
+
+                                                          Keterangan                                                                                                           Nilai
+
+         Jenis                                                                                                            Rekapitulasi Supervisi
+
+         Filter                                                                                                           {"kind":"RECAP","quarter":4,"schoolId":"5bdbf6ca-f030-451b-b646-b55ce35a31fc","year":2026}
+
+         Zona waktu kalender                                                                                              Asia/Jakarta
+
+         Sumber                                                                                                           report_snapshot:32c669e5-e7f4-4fda-9369-9aaaf13174cd /
+                                                                                                                          ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0 / SI-MANJA-2027-T2-v0.1
+
+
+
+       Legenda dan batas penggunaan
+       SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+       BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+       Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+       File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+       Basis cakupan: madrasah aktif saat ini ditambah madrasah historis dalam hasil final efektif; status binaan historis tidak tersedia. Jumlah kunjungan berbeda dari jumlah madrasah. Agregat dipisah versi
+       master dan lingkup; tidak ada pemeringkatan mutu.
+
+       BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+       Sumber: [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-
+       v0.1","revision":10}]
+       Revisi sumber: "68de9b056eab22da0ba91b6707261d50fa3b9ffdeed18b87bbc67408f0a27c88"
+
+
+       Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+       ____________________________
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"32c669e5-e7f4-4fda-9369-9aaaf13174cd","sha256":"ab549072b1a0c09fa39b84e8e7fbe6e88148d067da914f52aa4dac3faa7ed8b0","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 23 / 23
+

@@ -1,0 +1,71 @@
+{
+  "suite": "Stage5 actual UI",
+  "root": "/tmp/simanja-stage5-ui-8OKkQO",
+  "account": "STAGE5-UI",
+  "passed": 11,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Fresh physical account and API-only MA/RA, special target/RPM fixtures",
+      "status": "passed"
+    },
+    {
+      "name": "Actual list and MA SELECTED four creation UI",
+      "status": "passed"
+    },
+    {
+      "name": "SM02 rubric, original alternative and manual preservation / confirmation invalidation",
+      "status": "passed"
+    },
+    {
+      "name": "Overlapping edits during delayed real IPC save preserve newest generation; menu flush DB",
+      "status": "passed"
+    },
+    {
+      "name": "Save failure retains local input, blocks tab/sidebar navigation, explicit retry succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "Native attachment chosen outside repo, inspect preview and invalidate confirmation",
+      "status": "passed"
+    },
+    {
+      "name": "Selected-four scoring NUM 1/2/3 and BB, actual 3P and explicit finding",
+      "status": "passed"
+    },
+    {
+      "name": "Review honest 66.7/75 metrics and explicit SIMULATION-only immutable snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "RA full RPM selection actual UI, planned activities not auto-actual",
+      "status": "passed"
+    },
+    {
+      "name": "Scope preview/apply and dirty native close failure block with explicit reload recovery",
+      "status": "passed"
+    },
+    {
+      "name": "Clean close/restart preserves latest autosave, final snapshot, full RA and DB integrity",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    "ui-list-empty.png",
+    "ui-start-selected-four.png",
+    "ui-sm02-rubric.png",
+    "ui-sm02-manual.png",
+    "ui-save-failure-retained.png",
+    "ui-native-attachment-preview.png",
+    "ui-actual-3p.png",
+    "ui-findings.png",
+    "ui-review.png",
+    "ui-final-simulation.png",
+    "ui-list-final.png",
+    "ui-start-rpm-full.png",
+    "ui-ra-rpm-full-review.png",
+    "ui-dirty-close-blocked.png",
+    "ui-restart-readonly.png"
+  ],
+  "rendererErrors": []
+}

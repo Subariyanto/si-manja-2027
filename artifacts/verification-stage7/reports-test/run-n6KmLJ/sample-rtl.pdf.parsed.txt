@@ -1,0 +1,382 @@
+Tindak Lanjut dan Evaluasi
+ SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+Waktu data: 2026-12-31T02:12:36.624Z · Kalender Asia/Jakarta
+
+Identitas: {"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas
+Madrasah Kabupaten Jember","district":"Jember"}
+Filter: {"kind":"RTL","schoolId":"6c613337-a750-4592-918f-e36f61f66886"}
+
+
+Temuan terkonfirmasi dan keputusan pengawas
+
+       Madrasah                   Temuan                  Rekomendasi                Tindakan tercatat      Keputusan terakhir                Alasan
+
+ SIMULASI RTL MA           SIMULASI temuan            SIMULASI telaah            1                          CREATE                    Explicit confirmed
+ 6172c864                  SM01                       lanjut                                                                          action
+
+ SIMULASI RTL MA           SIMULASI temuan            SIMULASI telaah            1                          CREATE                    Explicit confirmed
+ 6172c864                  SM03                       lanjut                                                                          action
+
+ SIMULASI RTL MA           SIMULASI temuan            SIMULASI telaah            1                          CREATE                    Explicit confirmed
+ 6172c864                  SM02                       lanjut                                                                          action
+
+ SIMULASI RTL MA           SIMULASI temuan            SIMULASI telaah            1                          CREATE                    Explicit confirmed
+ 6172c864                  SM04                       lanjut                                                                          action
+
+ SIMULASI RTL MA           SIMULASI temuan            SIMULASI telaah            1                          CREATE                    Explicit confirmed
+ 6172c864                  SM05                       lanjut                                                                          action
+
+
+
+Kondisi aktual RTL — bukan klaim kondisi historis
+Rincian 1
+
+                                Keterangan                                                                           Nilai
+
+ ID                                                                              1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8
+
+ Madrasah                                                                        SIMULASI RTL MA 6172c864
+
+ Temuan terkonfirmasi                                                            SIMULASI temuan SM03
+
+ Tindakan                                                                        SIMULASI telaah ulang dokumen
+
+ PIC                                                                             SIMULASI penanggung jawab
+
+ Tenggat                                                                         2026-12-15
+
+ Target                                                                          SIMULASI jumlah dokumen ditelaah
+
+ Definisi / pembanding / satuan                                                  {"baselineDescription":"SIMULASI baseline nol
+                                                                                 dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit,
+                                                                                 populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah
+                                                                                 dokumen sesuai register","definition":"SIMULASI jumlah dokumen
+                                                                                 ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI
+                                                                                 register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+
+ Progres aktual                                                                  2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+
+ Verifikasi sah terakhir                                                         2026-12-31
+
+ Kesimpulan                                                                      TERCAPAI
+
+ Hasil aktual                                                                    SIMULASI hasil pengukuran fixture
+
+ Status                                                                          CLOSED
+
+ Integritas                                                                      CLOSED valid
+
+ Sumber final                                                                    0865955f-836e-41bf-8bc9-796b63521ed6
+
+
+Rincian 2
+
+
+
+
+  SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8","revision":5},{"type":"report_snapshot","id":"0865955f-836e-41bf-8bc9-
+                        796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8 · Halaman 1 / 5
+                                Keterangan                                                                           Nilai
+
+ ID                                                                              39d02f21-698a-4387-a3e8-46822f253a3b
+
+ Madrasah                                                                        SIMULASI RTL MA 6172c864
+
+ Temuan terkonfirmasi                                                            SIMULASI temuan SM05
+
+ Tindakan                                                                        SIMULASI telaah ulang dokumen
+
+ PIC                                                                             SIMULASI penanggung jawab
+
+ Tenggat                                                                         2026-12-15
+
+ Target                                                                          SIMULASI jumlah dokumen ditelaah
+
+ Definisi / pembanding / satuan                                                  {"baselineDescription":"SIMULASI baseline nol
+                                                                                 dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit,
+                                                                                 populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah
+                                                                                 dokumen sesuai register","definition":"SIMULASI jumlah dokumen
+                                                                                 ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI
+                                                                                 register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+
+ Progres aktual
+
+ Verifikasi sah terakhir                                                         —
+
+ Kesimpulan                                                                      BELUM_TERUKUR
+
+ Hasil aktual                                                                    Belum terukur / verifikasi tidak berlaku
+
+ Status                                                                          OPEN
+
+ Integritas                                                                      Operasional
+
+ Sumber final                                                                    0865955f-836e-41bf-8bc9-796b63521ed6
+
+
+Rincian 3
+
+                                Keterangan                                                                           Nilai
+
+ ID                                                                              4b4d99cf-02f1-4de9-89c7-d9f0250082b3
+
+ Madrasah                                                                        SIMULASI RTL MA 6172c864
+
+ Temuan terkonfirmasi                                                            SIMULASI temuan SM02
+
+ Tindakan                                                                        SIMULASI telaah ulang dokumen
+
+ PIC                                                                             SIMULASI penanggung jawab
+
+ Tenggat                                                                         2026-12-15
+
+ Target                                                                          SIMULASI jumlah dokumen ditelaah
+
+ Definisi / pembanding / satuan                                                  {"baselineDescription":"SIMULASI baseline nol
+                                                                                 dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit,
+                                                                                 populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah
+                                                                                 dokumen sesuai register","definition":"SIMULASI jumlah dokumen
+                                                                                 ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI
+                                                                                 register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+
+ Progres aktual                                                                  2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+
+ Verifikasi sah terakhir                                                         2026-12-31
+
+ Kesimpulan                                                                      TERCAPAI
+
+ Hasil aktual                                                                    SIMULASI hasil pengukuran fixture
+
+ Status                                                                          CLOSED
+
+ Integritas                                                                      CLOSED valid
+
+ Sumber final                                                                    0865955f-836e-41bf-8bc9-796b63521ed6
+
+
+Rincian 4
+
+                                Keterangan                                                                           Nilai
+
+ ID                                                                              a4f90f16-4d04-40fd-85b6-51ab3e87bbeb
+
+
+  SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8","revision":5},{"type":"report_snapshot","id":"0865955f-836e-41bf-8bc9-
+                        796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8 · Halaman 2 / 5
+                                Keterangan                                                                           Nilai
+
+ Madrasah                                                                        SIMULASI RTL MA 6172c864
+
+ Temuan terkonfirmasi                                                            SIMULASI temuan SM01
+
+ Tindakan                                                                        SIMULASI telaah ulang dokumen
+
+ PIC                                                                             SIMULASI penanggung jawab
+
+ Tenggat                                                                         2026-12-15
+
+ Target                                                                          SIMULASI jumlah dokumen ditelaah
+
+ Definisi / pembanding / satuan                                                  {"baselineDescription":"SIMULASI baseline nol
+                                                                                 dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit,
+                                                                                 populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah
+                                                                                 dokumen sesuai register","definition":"SIMULASI jumlah dokumen
+                                                                                 ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI
+                                                                                 register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+
+ Progres aktual                                                                  2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+
+ Verifikasi sah terakhir                                                         2026-12-31
+
+ Kesimpulan                                                                      TERCAPAI
+
+ Hasil aktual                                                                    SIMULASI hasil pengukuran fixture
+
+ Status                                                                          CLOSED
+
+ Integritas                                                                      CLOSED valid
+
+ Sumber final                                                                    0865955f-836e-41bf-8bc9-796b63521ed6
+
+
+Rincian 5
+
+                                Keterangan                                                                           Nilai
+
+ ID                                                                              c925a540-ec72-491b-8a0b-4d479fd65952
+
+ Madrasah                                                                        SIMULASI RTL MA 6172c864
+
+ Temuan terkonfirmasi                                                            SIMULASI temuan SM04
+
+ Tindakan                                                                        SIMULASI telaah ulang dokumen
+
+ PIC                                                                             SIMULASI penanggung jawab
+
+ Tenggat                                                                         2026-12-15
+
+ Target                                                                          SIMULASI jumlah dokumen ditelaah
+
+ Definisi / pembanding / satuan                                                  {"baselineDescription":"SIMULASI baseline nol
+                                                                                 dokumen","baselineValue":0,"comparability":"SIMULASI definisi, unit,
+                                                                                 populasi dan metode sama","criteria":"SIMULASI pengukuran jumlah
+                                                                                 dokumen sesuai register","definition":"SIMULASI jumlah dokumen
+                                                                                 ditelaah","direction":"MIN","kind":"NUMERIC","source":"SIMULASI
+                                                                                 register fixture lokal","unit":"dokumen","upperValue":null,"value":5}
+
+ Progres aktual                                                                  2026-12-31: SIMULASI pelaksanaan dicatat eksplisit
+                                                                                 2026-12-31: SIMULASI progres baru pada tanggal sama membatalkan
+                                                                                 verifikasi sebelumnya
+
+ Verifikasi sah terakhir                                                         —
+
+ Kesimpulan                                                                      BELUM_TERUKUR
+
+ Hasil aktual                                                                    Belum terukur / verifikasi tidak berlaku
+
+ Status                                                                          REVIEW
+
+ Integritas                                                                      Operasional
+
+ Sumber final                                                                    0865955f-836e-41bf-8bc9-796b63521ed6
+
+
+
+Pembentuk penyelesaian operasional
+Rincian 1
+
+
+
+  SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8","revision":5},{"type":"report_snapshot","id":"0865955f-836e-41bf-8bc9-
+                        796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8 · Halaman 3 / 5
+                                Keterangan                                                                           Nilai
+
+ Temuan dalam cakupan                                                            5
+
+ Tindakan operasional                                                            5
+
+ OPEN                                                                            1
+
+ IN_PROGRESS                                                                     0
+
+ REVIEW                                                                          1
+
+ CLOSED valid                                                                    3
+
+ Terlambat operasional                                                           2
+
+ Belum terukur operasional                                                       2
+
+ Legacy dikecualikan                                                             0
+
+ Penyebut                                                                        5
+
+ Penyelesaian (%)                                                                60,0
+
+ Penyelesaian (%) — tampilan Indonesia                                           60,0%
+
+
+
+Snapshot evaluasi terkonfirmasi tersimpan (tidak diubah)
+
+            ID               Tanggal snapshot                SHA-256                    Revisi saat               Filter asli                 Alasan
+                                                                                        konfirmasi
+
+ 889cc6b0-b79b-47cb-       2026-12-                   6694d733cf4d460f47         49                         {"periodId":"79b015a6     SIMULASI evaluasi
+ b79d-8165e5890b1b         31T02:12:32.640Z           d82a219777c6be0def                                    -ec01-4c41-a3eb-          laporan ditinjau
+                                                      7d8d03de0f339324d6                                    a7a1ef318b27","scho
+                                                      dd3fcd7a56                                            olId":"6c613337-
+                                                                                                            a750-4592-918f-
+                                                                                                            e36f61f66886"}
+
+
+
+Sumber dan filter
+
+                                Keterangan                                                                           Nilai
+
+ Jenis                                                                           Tindak Lanjut dan Evaluasi
+
+ Filter                                                                          {"kind":"RTL","schoolId":"6c613337-a750-4592-918f-e36f61f66886"}
+
+ Zona waktu kalender                                                             Asia/Jakarta
+
+ Sumber                                                                          rtl:1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8
+                                                                                 report_snapshot:0865955f-836e-41bf-8bc9-796b63521ed6 /
+                                                                                 140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc
+                                                                                 9b8a3 / SI-MANJA-2027-T2-v0.1
+                                                                                 rtl:39d02f21-698a-4387-a3e8-46822f253a3b
+                                                                                 report_snapshot:0865955f-836e-41bf-8bc9-796b63521ed6 /
+                                                                                 140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc
+                                                                                 9b8a3 / SI-MANJA-2027-T2-v0.1
+                                                                                 rtl:4b4d99cf-02f1-4de9-89c7-d9f0250082b3
+                                                                                 report_snapshot:0865955f-836e-41bf-8bc9-796b63521ed6 /
+                                                                                 140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc
+                                                                                 9b8a3 / SI-MANJA-2027-T2-v0.1
+                                                                                 rtl:a4f90f16-4d04-40fd-85b6-51ab3e87bbeb
+                                                                                 report_snapshot:0865955f-836e-41bf-8bc9-796b63521ed6 /
+                                                                                 140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc
+                                                                                 9b8a3 / SI-MANJA-2027-T2-v0.1
+                                                                                 rtl:c925a540-ec72-491b-8a0b-4d479fd65952
+                                                                                 report_snapshot:0865955f-836e-41bf-8bc9-796b63521ed6 /
+                                                                                 140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc
+                                                                                 9b8a3 / SI-MANJA-2027-T2-v0.1
+                                                                                 rtl_evaluation_snapshot:889cc6b0-b79b-47cb-b79d-8165e5890b1b /
+                                                                                 6694d733cf4d460f47d82a219777c6be0def7d8d03de0f339324d6dd3fcd
+                                                                                 7a56
+
+
+
+Legenda dan batas penggunaan
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+
+
+  SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8","revision":5},{"type":"report_snapshot","id":"0865955f-836e-41bf-8bc9-
+                        796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8 · Halaman 4 / 5
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+Kondisi aktual per 2026-12-31; tanggal filter mengikuti kunjungan sumber, bukan klaim kondisi RTL pada masa lampau. Penyelesaian =
+CLOSED valid / tindakan operasional; legacy v3 (0) dikecualikan karena tidak memiliki dasar penutupan terpercaya. Persentase
+tindakan selesai bukan peningkatan mutu. Progres baru termasuk tanggal sama membatalkan verifikasi lama.
+
+Mencetak tidak membuat atau menimpa snapshot evaluasi dan tidak mengubah prioritas/program. Snapshot evaluasi lama hanya
+rujukan immutable; tabel kondisi aktual di atas dihitung terpisah.
+
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil
+numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+Sumber: [{"type":"rtl","id":"1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8","revision":5},{"type":"report_snapshot","id":"0865955f-836e-41bf-
+8bc9-796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc9b8a3","version":"SI-MANJA-
+2027-T2-v0.1"},{"type":"rtl","id":"39d02f21-698a-4387-a3e8-46822f253a3b","revision":0},{"type":"report_snapshot","id":"0865955f-836e-
+41bf-8bc9-796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc9b8a3","version":"SI-
+MANJA-2027-T2-v0.1"},{"type":"rtl","id":"4b4d99cf-02f1-4de9-89c7-d9f0250082b3","revision":5},{"type":"report_snapshot","id":"0865955f-
+836e-41bf-8bc9-796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc9b8a3","version":"SI-
+MANJA-2027-T2-v0.1"},{"type":"rtl","id":"a4f90f16-4d04-40fd-85b6-51ab3e87bbeb","revision":5},{"type":"report_snapshot","id":"0865955f-
+836e-41bf-8bc9-796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc9b8a3","version":"SI-
+MANJA-2027-T2-v0.1"},{"type":"rtl","id":"c925a540-ec72-491b-8a0b-4d479fd65952","revision":5},
+{"type":"report_snapshot","id":"0865955f-836e-41bf-8bc9-
+796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8fc9b8a3","version":"SI-MANJA-2027-T2-
+v0.1"},{"type":"rtl_evaluation_snapshot","id":"889cc6b0-b79b-47cb-b79d-
+8165e5890b1b","sha256":"6694d733cf4d460f47d82a219777c6be0def7d8d03de0f339324d6dd3fcd7a56","revision":49}]
+Revisi sumber: "7cd8ea856831384a434ea924bae4a3978c04bbc9ace9fa4c83fe778aef8cba2f"
+
+
+Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+____________________________
+
+
+
+
+  SI-MANJA SIMULASI · RTL · [{"type":"rtl","id":"1fe26e0f-1da9-47af-b08e-ed9e6f01d0f8","revision":5},{"type":"report_snapshot","id":"0865955f-836e-41bf-8bc9-
+                        796b63521ed6","sha256":"140c72993a64566a93d2748bd5ab36a2cbb5caa99c09a49035fefe4f8 · Halaman 5 / 5
+

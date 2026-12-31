@@ -1,0 +1,61 @@
+{
+  "suite": "rtl",
+  "root": "/tmp/simanja-rtl-JamyXm",
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "tests": [
+    {
+      "name": "schema4 intact and past-2026 real IPC FINAL sources",
+      "status": "passed"
+    },
+    {
+      "name": "draft sources and archived school cannot create RTL",
+      "status": "passed"
+    },
+    {
+      "name": "five independent actions start OPEN, zero baseline preserved, overdue not automatic state",
+      "status": "passed"
+    },
+    {
+      "name": "duplicates require explicit acknowledgement; multiple actions and disposition source revision",
+      "status": "passed"
+    },
+    {
+      "name": "progress append correction, immutable history and stale double click",
+      "status": "passed"
+    },
+    {
+      "name": "target revisions append only; origin and previous target unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "state transitions explicit; verified BELUM rejects close, newer achieved allows explicit close",
+      "status": "passed"
+    },
+    {
+      "name": "same-date insertion latest draft/BELUM prevents closure and backdate rejected",
+      "status": "passed"
+    },
+    {
+      "name": "third achieved action closes and verification locks target revision",
+      "status": "passed"
+    },
+    {
+      "name": "evaluation exactly 3/5=60, excludes unrelated schools, no fabricated quality claims",
+      "status": "passed"
+    },
+    {
+      "name": "qualitative RA target criteria and human verified evidence, not numeric fabrication",
+      "status": "passed"
+    },
+    {
+      "name": "source report snapshot JSON/hash unchanged by all RTL work; FK integrity",
+      "status": "passed"
+    },
+    {
+      "name": "restart persistence and account isolation via real IPC",
+      "status": "passed"
+    }
+  ]
+}

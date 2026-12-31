@@ -1,0 +1,334 @@
+     Rekapitulasi Supervisi
+      SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+     Waktu data: 2026-12-31T01:52:52.782Z · Kalender Asia/Jakarta
+
+     Identitas: {"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas Madrasah Kabupaten Jember","district":"Jember"}
+     Filter: {"kind":"RECAP","schoolId":"5024dbd4-eaff-41f7-976e-603fa5aaaf02","year":2026,"quarter":4}
+
+
+     Cakupan operasional — bukan binaan historis
+
+          Madrasah basis               Madrasah                Belum dikunjungi         Final efektif                     Draf                    Ber-RPM                   Langsung               Lingkup penuh              Lingkup terpilih
+             cakupan                disupervisi unik
+
+      1                         1                          0                       1                             0                          0                        1                         0                          1
+
+
+
+     Per madrasah / versi / lingkup
+
+       Madrasah            Versi          Lingkup       Kunjungan           Tanggal         Jumlah              Numerik          Penyebut       Capaian (%)    Cakupan             Temuan          Status RTL     Capaian (%)         Cakupan
+       (identitas                                                           terakhir         skor                                cakupan                         (%)             terkonfirma                      — tampilan            (%) —
+       snapshot)                                                                                                                                                                      si                           Indonesia          tampilan
+                                                                                                                                                                                                                                     Indonesia
+
+      SIMULASI         SI-MANJA-         SELECTED      1                  2026-11-03    6                   3                4                  66,7          75,0              0                  Belum ada      66,7%             75,0%
+      HISTORIS         2027-T2-          (SM01,                                                                                                                                                    tindakan
+      METRIK           v0.1              SM02,
+                                         SM03,
+                                         SM04)
+
+
+
+     Pembentuk agregat SI-MANJA-2027-T2-v0.1 / SELECTED / SM01,SM02,SM03,SM04
+
+          Lingkup            Observasi        Jumlah skor             Penyebut         Penyebut             BT / belum              BB                 TR                Capaian (%)    Cakupan (%)            Capaian (%)        Cakupan (%)
+                              numerik                                  capaian         cakupan              konfirmasi                                                                                         — tampilan         — tampilan
+                                                                                                                                                                                                                Indonesia          Indonesia
+
+      4                  3                   6                    9                4                    0                    1                    0                  66,7              75,0                66,7%                 75,0%
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 1 / 6
+     Komponen — SI-MANJA-2027-T2-v0.1 / SELECTED / SM01,SM02,SM03,SM04
+
+          Kode            Nama          Observasi          Numerik          Jumlah          Penyebut         Penyebut         BT               BB              TR          Capaian (%)       Cakupan       Capaian (%)        Cakupan
+                                          dalam                              skor            capaian         cakupan                                                                           (%)         — tampilan           (%) —
+                                         lingkup                                                                                                                                                            Indonesia         tampilan
+                                                                                                                                                                                                                             Indonesia
+
+      T01              Perencanaa      3               3                6               9                3               0                0               0               66,7             100,0           66,7%            100,0%
+                       n berbasis
+                       data dan
+                       SPMI
+
+      T02              Kurikulum,      1               0                0               0                1               0                1               0               Belum dapat      0,0             Belum dapat      0,0%
+                       pembelajara                                                                                                                                        dihitung                         dihitung
+                       n dan
+                       asesmen
+
+      T03              Capaian         0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       lulusan dan                                                                                                                                        dihitung         dihitung        dihitung         dihitung
+                       layanan
+                       murid
+
+      T04              GTK dan         0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       pengemban                                                                                                                                          dihitung         dihitung        dihitung         dihitung
+                       gan
+                       kompetensi
+
+      T05              Sarpras dan     0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       lingkungan                                                                                                                                         dihitung         dihitung        dihitung         dihitung
+                       aman/inklusi
+                       f
+
+      T06              Pembiayaan      0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       dan                                                                                                                                                dihitung         dihitung        dihitung         dihitung
+                       akuntabilitas
+
+      T07              Kepemimpin      0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       an,                                                                                                                                                dihitung         dihitung        dihitung         dihitung
+                       kemitraan
+                       dan tata
+                       kelola
+
+      T08              Pengawasan      0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       internal dan                                                                                                                                       dihitung         dihitung        dihitung         dihitung
+                       perbaikan
+                       mutu
+
+
+
+     Indikator — SI-MANJA-2027-T2-v0.1 / SELECTED / SM01,SM02,SM03,SM04
+
+          Kode            Nama          Observasi          Numerik          Jumlah          Penyebut         Penyebut         BT               BB              TR          Capaian (%)       Cakupan       Capaian (%)        Cakupan
+                                          dalam                              skor            capaian         cakupan                                                                           (%)         — tampilan           (%) —
+                                         lingkup                                                                                                                                                            Indonesia         tampilan
+                                                                                                                                                                                                                             Indonesia
+
+      SM01             Data kondisi    1               1                1               3                1               0                0               0               33,3             100,0           33,3%            100,0%
+                       awal valid
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 2 / 6
+          Kode            Nama          Observasi          Numerik          Jumlah          Penyebut         Penyebut         BT               BB              TR          Capaian (%)       Cakupan       Capaian (%)        Cakupan
+                                          dalam                              skor            capaian         cakupan                                                                           (%)         — tampilan           (%) —
+                                         lingkup                                                                                                                                                            Indonesia         tampilan
+                                                                                                                                                                                                                             Indonesia
+                       dan relevan
+
+      SM02             Identifikasi    1               1                2               3                1               0                0               0               66,7             100,0           66,7%            100,0%
+                       masalah,
+                       akar
+                       masalah,
+                       prioritas
+                       serta target
+                       mutu
+
+      SM03             Keterkaitan     1               1                3               3                1               0                0               0               100,0            100,0           100,0%           100,0%
+                       RKM/RKT/R
+                       KAM dan
+                       kebutuhan
+                       mutu
+
+      SM04             Kurikulum       1               0                0               0                1               0                1               0               Belum dapat      0,0             Belum dapat      0,0%
+                       madrasah                                                                                                                                           dihitung                         dihitung
+                       disusun dan
+                       ditinjau
+                       sesuai
+                       ketentuan
+
+      SM05             Fasilitasi      0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       Pembelajara                                                                                                                                        dihitung         dihitung        dihitung         dihitung
+                       n Mendalam,
+                       KBC dan
+                       program
+                       kurikuler
+
+      SM06             Sistem          0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       dukungan                                                                                                                                           dihitung         dihitung        dihitung         dihitung
+                       asesmen
+                       serta tindak
+                       lanjut
+                       hasilnya
+
+      SM07             Analisis        0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       capaian                                                                                                                                            dihitung         dihitung        dihitung         dihitung
+                       hasil
+                       belajar/perke
+                       mbangan
+                       sesuai
+                       jenjang
+
+      SM08             Akses,          0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       partisipasi,                                                                                                                                       dihitung         dihitung        dihitung         dihitung
+                       kehadiran
+                       dan
+                       pemerataan
+                       layanan
+
+      SM09             Intervensi      0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       perbaikan                                                                                                                                          dihitung         dihitung        dihitung         dihitung
+                       berdasarkan
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 3 / 6
+          Kode            Nama          Observasi          Numerik          Jumlah          Penyebut         Penyebut         BT               BB              TR          Capaian (%)       Cakupan       Capaian (%)        Cakupan
+                                          dalam                              skor            capaian         cakupan                                                                           (%)         — tampilan           (%) —
+                                         lingkup                                                                                                                                                            Indonesia         tampilan
+                                                                                                                                                                                                                             Indonesia
+                       hasil dan
+                       pemantauan
+
+      SM10             Pemetaan        0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       kebutuhan,                                                                                                                                         dihitung         dihitung        dihitung         dihitung
+                       distribusi
+                       dan
+                       penugasan
+                       GTK
+
+      SM11             Program         0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       PKB/komunit                                                                                                                                        dihitung         dihitung        dihitung         dihitung
+                       as belajar
+                       sesuai
+                       kebutuhan
+
+      SM12             Bukti           0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       penerapan                                                                                                                                          dihitung         dihitung        dihitung         dihitung
+                       dan tindak
+                       lanjut
+                       pengemban
+                       gan
+                       kompetensi
+
+      SM13             Pendataan       0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       dan                                                                                                                                                dihitung         dihitung        dihitung         dihitung
+                       kelayakan
+                       sarana-
+                       prasarana
+
+      SM14             Pemeliharaa     0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       n,                                                                                                                                                 dihitung         dihitung        dihitung         dihitung
+                       pemanfaata
+                       n dan
+                       aksesibilitas
+
+      SM15             Budaya          0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       aman, sehat,                                                                                                                                       dihitung         dihitung        dihitung         dihitung
+                       inklusif dan
+                       mekanisme
+                       penanganan
+                       masalah
+
+      SM16             Perencanaa      0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       n anggaran                                                                                                                                         dihitung         dihitung        dihitung         dihitung
+                       sesuai
+                       prioritas
+
+      SM17             Pelaksanaan     0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       dan                                                                                                                                                dihitung         dihitung        dihitung         dihitung
+                       penggunaan
+                       dana sesuai
+                       ketentuan
+                       yang berlaku
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 4 / 6
+          Kode            Nama          Observasi          Numerik          Jumlah          Penyebut         Penyebut         BT               BB              TR          Capaian (%)       Cakupan       Capaian (%)        Cakupan
+                                          dalam                              skor            capaian         cakupan                                                                           (%)         — tampilan           (%) —
+                                         lingkup                                                                                                                                                            Indonesia         tampilan
+                                                                                                                                                                                                                             Indonesia
+
+      SM18             Pelaporan,      0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       transparansi,                                                                                                                                      dihitung         dihitung        dihitung         dihitung
+                       pertanggung
+                       jawaban dan
+                       tindak lanjut
+
+      SM19             Pembagian       0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       tugas,                                                                                                                                             dihitung         dihitung        dihitung         dihitung
+                       koordinasi
+                       dan
+                       kepemimpin
+                       an
+
+      SM20             Keterlibatan    0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       komite/orang                                                                                                                                       dihitung         dihitung        dihitung         dihitung
+                       tua/mitra
+                       sesuai
+                       konteks
+
+      SM21             Tertib          0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       administrasi,                                                                                                                                      dihitung         dihitung        dihitung         dihitung
+                       data dan
+                       pengendalia
+                       n akses
+
+      SM22             Program dan     0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       pelaksanaan                                                                                                                                        dihitung         dihitung        dihitung         dihitung
+                       supervisi
+                       internal
+                       kepala
+                       madrasah
+
+      SM23             Evaluasi        0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       hasil dan                                                                                                                                          dihitung         dihitung        dihitung         dihitung
+                       rekomendasi
+                       berbasis
+                       bukti
+
+      SM24             Pelaksanaan     0               0                0               0                0               0                0               0               Belum dapat      Belum dapat     Belum dapat      Belum dapat
+                       , verifikasi                                                                                                                                       dihitung         dihitung        dihitung         dihitung
+                       serta
+                       pengendalia
+                       n tindak
+                       lanjut
+
+
+
+     Sumber dan filter
+
+                                                        Keterangan                                                                                                             Nilai
+
+      Jenis                                                                                                              Rekapitulasi Supervisi
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 5 / 6
+                                                        Keterangan                                                                                                             Nilai
+
+      Filter                                                                                                             {"kind":"RECAP","quarter":4,"schoolId":"5024dbd4-eaff-41f7-976e-603fa5aaaf02","year":2026}
+
+      Zona waktu kalender                                                                                                Asia/Jakarta
+
+      Sumber                                                                                                             report_snapshot:ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa /
+                                                                                                                         7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a / SI-MANJA-2027-T2-v0.1
+
+
+
+     Legenda dan batas penggunaan
+     SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+     BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+     Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+     File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+     Basis cakupan: madrasah aktif saat ini ditambah madrasah historis dalam hasil final efektif; status binaan historis tidak tersedia. Jumlah kunjungan berbeda dari jumlah madrasah. Agregat dipisah versi
+     master dan lingkup; tidak ada pemeringkatan mutu.
+
+     BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+     Sumber: [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-
+     v0.1","revision":10}]
+     Revisi sumber: "c3158b2d42d0473ab085cea8a4516c774b7dd2ba3b62abb191dfa7d6443e9fa4"
+
+
+     Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+     ____________________________
+
+
+
+
+SI-MANJA SIMULASI · RECAP · [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 6 / 6
+

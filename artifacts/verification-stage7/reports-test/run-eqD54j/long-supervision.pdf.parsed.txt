@@ -1,0 +1,1054 @@
+Laporan Hasil Supervisi Manajerial Madrasah
+ FINAL SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+Waktu data: 2026-12-31T02:15:46.985Z · Kalender Asia/Jakarta
+
+Identitas: {"district":"Jember","institution":"Pokjawas Madrasah Kabupaten Jember","name":"SIMULASI PENGAWAS AKTIF
+BERUBAH","nip":null,"rank":"LAINNYA","singleton":1}
+Filter: {"kind":"SUPERVISION","visitId":"a25435d6-a5a6-4248-b0eb-0b938f0cb633"}
+
+
+Identitas historis dan konteks
+
+                          Keterangan                                                                       Nilai
+
+ Pengawas                                                               SIMULASI PENGAWAS AKTIF BERUBAH
+
+ Identitas pengawas                                                     {"district":"Jember","institution":"Pokjawas Madrasah Kabupaten
+                                                                        Jember","name":"SIMULASI PENGAWAS AKTIF
+                                                                        BERUBAH","nip":null,"rank":"LAINNYA","singleton":1}
+
+ Madrasah                                                               =SIMULASI NAMA SEPERTI FORMULA
+
+ NSM                                                                    009876543210
+
+ NPSN                                                                   00987654
+
+ Jenjang                                                                MA
+
+ Kepala madrasah                                                        SIMULASI kepala madrasah historis
+
+ Tanggal aktual                                                         2026-11-03
+
+ Periode                                                                2026/2027 / semester 1
+
+ Mode                                                                   LURING
+
+ Tujuan                                                                 SIMULASI kunjungan langsung beralasan
+
+ RPM                                                                    Kunjungan langsung
+
+ Lingkup                                                                SELECTED
+
+ Alasan lingkup                                                         SIMULASI telaah indikator terpilih
+
+ Versi master DRAF                                                      SI-MANJA-2027-T2-v0.1
+
+ Sumber snapshot                                                        b9df01f6-9278-4456-b481-4982730f7435
+
+ SHA-256 snapshot                                                       e8290c54e8397225e996d25561b36b6c1e647d91e5c287b28e0ddef938
+                                                                        596ac3
+
+ Koreksi atas                                                           —
+
+ Alasan koreksi                                                         —
+
+
+
+Perencanaan berbasis data dan SPMI
+
+            No                      Kode                          Indikator                    Skor / Status         Bukti / Temuan / Alasan
+
+ 1                         SM01                         Data kondisi awal valid         1                           SIMULASI register lokal
+                                                        dan relevan                                                 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+                                                                                                                    SM01 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+                                                                                                                    SM01 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+                                                                                                                    SM01 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+                                                                                                                    SM01 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+                                                                                                                    SM01 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+                                                                                                                    SM01 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+                                                                                                                    SM01 SIMULASI catatan
+                                                                                                                    panjang terkonfirmasi
+
+
+                              SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 1 / 12
+No         Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM01 SIMULASI catatan
+
+
+
+     SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 2 / 12
+    No           Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM01 AKHIR-CATATAN-
+                                                                                                SM01
+
+2        SM02                        Identifikasi masalah, akar      2                          SIMULASI register lokal
+                                     masalah, prioritas serta                                   SIMULASI catatan
+                                     target mutu                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+
+
+           SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 3 / 12
+No         Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM02 SIMULASI catatan
+
+
+
+     SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 4 / 12
+    No           Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM02 AKHIR-CATATAN-
+                                                                                                SM02
+
+3        SM03                        Keterkaitan                     3                          SIMULASI register lokal
+                                     RKM/RKT/RKAM dan                                           SIMULASI catatan
+                                     kebutuhan mutu                                             panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM03 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+
+
+           SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 5 / 12
+No         Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM03 SIMULASI catatan
+
+
+
+     SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 6 / 12
+       No                Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM03 AKHIR-CATATAN-
+                                                                                                        SM03
+                                                                                                        SIMULASI perbandingan
+                                                                                                        dua dokumen
+                                                                                                        SIMULASI hasil
+                                                                                                        perubahan teramati
+
+
+
+Kurikulum, pembelajaran dan asesmen
+
+       No                Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+
+4                SM04                        Kurikulum madrasah              BB                         SIMULASI register lokal
+                                             disusun dan ditinjau                                       SIMULASI catatan
+                                             sesuai ketentuan                                           panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+                                                                                                        panjang terkonfirmasi
+                                                                                                        SM04 SIMULASI catatan
+
+
+
+                   SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 7 / 12
+No         Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+                                                                                          SM04 SIMULASI catatan
+                                                                                          panjang terkonfirmasi
+
+
+
+     SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 8 / 12
+    No           Kode                          Indikator                    Skor / Status       Bukti / Temuan / Alasan
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 SIMULASI catatan
+                                                                                                panjang terkonfirmasi
+                                                                                                SM04 AKHIR-CATATAN-
+                                                                                                SM04
+                                                                                                SIMULASI alasan sah
+                                                                                                sesuai telaah
+                                                                                                SIMULASI dokumen
+                                                                                                belum cukup
+
+5        SM05                        Fasilitasi Pembelajaran         DI LUAR LINGKUP            Tidak termasuk lingkup;
+                                     Mendalam, KBC dan                                          bukan skor 0 atau TR
+                                     program kurikuler
+
+6        SM06                        Sistem dukungan                 DI LUAR LINGKUP            Tidak termasuk lingkup;
+                                     asesmen serta tindak                                       bukan skor 0 atau TR
+                                     lanjut hasilnya
+
+
+
+
+           SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 9 / 12
+Capaian lulusan dan layanan murid
+
+        No                 Kode                         Indikator                    Skor / Status        Bukti / Temuan / Alasan
+
+7                 SM07                         Analisis capaian hasil         DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               belajar/perkembangan                                       bukan skor 0 atau TR
+                                               sesuai jenjang
+
+8                 SM08                         Akses, partisipasi,            DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               kehadiran dan pemerataan                                   bukan skor 0 atau TR
+                                               layanan
+
+9                 SM09                         Intervensi perbaikan           DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               berdasarkan hasil dan                                      bukan skor 0 atau TR
+                                               pemantauan
+
+
+
+GTK dan pengembangan kompetensi
+
+        No                 Kode                         Indikator                    Skor / Status        Bukti / Temuan / Alasan
+
+10                SM10                         Pemetaan kebutuhan,            DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               distribusi dan penugasan                                   bukan skor 0 atau TR
+                                               GTK
+
+11                SM11                         Program PKB/komunitas          DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               belajar sesuai kebutuhan                                   bukan skor 0 atau TR
+
+12                SM12                         Bukti penerapan dan            DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               tindak lanjut                                              bukan skor 0 atau TR
+                                               pengembangan
+                                               kompetensi
+
+
+
+Sarpras dan lingkungan aman/inklusif
+
+        No                 Kode                         Indikator                    Skor / Status        Bukti / Temuan / Alasan
+
+13                SM13                         Pendataan dan kelayakan        DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               sarana-prasarana                                           bukan skor 0 atau TR
+
+14                SM14                         Pemeliharaan,                  DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               pemanfaatan dan                                            bukan skor 0 atau TR
+                                               aksesibilitas
+
+15                SM15                         Budaya aman, sehat,            DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               inklusif dan mekanisme                                     bukan skor 0 atau TR
+                                               penanganan masalah
+
+
+
+Pembiayaan dan akuntabilitas
+
+        No                 Kode                         Indikator                    Skor / Status        Bukti / Temuan / Alasan
+
+16                SM16                         Perencanaan anggaran           DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               sesuai prioritas                                           bukan skor 0 atau TR
+
+17                SM17                         Pelaksanaan dan                DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               penggunaan dana sesuai                                     bukan skor 0 atau TR
+                                               ketentuan yang berlaku
+
+18                SM18                         Pelaporan, transparansi,       DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               pertanggungjawaban dan                                     bukan skor 0 atau TR
+                                               tindak lanjut
+
+
+
+Kepemimpinan, kemitraan dan tata kelola
+
+        No                 Kode                         Indikator                    Skor / Status        Bukti / Temuan / Alasan
+
+19                SM19                         Pembagian tugas,               DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               koordinasi dan                                             bukan skor 0 atau TR
+                                               kepemimpinan
+
+20                SM20                         Keterlibatan komite/orang      DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               tua/mitra sesuai konteks                                   bukan skor 0 atau TR
+
+21                SM21                         Tertib administrasi, data      DI LUAR LINGKUP             Tidak termasuk lingkup;
+                                               dan pengendalian akses                                     bukan skor 0 atau TR
+
+
+
+                    SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 10 / 12
+Pengawasan internal dan perbaikan mutu
+
+              No                        Kode                           Indikator                   Skor / Status          Bukti / Temuan / Alasan
+
+ 22                           SM22                             Program dan pelaksanaan       DI LUAR LINGKUP              Tidak termasuk lingkup;
+                                                               supervisi internal kepala                                  bukan skor 0 atau TR
+                                                               madrasah
+
+ 23                           SM23                             Evaluasi hasil dan            DI LUAR LINGKUP              Tidak termasuk lingkup;
+                                                               rekomendasi berbasis                                       bukan skor 0 atau TR
+                                                               bukti
+
+ 24                           SM24                             Pelaksanaan, verifikasi       DI LUAR LINGKUP              Tidak termasuk lingkup;
+                                                               serta pengendalian tindak                                  bukan skor 0 atau TR
+                                                               lanjut
+
+
+
+Capaian dan cakupan — pembentuk asli
+Rincian 1
+
+                              Keterangan                                                                          Nilai
+
+ Lingkup                                                                     4
+
+ Skor numerik terkonfirmasi                                                  3
+
+ Jumlah skor                                                                 6
+
+ Maksimum skor                                                               9
+
+ Penyebut cakupan                                                            4
+
+ BT / belum konfirmasi                                                       0
+
+ BB                                                                          1
+
+ TR                                                                          0
+
+ Capaian (%)                                                                 66,7
+
+ Cakupan (%)                                                                 75,0
+
+ Capaian (%) — tampilan Indonesia                                            66,7%
+
+ Cakupan (%) — tampilan Indonesia                                            75,0%
+
+
+
+Kegiatan aktual 3P
+
+           Tanggal                   Fungsi 3P                         Kegiatan                   Hasil / keluaran                  Peserta
+
+ 2026-11-03                   PEMANTAUAN                       SIMULASI kegiatan aktual      SIMULASI matriks             —
+                                                               terkonfirmasi                 keluaran aktual
+
+
+
+Kontribusi aktual
+
+            Kolaborator                            Jenjang                                 Kontribusi                         Rujukan hasil
+
+ Belum ada data. Periksa menu sumber dan filter.
+
+
+
+Temuan dan rekomendasi terkonfirmasi
+
+           Indikator                  Temuan                   Rekomendasi / rencana                    Urgensi                     Alasan
+                                                                   tindak lanjut
+
+ Belum ada data. Periksa menu sumber dan filter.
+
+
+
+Rujukan bukti (isi lampiran tidak dibundel)
+
+                   ID                              Indikator                           Nama berkas                              SHA-256
+
+ Belum ada data. Periksa menu sumber dan filter.
+
+
+
+                                 SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 11 / 12
+Tanda tangan kosong — bukan tanda tangan elektronik
+
+                             Pengawas                                                                  Kepala madrasah
+
+ ____________________                                                      ____________________
+
+ SIMULASI PENGAWAS AKTIF BERUBAH                                           SIMULASI kepala madrasah historis
+
+
+
+Sumber dan filter
+
+                            Keterangan                                                                        Nilai
+
+ Jenis                                                                     Laporan Hasil Supervisi Manajerial Madrasah
+
+ Filter                                                                    {"kind":"SUPERVISION","visitId":"a25435d6-a5a6-4248-b0eb-
+                                                                           0b938f0cb633"}
+
+ Zona waktu kalender                                                       Asia/Jakarta
+
+ Sumber                                                                    report_snapshot:b9df01f6-9278-4456-b481-4982730f7435 /
+                                                                           e8290c54e8397225e996d25561b36b6c1e647d91e5c287b28e0ddef938
+                                                                           596ac3 / SI-MANJA-2027-T2-v0.1
+
+
+
+Legenda dan batas penggunaan
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+Capaian = jumlah skor / (3 × skor numerik terkonfirmasi); cakupan = skor numerik terkonfirmasi / indikator lingkup relevan. TR
+terkonfirmasi dikeluarkan; BT/BB/belum konfirmasi tetap pada penyebut. Pembagi nol: Belum dapat dihitung.
+
+Laporan menggambarkan kondisi saat finalisasi, bukan perkembangan RTL terkini. Histori asli tetap berlaku sebagai versi historis; rekap
+memilih final efektif.
+
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil
+numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+Sumber: [{"type":"report_snapshot","id":"b9df01f6-9278-4456-b481-
+4982730f7435","sha256":"e8290c54e8397225e996d25561b36b6c1e647d91e5c287b28e0ddef938596ac3","version":"SI-MANJA-2027-
+T2-v0.1","revision":10}]
+Revisi sumber: "8bcedd746fcbb7411fb8e411d9a91c1cd50e51bfab21a6ee0f5ce3654f669ad6"
+
+
+Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+____________________________
+
+
+
+
+                                SI-MANJA SIMULASI · SUPERVISION · Sumber lengkap pada isi laporan · Halaman 12 / 12
+

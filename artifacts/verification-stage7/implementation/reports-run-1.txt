@@ -1,0 +1,80 @@
+(node:1346842) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS [10] real tagged Stage6 SQLite upgrades additively while schemaVersion4 and old migrations remain
+FAIL [1] five empty report kinds and invalid/date/semester/quarter filters expose no fabricated facts
+AssertionError [ERR_ASSERTION]: expected rejection /VALIDATION|INVALID|NOT_FOUND|STALE|EXPIRED|REQUIRED|SCOPE|SELECT|SNAPSHOT|HASH|ACCOUNT|FILE|ENOENT|EACCES|PERMISSION|METADATA|OPERATION_FAILED/i
+    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:60:890
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:60:2)
+PASS [2/3] fixture snapshot has original identities, canonical hash, four scope 1/2/3/BB
+PASS [2] active profile and school changes do not rewrite historical report identity or master
+PASS [2] corrupt final snapshot blocked at preview and already-reviewed export, no success metadata
+FAIL [3] BT BB TR zero unconfirmed and outside scope preserve source metric denominators
+page.evaluate: Error: Error invoking remote method 'schools:save': Error: DUPLICATE: NSM atau NPSN sudah digunakan, termasuk data arsip
+    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)
+    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)
+    at school (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:48:47)
+    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:64:135
+    at test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:47)
+    at main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:64:8)
+FAIL [4] independent visits are two activities/one school, correction draft does not supersede; final correction deduplicates
+page.evaluate: Error: Error invoking remote method 'schools:save': Error: DUPLICATE: NSM atau NPSN sudah digunakan, termasuk data arsip
+    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)
+    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)
+    at school (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:48:47)
+    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:65:160
+    at test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:47)
+    at main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:65:8)
+FAIL [5] program plans remain separate from actual RPM realization; two finals do not realize one RPM twice
+page.evaluate: Error: Error invoking remote method 'schools:save': Error: DUPLICATE: NSM atau NPSN sudah digunakan, termasuk data arsip
+    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)
+    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)
+    at school (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:48:47)
+    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:66:142
+    at test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:47)
+    at main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:66:8)
+PASS [6] exact RTL 3/5 administrative 60%, valid closure guards and immutable evaluation snapshots
+FAIL [7] RHK requires explicit scoped actual activity selection and contains original references only
+AssertionError [ERR_ASSERTION]: Missing expected rejection: expected rejection /VALIDATION|INVALID|NOT_FOUND|STALE|EXPIRED|REQUIRED|SCOPE|SELECT|SNAPSHOT|HASH|ACCOUNT|FILE|ENOENT|EACCES|PERMISSION|METADATA|OPERATION_FAILED/i
+    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:68:827
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:68:2)
+PASS [8] actual five-kind PDF/XLSX parsed by pdfinfo pdftotext and ExcelJS with source numbers and text
+FAIL [8] long factual note PDF spans pages and preserves final sentinels; user-like formula text remains literal
+AssertionError [ERR_ASSERTION]: last long note sentinel SM01
+    at readPDF (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:55:940)
+    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:70:478
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:70:2)
+FAIL [9] native cancellation and rejected overwrite leave bytes/history unchanged; invalid paths and inputs fail closed
+AssertionError [ERR_ASSERTION]: expected rejection /VALIDATION|INVALID|NOT_FOUND|STALE|EXPIRED|REQUIRED|SCOPE|SELECT|SNAPSHOT|HASH|ACCOUNT|FILE|ENOENT|EACCES|PERMISSION|METADATA|OPERATION_FAILED/i
+    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:71:1539
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:71:2)
+FAIL [9] destination disappearance during PDF generation fails without success metadata or process staging residue
+electronApplication.evaluate: ReferenceError: require is not defined
+    at eval (eval at evaluate (:377:30), <anonymous>:1:34)
+    at UtilityScript.evaluate (<anonymous>:379:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:47)
+    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:72:348
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:72:2)
+FAIL [9] source change during native chooser invalidates preview; no export or log succeeds
+page.evaluate: Error: Error invoking remote method 'schools:save': Error: VALIDATION: : Unrecognized key: "archived"
+    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)
+    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)
+    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:73:599
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:73:2)
+PASS [1/UI] five actual report previews expose source/filter controls and screenshot asserted kind content
+PASS [1/UI] native dialog cancellation in actual UI does not claim saved or add history
+PASS [10] exports never mutate frozen source rows, browser storage absent and runtime security preserved
+FAIL [10] metadata history survives restart; tokens expire across restart/account and open path integrity restricted
+AssertionError [ERR_ASSERTION]: expected rejection /HASH|INTEGRITY/i
+    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:78:725
+    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)
+    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:78:2)
+PASS [10] legacy 172-file hashes, master/schema references and stage1 through stage6 tag targets unchanged
+Stage7 reports 10/20; evidence /home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f
+
+EXIT_CODE=1

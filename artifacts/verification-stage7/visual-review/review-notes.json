@@ -1,0 +1,11 @@
+{
+  "initialReview": {
+    "supervision": "No overlap or clipping on first page",
+    "recap": "Tight table heading wraps",
+    "program": "Excessively narrow headers",
+    "rtl": "15-column portrait impractical; fixed with labelled detail tables for >8 columns",
+    "rhk": "No overlap or clipping on first page"
+  },
+  "xlsx": "ExcelJS content and print-style inspection; no native Office installation. See excel-layout-inspection.json",
+  "pending": "Re-render final rebuilt PDFs after final suite"
+}

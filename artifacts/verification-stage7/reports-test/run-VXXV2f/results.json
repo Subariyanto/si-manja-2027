@@ -1,0 +1,254 @@
+{
+  "suite": "Stage7 reports real Electron",
+  "root": "/tmp/simanja-rtl-pITD1l",
+  "out": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f",
+  "dbPath": "/tmp/simanja-rtl-pITD1l/Profiles/9a85be1bc15a5ea1b5b8d8b85cb3cb38aac602ad3c53e1c1740ea7710303f98d/Data/simanja.db",
+  "account": "STAGE7-REPORTS-SIMULATION",
+  "passed": 10,
+  "failed": 10,
+  "total": 20,
+  "tests": [
+    {
+      "family": "10",
+      "name": "real tagged Stage6 SQLite upgrades additively while schemaVersion4 and old migrations remain",
+      "status": "passed"
+    },
+    {
+      "family": "1",
+      "name": "five empty report kinds and invalid/date/semester/quarter filters expose no fabricated facts",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: expected rejection /VALIDATION|INVALID|NOT_FOUND|STALE|EXPIRED|REQUIRED|SCOPE|SELECT|SNAPSHOT|HASH|ACCOUNT|FILE|ENOENT|EACCES|PERMISSION|METADATA|OPERATION_FAILED/i\n    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:60:890\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:60:2)"
+    },
+    {
+      "family": "2/3",
+      "name": "fixture snapshot has original identities, canonical hash, four scope 1/2/3/BB",
+      "status": "passed"
+    },
+    {
+      "family": "2",
+      "name": "active profile and school changes do not rewrite historical report identity or master",
+      "status": "passed"
+    },
+    {
+      "family": "2",
+      "name": "corrupt final snapshot blocked at preview and already-reviewed export, no success metadata",
+      "status": "passed"
+    },
+    {
+      "family": "3",
+      "name": "BT BB TR zero unconfirmed and outside scope preserve source metric denominators",
+      "status": "failed",
+      "error": "page.evaluate: Error: Error invoking remote method 'schools:save': Error: DUPLICATE: NSM atau NPSN sudah digunakan, termasuk data arsip\n    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)\n    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)\n    at school (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:48:47)\n    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:64:135\n    at test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:47)\n    at main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:64:8)"
+    },
+    {
+      "family": "4",
+      "name": "independent visits are two activities/one school, correction draft does not supersede; final correction deduplicates",
+      "status": "failed",
+      "error": "page.evaluate: Error: Error invoking remote method 'schools:save': Error: DUPLICATE: NSM atau NPSN sudah digunakan, termasuk data arsip\n    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)\n    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)\n    at school (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:48:47)\n    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:65:160\n    at test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:47)\n    at main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:65:8)"
+    },
+    {
+      "family": "5",
+      "name": "program plans remain separate from actual RPM realization; two finals do not realize one RPM twice",
+      "status": "failed",
+      "error": "page.evaluate: Error: Error invoking remote method 'schools:save': Error: DUPLICATE: NSM atau NPSN sudah digunakan, termasuk data arsip\n    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)\n    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)\n    at school (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:48:47)\n    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:66:142\n    at test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:47)\n    at main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:66:8)"
+    },
+    {
+      "family": "6",
+      "name": "exact RTL 3/5 administrative 60%, valid closure guards and immutable evaluation snapshots",
+      "status": "passed"
+    },
+    {
+      "family": "7",
+      "name": "RHK requires explicit scoped actual activity selection and contains original references only",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Missing expected rejection: expected rejection /VALIDATION|INVALID|NOT_FOUND|STALE|EXPIRED|REQUIRED|SCOPE|SELECT|SNAPSHOT|HASH|ACCOUNT|FILE|ENOENT|EACCES|PERMISSION|METADATA|OPERATION_FAILED/i\n    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:68:827\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:68:2)"
+    },
+    {
+      "family": "8",
+      "name": "actual five-kind PDF/XLSX parsed by pdfinfo pdftotext and ExcelJS with source numbers and text",
+      "status": "passed"
+    },
+    {
+      "family": "8",
+      "name": "long factual note PDF spans pages and preserves final sentinels; user-like formula text remains literal",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: last long note sentinel SM01\n    at readPDF (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:55:940)\n    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:70:478\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:70:2)"
+    },
+    {
+      "family": "9",
+      "name": "native cancellation and rejected overwrite leave bytes/history unchanged; invalid paths and inputs fail closed",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: expected rejection /VALIDATION|INVALID|NOT_FOUND|STALE|EXPIRED|REQUIRED|SCOPE|SELECT|SNAPSHOT|HASH|ACCOUNT|FILE|ENOENT|EACCES|PERMISSION|METADATA|OPERATION_FAILED/i\n    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:71:1539\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:71:2)"
+    },
+    {
+      "family": "9",
+      "name": "destination disappearance during PDF generation fails without success metadata or process staging residue",
+      "status": "failed",
+      "error": "electronApplication.evaluate: ReferenceError: require is not defined\n    at eval (eval at evaluate (:377:30), <anonymous>:1:34)\n    at UtilityScript.evaluate (<anonymous>:379:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:47)\n    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:72:348\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:72:2)"
+    },
+    {
+      "family": "9",
+      "name": "source change during native chooser invalidates preview; no export or log succeeds",
+      "status": "failed",
+      "error": "page.evaluate: Error: Error invoking remote method 'schools:save': Error: VALIDATION: : Unrecognized key: \"archived\"\n    at ipc (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:12:35)\n    at Object.schools (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl.cjs:13:118)\n    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:73:599\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:73:2)"
+    },
+    {
+      "family": "1/UI",
+      "name": "five actual report previews expose source/filter controls and screenshot asserted kind content",
+      "status": "passed"
+    },
+    {
+      "family": "1/UI",
+      "name": "native dialog cancellation in actual UI does not claim saved or add history",
+      "status": "passed"
+    },
+    {
+      "family": "10",
+      "name": "exports never mutate frozen source rows, browser storage absent and runtime security preserved",
+      "status": "passed"
+    },
+    {
+      "family": "10",
+      "name": "metadata history survives restart; tokens expire across restart/account and open path integrity restricted",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: expected rejection /HASH|INTEGRITY/i\n    at async /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:78:725\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:30:41)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/reports.cjs:78:2)"
+    },
+    {
+      "family": "10",
+      "name": "legacy 172-file hashes, master/schema references and stage1 through stage6 tag targets unchanged",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "ui-supervision",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/ui-supervision.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-recap",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/ui-recap.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-program",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/ui-program.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-rtl",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/ui-rtl.png",
+      "source": "actual Electron renderer"
+    },
+    {
+      "name": "ui-rhk",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/ui-rhk.png",
+      "source": "actual Electron renderer"
+    }
+  ],
+  "exports": [
+    {
+      "kind": "SUPERVISION",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-supervision.pdf",
+      "sha256": "4f2a8e7cc0a77ca64db7ebd0f0a1c69a790a0b0da7f7c70a5fdbf697418210df",
+      "size": 54732,
+      "token": "3902dcf1-a483-4485-9dc8-60034d7aa256"
+    },
+    {
+      "kind": "SUPERVISION",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-supervision.xlsx",
+      "sha256": "4b6f8d665b25d092474d7dcb8495e48c9640db433980491f2bf7df080ef5161b",
+      "size": 22273,
+      "token": "3902dcf1-a483-4485-9dc8-60034d7aa256"
+    },
+    {
+      "kind": "RECAP",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-recap.pdf",
+      "sha256": "c869dddcc7b83e1ee401ab074c63f5ba780a695bf9f704cc05fbd05fecfb41ff",
+      "size": 62728,
+      "token": "465b04bd-0ad6-41a9-abd9-75f2a5a1a202"
+    },
+    {
+      "kind": "RECAP",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-recap.xlsx",
+      "sha256": "fa55ccf8881a46627e4fcdaf9d60b38849f5e850dd663ccb83cca556cb346ba8",
+      "size": 15647,
+      "token": "465b04bd-0ad6-41a9-abd9-75f2a5a1a202"
+    },
+    {
+      "kind": "PROGRAM",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-program.pdf",
+      "sha256": "08b83503c58d3c8dd86ff4ef25bf7e7e0ffe26352e5ec5bfa4fa31dc705f57dc",
+      "size": 44305,
+      "token": "d9e80198-1396-4e74-a202-4ee3b03870d0"
+    },
+    {
+      "kind": "PROGRAM",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-program.xlsx",
+      "sha256": "e9d8ab614a72f2e3cc7b0ed1da196d6f75ace3359ae3a98fb80b7d17852b743f",
+      "size": 12820,
+      "token": "d9e80198-1396-4e74-a202-4ee3b03870d0"
+    },
+    {
+      "kind": "RTL",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-rtl.pdf",
+      "sha256": "1b211341a2787acc72054efc0465a9dea1e5bbdc428e05fd819fb59e62dc10af",
+      "size": 62490,
+      "token": "52ad69f9-c8d8-458c-9fe4-0cfddb2f5eac"
+    },
+    {
+      "kind": "RTL",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-rtl.xlsx",
+      "sha256": "0187cfbae8f6775a60de04ce9e8d3d690022486217995cddadd44dafd6a2c1b5",
+      "size": 13524,
+      "token": "52ad69f9-c8d8-458c-9fe4-0cfddb2f5eac"
+    },
+    {
+      "kind": "RHK",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-rhk.pdf",
+      "sha256": "b20cfa8003938832e52c2b110a0e65ca3da9496f4a298ad4c2edf7adb6d46b5a",
+      "size": 40883,
+      "token": "b84920b5-9873-47e1-8c43-2b6301843a2b"
+    },
+    {
+      "kind": "RHK",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/sample-rhk.xlsx",
+      "sha256": "7c2dc69174de2031b4d61e12ee739fc5f43638df435ade5eeff5a2f66527fa1b",
+      "size": 9581,
+      "token": "b84920b5-9873-47e1-8c43-2b6301843a2b"
+    },
+    {
+      "kind": "SUPERVISION",
+      "format": "PDF",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/long-supervision.pdf",
+      "sha256": "80f7983056ccf467a14ab5c99ed68f1ff81047fb694bd6da70403a7d5dc8ea85",
+      "size": 70469,
+      "token": "fef65127-be45-4182-9865-1e070ca70459"
+    },
+    {
+      "kind": "SUPERVISION",
+      "format": "XLSX",
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage7/reports-test/run-VXXV2f/long-supervision.xlsx",
+      "sha256": "0b21e6e4456222b004ec5ef84d4b7acd750034ec66b780aba176cec399fdec92",
+      "size": 22509,
+      "token": "fef65127-be45-4182-9865-1e070ca70459"
+    }
+  ],
+  "rendererErrors": [],
+  "consoleErrors": [],
+  "limitations": [
+    "Native save/open/overwrite dialogs and shell launch mocked inside real Electron main process.",
+    "Linux headless export parsing is not native Windows/macOS print/overwrite QA.",
+    "PDF page render is evidence for human visual QA; automated parsing cannot certify absence of all visual overlap."
+  ]
+}

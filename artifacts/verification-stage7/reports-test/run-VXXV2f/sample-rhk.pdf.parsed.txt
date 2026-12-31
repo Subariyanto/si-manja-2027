@@ -1,0 +1,77 @@
+ Bahan Eviden RHK Pengawas Madrasah
+   SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+ Waktu data: 2026-12-31T01:52:54.628Z · Kalender Asia/Jakarta
+
+ Identitas: {"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas
+ Madrasah Kabupaten Jember","district":"Jember"}
+ Filter: {"kind":"RHK","schoolId":"5024dbd4-eaff-41f7-976e-603fa5aaaf02","year":2026,"quarter":4,"selectedActivityIds":["9c32a35b-63c9-
+ 4f61-9d66-ee9d700dbbb6"],"rhkText":"=SIMULASI RHK literal tanpa formula"}
+
+
+ Kegiatan aktual terpilih — bukan semua rencana
+
+   Tanggal aktual        Madrasah          Fungsi 3P           Kegiatan            RHK /              Hasil /            Rujukan         Tindak lanjut
+                                                                aktual           indikator /         keluaran            laporan
+                                                                                rencana aksi          aktual
+                                                                                   manual
+
+   2026-11-03         SIMULASI           PEMANTAUAN         SIMULASI           =SIMULASI          SIMULASI           ed2c305e-
+                      HISTORIS                              kegiatan aktual    RHK literal        matriks            0e3b-47fb-
+                      METRIK                                terkonfirmasi      tanpa formula      keluaran aktual    b2ad-
+                                                                                                                     e4a94641a6aa
+
+
+
+ Sumber dan filter
+
+                                 Keterangan                                                                      Nilai
+
+   Jenis                                                                       Bahan Eviden RHK Pengawas Madrasah
+
+   Filter                                                                      {"kind":"RHK","quarter":4,"rhkText":"=SIMULASI RHK literal tanpa
+                                                                               formula","schoolId":"5024dbd4-eaff-41f7-976e-
+                                                                               603fa5aaaf02","selectedActivityIds":["9c32a35b-63c9-4f61-9d66-
+                                                                               ee9d700dbbb6"],"year":2026}
+
+   Zona waktu kalender                                                         Asia/Jakarta
+
+   Sumber                                                                      report_snapshot:ed2c305e-0e3b-47fb-b2ad-e4a94641a6aa /
+                                                                               7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0
+                                                                               a / SI-MANJA-2027-T2-v0.1
+
+
+
+ Legenda dan batas penggunaan
+ SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+ BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+ Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+ File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+ Bahan dukung saja; bukan pengganti penilaian kinerja resmi, tidak terhubung otomatis ke e-RHK/MAGIS dan tidak menyatakan
+ pengesahan instansi. Pengawas wajib meninjau dan menyesuaikan dengan SKP resminya. Hanya kegiatan aktual pada final efektif
+ yang dipilih eksplisit dihitung; rencana tidak dihitung.
+
+ BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil
+ numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+ Sumber: [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-
+ e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-
+ v0.1","revision":10}]
+ Revisi sumber: "296a97f5410a392beb99e4244235e5f4421f416bc181a14798674db526e6ce8e"
+
+
+ Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+ ____________________________
+
+
+                                    SI-MANJA SIMULASI · RHK · [{"type":"report_snapshot","id":"ed2c305e-0e3b-47fb-b2ad-
+e4a94641a6aa","sha256":"7bcdc4f9c4dff26ca60d855faef685cfc4c721f3fa22b08a74a9bee65960ff0a","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 1 / 1
+

@@ -4,8 +4,10 @@ import SchoolsPage from './SchoolsPage';
 import MappingPage, {SettingsMaster} from './MappingPage';
 import SupervisionPage from './SupervisionPage';
 import RTLPage from './RTLPage';
+import ReportsPage from './ReportsPage';
 import type {SupervisionAPI} from '../../shared/supervision';
 import PlanningPage from './PlanningPage';
+import type {ReportsAPI} from '../../shared/reports';
 import type {PlanningAPI} from '../../shared/planning';
 import type {MappingAPI} from '../../shared/mapping';
 
@@ -34,6 +36,7 @@ declare global {
       mapping: MappingAPI;
       planning: PlanningAPI;
       supervision: SupervisionAPI;
+      reports: ReportsAPI;
       rtl: Record<string,(payload?:any)=>Promise<any>>;
     };
   }
@@ -159,7 +162,7 @@ export default function App() {
             <article><div className="stat-icon slate"><Icon name="database"/></div><div><strong>DRAF</strong><span>Master data</span></div><small>Versi {info?.masterVersion || '—'}</small></article>
           </div>
           <div className="local-note"><Icon name="database"/><div><strong>Local-first & privat</strong><span>Data SIMULASI saja • SQLite dan bukti lokal. Backup terenkripsi belum tersedia; bukan untuk produksi.</span></div><span className="local-pill">MODE SIMULASI</span></div>
-        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pemetaan Mutu' ? <MappingPage api={window.simanja.mapping}/> : active === 'Program Pengawasan' ? <PlanningPage api={window.simanja.planning}/> : active === 'Supervisi Manajerial' ? <SupervisionPage api={window.simanja.supervision}/> : active === 'Tindak Lanjut dan Evaluasi' ? <RTLPage/> : active === 'Pengaturan' ? <section className="settings-page">
+        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pemetaan Mutu' ? <MappingPage api={window.simanja.mapping}/> : active === 'Program Pengawasan' ? <PlanningPage api={window.simanja.planning}/> : active === 'Supervisi Manajerial' ? <SupervisionPage api={window.simanja.supervision}/> : active === 'Tindak Lanjut dan Evaluasi' ? <RTLPage/> : active === 'Laporan' ? <ReportsPage/> : active === 'Pengaturan' ? <section className="settings-page">
           <div className="page-intro"><span>PREFERENSI LOKAL</span><h2>Pengaturan profil simulasi</h2><p>Atur identitas profil yang tampil di ruang kerja SI-MANJA pada perangkat ini.</p></div>
           <div className="settings-grid">
             <form className="settings-card" onSubmit={save}>

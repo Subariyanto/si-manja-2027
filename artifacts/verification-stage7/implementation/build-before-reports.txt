@@ -1,0 +1,29 @@
+
+> si-manja-2027@0.1.0 build
+> electron-vite build
+
+vite v8.4.6 building ssr environment for production...
+transforming...
+✓ 31 modules transformed.
+rendering chunks...
+out/main/index.js  296.19 kB
+
+✓ built in 192ms
+vite v8.4.6 building ssr environment for production...
+transforming...
+✓ 2 modules transformed.
+rendering chunks...
+out/preload/index.js  6.47 kB
+
+✓ built in 31ms
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+out/renderer/index.html                   0.66 kB
+out/renderer/assets/index-GjXIyXKn.css   61.66 kB
+out/renderer/assets/index-CYZyOior.js   923.82 kB
+
+✓ built in 241ms
+
+EXIT_CODE=0

@@ -1,0 +1,101 @@
+[
+  {
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "seconds": 1.2
+  },
+  {
+    "command": "npm run build",
+    "exitCode": 0,
+    "seconds": 1.3
+  },
+  {
+    "command": "npm run test:reference",
+    "exitCode": 0,
+    "seconds": 0.4
+  },
+  {
+    "command": "xvfb-run -a npm run test:integration",
+    "exitCode": 0,
+    "seconds": 8.2
+  },
+  {
+    "command": "xvfb-run -a npm run test:schools",
+    "exitCode": 0,
+    "seconds": 6.7
+  },
+  {
+    "command": "xvfb-run -a npm run test:mapping",
+    "exitCode": 0,
+    "seconds": 6.5
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/history-gate.cjs",
+    "exitCode": 0,
+    "seconds": 6.9
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/planning.cjs",
+    "exitCode": 0,
+    "seconds": 6.7
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/planning-safety.cjs",
+    "exitCode": 0,
+    "seconds": 4.3
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision.cjs",
+    "exitCode": 0,
+    "seconds": 5.2
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision-safety.cjs",
+    "exitCode": 0,
+    "seconds": 15.0
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/supervision-ui.cjs",
+    "exitCode": 0,
+    "seconds": 19.9
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl.cjs",
+    "exitCode": 0,
+    "seconds": 10.5
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl-safety.cjs",
+    "exitCode": 0,
+    "seconds": 10.6
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl-evidence.cjs",
+    "exitCode": 0,
+    "seconds": 3.5
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl-ui.cjs",
+    "exitCode": 0,
+    "seconds": 23.4
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/rtl6a-regression.cjs",
+    "exitCode": 0,
+    "seconds": 10.9
+  },
+  {
+    "command": "xvfb-run -a node tests/integration/reports.cjs",
+    "exitCode": 0,
+    "seconds": 34.6
+  },
+  {
+    "command": "node tests/integration/reports-safety.cjs",
+    "exitCode": 0,
+    "seconds": 4.4
+  },
+  {
+    "command": "npm audit --omit=dev --json",
+    "exitCode": 0
+  }
+]

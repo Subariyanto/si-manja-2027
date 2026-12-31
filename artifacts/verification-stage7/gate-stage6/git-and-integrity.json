@@ -1,0 +1,174 @@
+{
+  "utc": "2026-12-31T01:21:13.121110+00:00",
+  "head": "fb36647f11389ce37bec9da6267633d440ed8f75",
+  "tagCommit": "fb36647f11389ce37bec9da6267633d440ed8f75",
+  "tagType": "annotated",
+  "porcelain": "",
+  "fsckExit": 0,
+  "fsckOut": "dangling tag d95a80afe65035c181ab20150cc06942a6e580ef",
+  "gitChecks": [
+    {
+      "label": "head",
+      "command": "git rev-parse HEAD",
+      "exitCode": 0,
+      "stdout": "fb36647f11389ce37bec9da6267633d440ed8f75\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-object",
+      "command": "git rev-parse stage6-verified",
+      "exitCode": 0,
+      "stdout": "06e9639b9302186d25e2d121b930bac8a6b22ce4\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-commit",
+      "command": "git rev-parse 'stage6-verified^{commit}'",
+      "exitCode": 0,
+      "stdout": "fb36647f11389ce37bec9da6267633d440ed8f75\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-type",
+      "command": "git cat-file -t stage6-verified",
+      "exitCode": 0,
+      "stdout": "tag\n",
+      "stderr": ""
+    },
+    {
+      "label": "status-porcelain",
+      "command": "git status --porcelain",
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "label": "fsck",
+      "command": "git fsck --no-progress",
+      "exitCode": 0,
+      "stdout": "dangling tag d95a80afe65035c181ab20150cc06942a6e580ef\n",
+      "stderr": ""
+    },
+    {
+      "label": "tags",
+      "command": "git tag -l",
+      "exitCode": 0,
+      "stdout": "stage1-verified\nstage2-verified\nstage3-verified\nstage4-verified\nstage5-verified\nstage6-verified\n",
+      "stderr": ""
+    },
+    {
+      "label": "log",
+      "command": "git log --oneline -8",
+      "exitCode": 0,
+      "stdout": "fb36647 docs(stage6b): stage 6 results, UI Electron pass and ordered regression evidence\n4b67162 test(stage6b): fix RTL UI label locator to anchored regex\n133ee12 feat(stage6a): integrity hardening for local RTL supervision\n5276333 feat(stage5): local supervision with evidence and immutable simulation snapshots\ncc1e158 feat: verify stage 4 supervision planning and RPM locally\n16e99b5 feat: verify stage 3 local quality mapping and draft master\n8353687 checkpoint: Stage 2 Madrasah Binaan CRUD archive XLSX preview and verified tests\n77d1b36 checkpoint: verified Stage 1 foundation, 32 reference and 15 Electron integration tests\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-contents",
+      "command": "git cat-file -p stage6-verified",
+      "exitCode": 0,
+      "stdout": "object fb36647f11389ce37bec9da6267633d440ed8f75\ntype commit\ntag stage6-verified\ntagger SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798678670 +0000\n\nStage 6 verified locally: RTL integrity (6A) and Electron/regression (6B); simulation only; no deployment\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-stage1-verified",
+      "command": "git rev-parse stage1-verified stage1-verified^{commit}",
+      "exitCode": 0,
+      "stdout": "e7f8618844feccfb8ae9cdcb9cfe7008e3c5f5d4\n77d1b3626467631783fea5c1cd06c9d534f58db3\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-detail-stage1-verified",
+      "command": "git cat-file -p stage1-verified",
+      "exitCode": 0,
+      "stdout": "object 77d1b3626467631783fea5c1cd06c9d534f58db3\ntype commit\ntag stage1-verified\ntagger SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798445414 +0000\n\nStage 1 verified locally, includes per-command logs; simulation only; no deployment\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-stage2-verified",
+      "command": "git rev-parse stage2-verified stage2-verified^{commit}",
+      "exitCode": 0,
+      "stdout": "05572debc5d1cc248bbf09d54b97a798af79b206\n83536875b09bdba781904f9f5dd9447c80bd07c2\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-detail-stage2-verified",
+      "command": "git cat-file -p stage2-verified",
+      "exitCode": 0,
+      "stdout": "object 83536875b09bdba781904f9f5dd9447c80bd07c2\ntype commit\ntag stage2-verified\ntagger SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798446677 +0000\n\nStage 2 Madrasah Binaan verified locally: 32 reference +15 foundation +15 schools; simulation only\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-stage3-verified",
+      "command": "git rev-parse stage3-verified stage3-verified^{commit}",
+      "exitCode": 0,
+      "stdout": "16e99b53abc26fe20de70ff166732aa7a35ed887\n16e99b53abc26fe20de70ff166732aa7a35ed887\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-detail-stage3-verified",
+      "command": "git cat-file -p stage3-verified",
+      "exitCode": 0,
+      "stdout": "tree 9e3ff342b77c217dc3d25834b8fa65b780761d79\nparent 83536875b09bdba781904f9f5dd9447c80bd07c2\nauthor SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798462372 +0000\ncommitter SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798462372 +0000\n\nfeat: verify stage 3 local quality mapping and draft master\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-stage4-verified",
+      "command": "git rev-parse stage4-verified stage4-verified^{commit}",
+      "exitCode": 0,
+      "stdout": "cc1e158dfca14ed8a3f5ea1956ca71e24ce68cd2\ncc1e158dfca14ed8a3f5ea1956ca71e24ce68cd2\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-detail-stage4-verified",
+      "command": "git cat-file -p stage4-verified",
+      "exitCode": 0,
+      "stdout": "tree dae9d824f9239e42c6ed1bf066d5ce67bc51710d\nparent 16e99b53abc26fe20de70ff166732aa7a35ed887\nauthor SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798492973 +0000\ncommitter SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798492973 +0000\n\nfeat: verify stage 4 supervision planning and RPM locally\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-stage5-verified",
+      "command": "git rev-parse stage5-verified stage5-verified^{commit}",
+      "exitCode": 0,
+      "stdout": "5276333a73379e100205923a03e173b011cd37cf\n5276333a73379e100205923a03e173b011cd37cf\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-detail-stage5-verified",
+      "command": "git cat-file -p stage5-verified",
+      "exitCode": 0,
+      "stdout": "tree 5a376f4ce55228a4b044a05207504590bf265fed\nparent cc1e158dfca14ed8a3f5ea1956ca71e24ce68cd2\nauthor SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798494881 +0000\ncommitter SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798494881 +0000\n\nfeat(stage5): local supervision with evidence and immutable simulation snapshots\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-stage6-verified",
+      "command": "git rev-parse stage6-verified stage6-verified^{commit}",
+      "exitCode": 0,
+      "stdout": "06e9639b9302186d25e2d121b930bac8a6b22ce4\nfb36647f11389ce37bec9da6267633d440ed8f75\n",
+      "stderr": ""
+    },
+    {
+      "label": "tag-detail-stage6-verified",
+      "command": "git cat-file -p stage6-verified",
+      "exitCode": 0,
+      "stdout": "object fb36647f11389ce37bec9da6267633d440ed8f75\ntype commit\ntag stage6-verified\ntagger SI-MANJA Local Checkpoint <checkpoint@simanja.local> 1798678670 +0000\n\nStage 6 verified locally: RTL integrity (6A) and Electron/regression (6B); simulation only; no deployment\n",
+      "stderr": ""
+    }
+  ],
+  "legacyFiles": 172,
+  "legacyChanged": [],
+  "referenceHashes": {
+    "resources/reference/master.json": {
+      "now": "a83cebc5e34a8a6737900618554e9009823293c9d365d3d662176a0530d55b13",
+      "stage5": "a83cebc5e34a8a6737900618554e9009823293c9d365d3d662176a0530d55b13",
+      "equal": true
+    },
+    "resources/reference/schema.sql": {
+      "now": "53b2bc6c8a8dd614d821dfae57c3336155b92099c292003ad5ae994e80b1ea42",
+      "stage5": "53b2bc6c8a8dd614d821dfae57c3336155b92099c292003ad5ae994e80b1ea42",
+      "equal": true
+    }
+  },
+  "masterSha256": "a83cebc5e34a8a6737900618554e9009823293c9d365d3d662176a0530d55b13",
+  "passed": true
+}

@@ -1,0 +1,50 @@
+Bahan Eviden RHK Pengawas Madrasah
+SIMULASI
+Waktu data
+2026-12-31T01:56:28.435Z
+Filter
+{"kind":"RHK","schoolId":"49b6f43c-994b-4763-956f-b51fa659bb27","year":2026,"quarter":4,"selectedActivityIds":["58d1083f-0e7c-4ac4-b78d-5767e79434c7"],"rhkText":"@SIMULASI literal input"}
+Identitas
+{"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas Madrasah Kabupaten Jember","district":"Jember"}
+Sumber
+[{"type":"report_snapshot","id":"0a11ad68-8a86-44d2-887d-4e8905b1494e","sha256":"86ed6ff3d747ba3745828923c6dcdc03df2dfef30425383147228759e1b68d9c","version":"SI-MANJA-2027-T2-v0.1","revision":10}]
+Revisi
+"ae7251046d23a356ef59aad430f03a5a0d4a39324f13e865cdf02d6651531f19"
+Ekspor lokal belum terenkripsi; bukan backup DB.
+Master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan.
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+Bahan dukung saja; bukan pengganti penilaian kinerja resmi, tidak terhubung otomatis ke e-RHK/MAGIS dan tidak menyatakan pengesahan instansi. Pengawas wajib meninjau dan menyesuaikan dengan SKP resminya. Hanya kegiatan aktual pada final efektif yang dipilih eksplisit dihitung; rencana tidak dihitung.
+Bahan Eviden RHK Pengawas Madrasah
+SIMULASI
+Tanggal aktual
+Madrasah
+Fungsi 3P
+Kegiatan aktual
+RHK / indikator / rencana aksi manual
+Hasil / keluaran aktual
+Rujukan laporan
+Tindak lanjut
+2026-11-03
+'=SIMULASI NAMA SEPERTI FORMULA
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+'@SIMULASI literal input
+SIMULASI matriks keluaran aktual
+0a11ad68-8a86-44d2-887d-4e8905b1494e
+
+Bahan Eviden RHK Pengawas Madrasah
+SIMULASI
+Keterangan
+Nilai
+Jenis
+Bahan Eviden RHK Pengawas Madrasah
+Filter
+{"kind":"RHK","quarter":4,"rhkText":"@SIMULASI literal input","schoolId":"49b6f43c-994b-4763-956f-b51fa659bb27","selectedActivityIds":["58d1083f-0e7c-4ac4-b78d-5767e79434c7"],"year":2026}
+Zona waktu kalender
+Asia/Jakarta
+Sumber
+report_snapshot:0a11ad68-8a86-44d2-887d-4e8905b1494e / 86ed6ff3d747ba3745828923c6dcdc03df2dfef30425383147228759e1b68d9c / SI-MANJA-2027-T2-v0.1

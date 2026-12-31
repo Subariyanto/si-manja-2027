@@ -1,0 +1,163 @@
+Program dan Realisasi Pengawasan
+SIMULASI
+Waktu data
+2026-12-31T02:15:43.871Z
+Filter
+{"kind":"PROGRAM","periodId":"dd71737f-5b52-4f18-b130-f367f743fc0f"}
+Identitas
+{"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas Madrasah Kabupaten Jember","district":"Jember"}
+Sumber
+[{"type":"program","id":"8ad3e402-c75f-4f24-82a6-736ac456cb1b","revision":1},{"type":"rpm","id":"47ee87e4-b6e0-42b5-b940-53158be1539d","revision":1},{"type":"rpm","id":"e7d88a9d-f9b2-40d6-896d-54d245fd75b7","revision":1},{"type":"report_snapshot","id":"6c964dd3-40df-482f-819d-5da18e79c13e","sha256":"18afb974fc1fe12ff1965fe518ec72deb045b7f34978b0887660207178dba778","version":"SI-MANJA-2027-T2-v0.1","revision":10},{"type":"report_snapshot","id":"cfc340c8-b0b1-4767-b529-059b39391d77","sha256":"634e18e8c87d8f251e5e1512dfae6ef630c45f52dcaea639713de847949932b0","version":"SI-MANJA-2027-T2-v0.1","revision":4},{"type":"report_snapshot","id":"fefb9174-ed70-4499-80a9-827352891461","sha256":"fa7dc1191ee21d8a8773fcd699027dce37c14966badf21ec0d65266ae5bdf91b","version":"SI-MANJA-2027-T2-v0.1","revision":11},{"type":"report_snapshot","id":"23111519-5084-4688-8c00-e800288f6e89","sha256":"1d907191fdfad251ff1efe24b6e4c7324c7fc45b46d033d452772ef490e7913a","version":"SI-MANJA-2027-T2-v0.1","revision":10},{"type":"report_snapshot","id":"dc3cfae0-2f68-44b1-8e01-ea1d10335f1a","sha256":"638c0242f95d2b0a3d79e048420103b9433e7557a088e38e5d52f79f107ff97d","version":"SI-MANJA-2027-T2-v0.1","revision":10},{"type":"report_snapshot","id":"6b24d246-dd8a-474c-b502-68fa9d4cd222","sha256":"a298d3d6d66106bbe2615df13ef9b091bd936177d9b544bcd3eb851799da1e93","version":"SI-MANJA-2027-T2-v0.1","revision":10},{"type":"report_snapshot","id":"ac74e713-0730-447a-bb26-03274292dc52","sha256":"9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3","version":"SI-MANJA-2027-T2-v0.1","revision":17}]
+Revisi
+"de1faec861c41e8d0efa640a1523779c6bc41270c3657f3a82a29d314a896943"
+Ekspor lokal belum terenkripsi; bukan backup DB.
+Master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan.
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+Tanggal rencana dan aktual difilter terpisah. Periode adalah periode sumber program. Jadwal lewat bukan realisasi. Beberapa kunjungan satu RPM dihitung satu RPM unik. Tidak tersedia konfirmasi penyelesaian target program: keluaran aktivitas bukan capaian mutu program. Rencana tanpa jadwal tetap belum lengkap.
+Program dan Realisasi Pengawasan
+SIMULASI
+ID
+Program
+Tujuan
+Status
+Periode
+8ad3e402-c75f-4f24-82a6-736ac456cb1b
+SIMULASI PROGRAM RENCANA
+SIMULASI pembinaan dokumen
+DRAFT
+2026/2027 / 1
+Program dan Realisasi Pengawasan
+SIMULASI
+Madrasah
+Sasaran
+Target
+Satuan
+Tenggat
+Prioritas / masalah
+Kriteria keberhasilan
+SIMULASI PROGRAM REALISASI
+SIMULASI telaah dokumen
+2026-12-15
+SIMULASI keluaran ditelaah
+Program dan Realisasi Pengawasan
+SIMULASI
+RPM
+Madrasah
+Tanggal rencana
+Sasaran
+Rencana aktivitas
+Target keluaran
+Bukti direncanakan
+Kunjungan final efektif
+Status realisasi
+SIMULASI RPM BELUM TERLAKSANA
+SIMULASI PROGRAM REALISASI
+2026-11-01
+SIMULASI rencana tujuan
+SIMULASI rencana aktivitas
+SIMULASI keluaran direncanakan
+SIMULASI bukti masih direncanakan
+0
+BELUM ADA REALISASI TERKONFIRMASI
+SIMULASI RPM DUA KUNJUNGAN
+SIMULASI PROGRAM REALISASI
+2026-11-01
+SIMULASI rencana tujuan
+SIMULASI rencana aktivitas
+SIMULASI keluaran direncanakan
+SIMULASI bukti masih direncanakan
+2
+TERLAKSANA (aktivitas tercatat; bukan otomatis target selesai)
+Program dan Realisasi Pengawasan
+SIMULASI
+Tanggal
+Madrasah
+RPM / langsung
+Fungsi 3P
+Kegiatan aktual
+Keluaran aktual
+Sumber
+2026-11-03
+SIMULASI HISTORIS METRIK
+LANGSUNG: SIMULASI kunjungan langsung beralasan
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+SIMULASI matriks keluaran aktual
+6c964dd3-40df-482f-819d-5da18e79c13e
+2026-11-06
+SIMULASI RANTAI KOREKSI
+LANGSUNG: SIMULASI kunjungan langsung beralasan
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+SIMULASI matriks keluaran aktual
+cfc340c8-b0b1-4767-b529-059b39391d77
+2026-11-07
+SIMULASI RANTAI KOREKSI
+LANGSUNG: SIMULASI koreksi faktual eksplisit
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+SIMULASI matriks keluaran aktual
+fefb9174-ed70-4499-80a9-827352891461
+2026-11-10
+SIMULASI PROGRAM REALISASI
+SIMULASI RPM DUA KUNJUNGAN
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+SIMULASI matriks keluaran aktual
+23111519-5084-4688-8c00-e800288f6e89
+2026-11-11
+SIMULASI PROGRAM REALISASI
+SIMULASI RPM DUA KUNJUNGAN
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+SIMULASI matriks keluaran aktual
+dc3cfae0-2f68-44b1-8e01-ea1d10335f1a
+2026-11-12
+SIMULASI PROGRAM REALISASI
+LANGSUNG: SIMULASI kunjungan langsung beralasan
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+SIMULASI matriks keluaran aktual
+6b24d246-dd8a-474c-b502-68fa9d4cd222
+2026-11-02
+SIMULASI RTL MA d8ce5d69
+LANGSUNG: SIMULASI fixture lokal, bukan kunjungan nyata
+PEMANTAUAN
+SIMULASI telaah aktual fixture
+SIMULASI matriks hasil fixture
+ac74e713-0730-447a-bb26-03274292dc52
+Program dan Realisasi Pengawasan
+SIMULASI
+RPM rencana dalam filter tanggal rencana
+RPM unik terealisasi dalam filter tanggal aktual
+Kunjungan final efektif
+Kunjungan langsung
+2
+1
+7
+5
+Program dan Realisasi Pengawasan
+SIMULASI
+Keterangan
+Nilai
+Jenis
+Program dan Realisasi Pengawasan
+Filter
+{"kind":"PROGRAM","periodId":"dd71737f-5b52-4f18-b130-f367f743fc0f"}
+Zona waktu kalender
+Asia/Jakarta
+Sumber
+program:8ad3e402-c75f-4f24-82a6-736ac456cb1b
+rpm:47ee87e4-b6e0-42b5-b940-53158be1539d
+rpm:e7d88a9d-f9b2-40d6-896d-54d245fd75b7
+report_snapshot:6c964dd3-40df-482f-819d-5da18e79c13e / 18afb974fc1fe12ff1965fe518ec72deb045b7f34978b0887660207178dba778 / SI-MANJA-2027-T2-v0.1
+report_snapshot:cfc340c8-b0b1-4767-b529-059b39391d77 / 634e18e8c87d8f251e5e1512dfae6ef630c45f52dcaea639713de847949932b0 / SI-MANJA-2027-T2-v0.1
+report_snapshot:fefb9174-ed70-4499-80a9-827352891461 / fa7dc1191ee21d8a8773fcd699027dce37c14966badf21ec0d65266ae5bdf91b / SI-MANJA-2027-T2-v0.1
+report_snapshot:23111519-5084-4688-8c00-e800288f6e89 / 1d907191fdfad251ff1efe24b6e4c7324c7fc45b46d033d452772ef490e7913a / SI-MANJA-2027-T2-v0.1
+report_snapshot:dc3cfae0-2f68-44b1-8e01-ea1d10335f1a / 638c0242f95d2b0a3d79e048420103b9433e7557a088e38e5d52f79f107ff97d / SI-MANJA-2027-T2-v0.1
+report_snapshot:6b24d246-dd8a-474c-b502-68fa9d4cd222 / a298d3d6d66106bbe2615df13ef9b091bd936177d9b544bcd3eb851799da1e93 / SI-MANJA-2027-T2-v0.1
+report_snapshot:ac74e713-0730-447a-bb26-03274292dc52 / 9a56f651865495acbc0e24798e08614af8ab13bda9d774bedab83acf604a48d3 / SI-MANJA-2027-T2-v0.1

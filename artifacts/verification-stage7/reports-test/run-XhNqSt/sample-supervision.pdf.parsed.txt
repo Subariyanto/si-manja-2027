@@ -1,0 +1,327 @@
+   Laporan Hasil Supervisi Manajerial Madrasah
+     FINAL SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+   Waktu data: 2026-12-31T01:55:33.295Z · Kalender Asia/Jakarta
+
+   Identitas: {"district":"Jember","institution":"Pokjawas Madrasah Kabupaten Jember","name":"SIMULASI PENGAWAS HISTORIS
+   TAHAP6","nip":null,"rank":"LAINNYA","singleton":1}
+   Filter: {"kind":"SUPERVISION","visitId":"01796e90-e140-47fc-8b70-65265b84b497"}
+
+
+   Identitas historis dan konteks
+
+                                  Keterangan                                                                    Nilai
+
+    Pengawas                                                                   SIMULASI PENGAWAS HISTORIS TAHAP6
+
+    Identitas pengawas                                                         {"district":"Jember","institution":"Pokjawas Madrasah Kabupaten
+                                                                               Jember","name":"SIMULASI PENGAWAS HISTORIS
+                                                                               TAHAP6","nip":null,"rank":"LAINNYA","singleton":1}
+
+    Madrasah                                                                   SIMULASI HISTORIS METRIK
+
+    NSM                                                                        001234567891
+
+    NPSN                                                                       00123457
+
+    Jenjang                                                                    MA
+
+    Kepala madrasah                                                            SIMULASI kepala madrasah historis
+
+    Tanggal aktual                                                             2026-11-03
+
+    Periode                                                                    2026/2027 / semester 1
+
+    Mode                                                                       LURING
+
+    Tujuan                                                                     SIMULASI kunjungan langsung beralasan
+
+    RPM                                                                        Kunjungan langsung
+
+    Lingkup                                                                    SELECTED
+
+    Alasan lingkup                                                             SIMULASI telaah indikator terpilih
+
+    Versi master DRAF                                                          SI-MANJA-2027-T2-v0.1
+
+    Sumber snapshot                                                            938b455d-56ed-48f6-a7e1-f4cdcb6463bd
+
+    SHA-256 snapshot                                                           1176c5c5a2c227a2af932d0a73de3d05ae96b2a2a7aab9c786d6490f27
+                                                                               9e4a02
+
+    Koreksi atas                                                               —
+
+    Alasan koreksi                                                             —
+
+
+
+   Perencanaan berbasis data dan SPMI
+
+                No                           Kode                       Indikator                   Skor / Status           Bukti / Temuan / Alasan
+
+    1                             SM01                          Data kondisi awal valid       1                            SIMULASI register lokal
+                                                                dan relevan                                                SIMULASI catatan faktual
+                                                                                                                           SM01
+
+    2                             SM02                          Identifikasi masalah, akar    2                            SIMULASI register lokal
+                                                                masalah, prioritas serta                                   SIMULASI catatan faktual
+                                                                target mutu                                                SM02
+
+    3                             SM03                          Keterkaitan                   3                            SIMULASI register lokal
+                                                                RKM/RKT/RKAM dan                                           SIMULASI catatan faktual
+                                                                kebutuhan mutu                                             SM03
+                                                                                                                           SIMULASI perbandingan
+                                                                                                                           dua dokumen
+                                                                                                                           SIMULASI hasil
+                                                                                                                           perubahan teramati
+
+
+
+                                 SI-MANJA SIMULASI · SUPERVISION · [{"type":"report_snapshot","id":"938b455d-56ed-48f6-a7e1-
+f4cdcb6463bd","sha256":"1176c5c5a2c227a2af932d0a73de3d05ae96b2a2a7aab9c786d6490f279e4a02","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 1 / 4
+   Kurikulum, pembelajaran dan asesmen
+
+                No                           Kode                       Indikator                   Skor / Status           Bukti / Temuan / Alasan
+
+    4                             SM04                          Kurikulum madrasah           BB                            SIMULASI register lokal
+                                                                disusun dan ditinjau                                       SIMULASI catatan faktual
+                                                                sesuai ketentuan                                           SM04
+                                                                                                                           SIMULASI alasan sah
+                                                                                                                           sesuai telaah
+                                                                                                                           SIMULASI dokumen
+                                                                                                                           belum cukup
+
+    5                             SM05                          Fasilitasi Pembelajaran      DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                Mendalam, KBC dan                                          bukan skor 0 atau TR
+                                                                program kurikuler
+
+    6                             SM06                          Sistem dukungan              DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                asesmen serta tindak                                       bukan skor 0 atau TR
+                                                                lanjut hasilnya
+
+
+
+   Capaian lulusan dan layanan murid
+
+                No                           Kode                       Indikator                   Skor / Status           Bukti / Temuan / Alasan
+
+    7                             SM07                          Analisis capaian hasil       DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                belajar/perkembangan                                       bukan skor 0 atau TR
+                                                                sesuai jenjang
+
+    8                             SM08                          Akses, partisipasi,          DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                kehadiran dan pemerataan                                   bukan skor 0 atau TR
+                                                                layanan
+
+    9                             SM09                          Intervensi perbaikan         DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                berdasarkan hasil dan                                      bukan skor 0 atau TR
+                                                                pemantauan
+
+
+
+   GTK dan pengembangan kompetensi
+
+                No                           Kode                       Indikator                   Skor / Status           Bukti / Temuan / Alasan
+
+    10                            SM10                          Pemetaan kebutuhan,          DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                distribusi dan penugasan                                   bukan skor 0 atau TR
+                                                                GTK
+
+    11                            SM11                          Program PKB/komunitas        DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                belajar sesuai kebutuhan                                   bukan skor 0 atau TR
+
+    12                            SM12                          Bukti penerapan dan          DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                tindak lanjut                                              bukan skor 0 atau TR
+                                                                pengembangan
+                                                                kompetensi
+
+
+
+   Sarpras dan lingkungan aman/inklusif
+
+                No                           Kode                       Indikator                   Skor / Status           Bukti / Temuan / Alasan
+
+    13                            SM13                          Pendataan dan kelayakan      DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                sarana-prasarana                                           bukan skor 0 atau TR
+
+    14                            SM14                          Pemeliharaan,                DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                pemanfaatan dan                                            bukan skor 0 atau TR
+                                                                aksesibilitas
+
+    15                            SM15                          Budaya aman, sehat,          DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                inklusif dan mekanisme                                     bukan skor 0 atau TR
+                                                                penanganan masalah
+
+
+
+   Pembiayaan dan akuntabilitas
+
+                No                           Kode                       Indikator                   Skor / Status           Bukti / Temuan / Alasan
+
+    16                            SM16                          Perencanaan anggaran         DI LUAR LINGKUP               Tidak termasuk lingkup;
+                                                                sesuai prioritas                                           bukan skor 0 atau TR
+
+
+
+
+                                 SI-MANJA SIMULASI · SUPERVISION · [{"type":"report_snapshot","id":"938b455d-56ed-48f6-a7e1-
+f4cdcb6463bd","sha256":"1176c5c5a2c227a2af932d0a73de3d05ae96b2a2a7aab9c786d6490f279e4a02","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 2 / 4
+                 No                            Kode                      Indikator                     Skor / Status            Bukti / Temuan / Alasan
+
+    17                            SM17                           Pelaksanaan dan                 DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 penggunaan dana sesuai                                         bukan skor 0 atau TR
+                                                                 ketentuan yang berlaku
+
+    18                            SM18                           Pelaporan, transparansi,        DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 pertanggungjawaban dan                                         bukan skor 0 atau TR
+                                                                 tindak lanjut
+
+
+
+   Kepemimpinan, kemitraan dan tata kelola
+
+                 No                            Kode                      Indikator                     Skor / Status            Bukti / Temuan / Alasan
+
+    19                            SM19                           Pembagian tugas,                DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 koordinasi dan                                                 bukan skor 0 atau TR
+                                                                 kepemimpinan
+
+    20                            SM20                           Keterlibatan komite/orang       DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 tua/mitra sesuai konteks                                       bukan skor 0 atau TR
+
+    21                            SM21                           Tertib administrasi, data       DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 dan pengendalian akses                                         bukan skor 0 atau TR
+
+
+
+   Pengawasan internal dan perbaikan mutu
+
+                 No                            Kode                      Indikator                     Skor / Status            Bukti / Temuan / Alasan
+
+    22                            SM22                           Program dan pelaksanaan         DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 supervisi internal kepala                                      bukan skor 0 atau TR
+                                                                 madrasah
+
+    23                            SM23                           Evaluasi hasil dan              DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 rekomendasi berbasis                                           bukan skor 0 atau TR
+                                                                 bukti
+
+    24                            SM24                           Pelaksanaan, verifikasi         DI LUAR LINGKUP                Tidak termasuk lingkup;
+                                                                 serta pengendalian tindak                                      bukan skor 0 atau TR
+                                                                 lanjut
+
+
+
+   Capaian dan cakupan — pembentuk asli
+
+     Lingkup       Skor       Jumlah      Maksim       Penyebu       BT /           BB           TR       Capaian        Cakupan      Capaian       Cakupan
+                 numerik       skor       um skor         t         belum                                   (%)            (%)          (%) —         (%) —
+                 terkonfir                             cakupan     konfirma                                                           tampilan      tampilan
+                   masi                                               si                                                              Indonesi      Indonesi
+                                                                                                                                          a             a
+
+    4            3            6           9            4           0            1            0            66,7           75,0         66,7%         75,0%
+
+
+
+   Kegiatan aktual 3P
+
+               Tanggal                    Fungsi 3P                      Kegiatan                     Hasil / keluaran                    Peserta
+
+    2026-11-03                    PEMANTAUAN                     SIMULASI kegiatan aktual        SIMULASI matriks               —
+                                                                 terkonfirmasi                   keluaran aktual
+
+
+
+   Kontribusi aktual
+
+                Kolaborator                            Jenjang                               Kontribusi                             Rujukan hasil
+
+    Belum ada data. Periksa menu sumber dan filter.
+
+
+
+   Temuan dan rekomendasi terkonfirmasi
+
+             Indikator                        Temuan             Rekomendasi / rencana                    Urgensi                         Alasan
+                                                                     tindak lanjut
+
+    Belum ada data. Periksa menu sumber dan filter.
+
+
+
+
+                                 SI-MANJA SIMULASI · SUPERVISION · [{"type":"report_snapshot","id":"938b455d-56ed-48f6-a7e1-
+f4cdcb6463bd","sha256":"1176c5c5a2c227a2af932d0a73de3d05ae96b2a2a7aab9c786d6490f279e4a02","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 3 / 4
+   Rujukan bukti (isi lampiran tidak dibundel)
+
+                    ID                                Indikator                          Nama berkas                            SHA-256
+
+    Belum ada data. Periksa menu sumber dan filter.
+
+
+
+   Tanda tangan kosong — bukan tanda tangan elektronik
+
+                                   Pengawas                                                              Kepala madrasah
+
+    ____________________                                                       ____________________
+
+    SIMULASI PENGAWAS HISTORIS TAHAP6                                          SIMULASI kepala madrasah historis
+
+
+
+   Sumber dan filter
+
+                                  Keterangan                                                                    Nilai
+
+    Jenis                                                                      Laporan Hasil Supervisi Manajerial Madrasah
+
+    Filter                                                                     {"kind":"SUPERVISION","visitId":"01796e90-e140-47fc-8b70-
+                                                                               65265b84b497"}
+
+    Zona waktu kalender                                                        Asia/Jakarta
+
+    Sumber                                                                     report_snapshot:938b455d-56ed-48f6-a7e1-f4cdcb6463bd /
+                                                                               1176c5c5a2c227a2af932d0a73de3d05ae96b2a2a7aab9c786d6490f27
+                                                                               9e4a02 / SI-MANJA-2027-T2-v0.1
+
+
+
+   Legenda dan batas penggunaan
+   SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+   BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+   Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+   File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+   Capaian = jumlah skor / (3 × skor numerik terkonfirmasi); cakupan = skor numerik terkonfirmasi / indikator lingkup relevan. TR
+   terkonfirmasi dikeluarkan; BT/BB/belum konfirmasi tetap pada penyebut. Pembagi nol: Belum dapat dihitung.
+
+   Laporan menggambarkan kondisi saat finalisasi, bukan perkembangan RTL terkini. Histori asli tetap berlaku sebagai versi historis; rekap
+   memilih final efektif.
+
+   BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil
+   numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+   Sumber: [{"type":"report_snapshot","id":"938b455d-56ed-48f6-a7e1-
+   f4cdcb6463bd","sha256":"1176c5c5a2c227a2af932d0a73de3d05ae96b2a2a7aab9c786d6490f279e4a02","version":"SI-MANJA-2027-
+   T2-v0.1","revision":10}]
+   Revisi sumber: "fb465f2245026d8a685abf4a4a5117598a6589d26f7cb7ae320fdf153360b7b2"
+
+
+   Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+   ____________________________
+
+
+
+
+                                 SI-MANJA SIMULASI · SUPERVISION · [{"type":"report_snapshot","id":"938b455d-56ed-48f6-a7e1-
+f4cdcb6463bd","sha256":"1176c5c5a2c227a2af932d0a73de3d05ae96b2a2a7aab9c786d6490f279e4a02","version":"SI-MANJA-2027-T2-v0.1","revision":10}] · Halaman 4 / 4
+

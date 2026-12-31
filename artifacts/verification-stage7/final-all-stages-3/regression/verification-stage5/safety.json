@@ -1,0 +1,96 @@
+{
+  "suite": "Stage5 adversarial supervision",
+  "root": "/tmp/simanja-stage5-safety-YeTjBg",
+  "passed": 22,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "standalone school/period fixture: v3, DRAFT master and exactly 24 BT responses",
+      "status": "passed"
+    },
+    {
+      "name": "strict Zod IDs, versions, scope/date/score and unexpected renderer authority",
+      "status": "passed"
+    },
+    {
+      "name": "stale response and aggregate visit revisions reject without overwrite",
+      "status": "passed"
+    },
+    {
+      "name": "account guard rejects DB identity mismatch and restores fixture",
+      "status": "passed"
+    },
+    {
+      "name": "scope previews stale, consumed once and populated responses cannot be removed",
+      "status": "passed"
+    },
+    {
+      "name": "archived school denies every draft mutation, including existing responses and activities",
+      "status": "passed"
+    },
+    {
+      "name": "findings require confirmed NUM and explicit urgency/reason; finding blocks response edits",
+      "status": "passed"
+    },
+    {
+      "name": "finding referenced by RTL cannot be deleted or rewritten",
+      "status": "passed"
+    },
+    {
+      "name": "final rejects official type, missing confirmation, pending responses, partial without acknowledgement",
+      "status": "passed"
+    },
+    {
+      "name": "BB-only confirmed partial simulation has no numeric achievement and never fabricates zero",
+      "status": "passed"
+    },
+    {
+      "name": "actual activity/output required, not just planned or contribution data",
+      "status": "passed"
+    },
+    {
+      "name": "finalization snapshot + visit state + audit rollback on injected audit trigger",
+      "status": "passed"
+    },
+    {
+      "name": "TR/null/zero denominator metrics and confirmed numeric-zero semantics",
+      "status": "passed"
+    },
+    {
+      "name": "native dialog evidence: reject source authority, symlink, content spoof and cancellation",
+      "status": "passed"
+    },
+    {
+      "name": "native dialog stale aggregate revision rejects after concurrent actual activity",
+      "status": "passed"
+    },
+    {
+      "name": "attachment DB failure rolls back metadata/link/revisions/audit and physical staging",
+      "status": "passed"
+    },
+    {
+      "name": "linked missing/hash-corrupt evidence blocks inspection and finalization without snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "final snapshot, responses, activities, file metadata/links immutable; correction preserves original identity",
+      "status": "passed"
+    },
+    {
+      "name": "reconciliation on restart removes only exact unreferenced stages, preserves final orphans and symlinks",
+      "status": "passed"
+    },
+    {
+      "name": "exact stage4 v2 profile and migration2 loader migrate to v3 preserving rows and hashes",
+      "status": "passed"
+    },
+    {
+      "name": "v3 migration hash tamper rejects startup without repair or data loss",
+      "status": "passed"
+    },
+    {
+      "name": "separate account cannot enumerate or read another account visit",
+      "status": "passed"
+    }
+  ]
+}

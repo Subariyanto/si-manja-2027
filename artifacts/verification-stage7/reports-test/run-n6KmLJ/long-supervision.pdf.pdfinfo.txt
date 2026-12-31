@@ -1,0 +1,19 @@
+Title:           Laporan Hasil Supervisi Manajerial Madrasah
+Creator:         Chromium
+Producer:        Skia/PDF m156
+CreationDate:    Thu Dec 31 02:12:39 2026 UTC
+ModDate:         Thu Dec 31 02:12:39 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           12
+Encrypted:       no
+Page size:       594.96 x 841.92 pts (A4)
+Page rot:        0
+File size:       69745 bytes
+Optimized:       no
+PDF version:     1.4

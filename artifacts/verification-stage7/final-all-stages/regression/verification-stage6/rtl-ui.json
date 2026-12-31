@@ -1,0 +1,247 @@
+{
+  "suite": "Stage6 actual Electron RTL UI",
+  "account": "STAGE6-RTL-UI",
+  "fixtureTodayJakarta": "2026-12-31",
+  "root": "/tmp/simanja-rtl-eYbptr",
+  "fixturePaths": {
+    "root": "/tmp/simanja-rtl-eYbptr",
+    "dbPath": "/tmp/simanja-rtl-eYbptr/Profiles/be71610cfb19151d3beec99f4307c8d50069d674621d22d28e9b5c68f2186328/Data/simanja.db",
+    "profileRoot": "/tmp/simanja-rtl-eYbptr/Profiles/be71610cfb19151d3beec99f4307c8d50069d674621d22d28e9b5c68f2186328",
+    "evidenceSource": "/tmp/simanja-rtl-eYbptr/stage6-ui-evidence-source.txt"
+  },
+  "provenance": {
+    "createdInRenderer": [
+      "SM02 RTL",
+      "actual progress",
+      "BELUM verification",
+      "TERCAPAI verification",
+      "separate closure"
+    ],
+    "seededByPublicIPC": [
+      "FINAL supervision sources",
+      "RA qualitative sample",
+      "evaluation 3/5",
+      "guard action",
+      "optional native evidence"
+    ]
+  },
+  "passed": 14,
+  "failed": 0,
+  "total": 14,
+  "screenshotCount": 17,
+  "rendererErrorCount": 0,
+  "consoleErrorCount": 0,
+  "tests": [
+    {
+      "name": "actual empty RTL list has no fabricated rows or counts",
+      "status": "passed"
+    },
+    {
+      "name": "public IPC seeds real FINAL MA SM02, RA qualitative, independent 3/5 evaluation fixtures",
+      "status": "passed"
+    },
+    {
+      "name": "SM02 actual source form has reviewed suggestions but manual PIC target due and explicit confirmation",
+      "status": "passed"
+    },
+    {
+      "name": "actual UI transition and appended progress timeline persist through public detail API",
+      "status": "passed"
+    },
+    {
+      "name": "UI BELUM verification retained; closure disabled and backend denies without mutation",
+      "status": "passed"
+    },
+    {
+      "name": "new achieved verification does not autoclose; separately confirmed UI closure saves immutable snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "API-seeded RA qualitative sample actually visible without invented numeric target",
+      "status": "passed"
+    },
+    {
+      "name": "API-seeded exact evaluation 3/5 = 60 visible with honest administrative denominator",
+      "status": "passed"
+    },
+    {
+      "name": "native export buttons write actual PDF and XLSX through mocked save chooser, cancellation honest",
+      "status": "passed"
+    },
+    {
+      "name": "stale UI revision cannot claim success or lose local input; explicit reload recovers",
+      "status": "passed"
+    },
+    {
+      "name": "pending real IPC visibly disables resubmission with no premature success, then commits once",
+      "status": "passed"
+    },
+    {
+      "name": "optional native evidence seeded via real progressWithFile API is visibly persisted metadata",
+      "status": "passed"
+    },
+    {
+      "name": "dirty sidebar navigation and native close refuse discard; explicit reload clears only local form",
+      "status": "passed"
+    },
+    {
+      "name": "at least seven actual UI screenshots and no renderer exceptions; fixture FK integrity",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "stage6-ui-01-list-empty.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-01-list-empty.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    },
+    {
+      "file": "stage6-ui-02-sm02-source-blank-manual.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-02-sm02-source-blank-manual.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-03-sm02-create-confirmed.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-03-sm02-create-confirmed.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-04-list-populated.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-04-list-populated.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    },
+    {
+      "file": "stage6-ui-05-actual-progress-timeline.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-05-actual-progress-timeline.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-06-belum-close-denied.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-06-belum-close-denied.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-07-belum-verification-history.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-07-belum-verification-history.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-08-achieved-not-autoclosed.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-08-achieved-not-autoclosed.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-09-separate-closed-snapshot.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-09-separate-closed-snapshot.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-10-ra-qualitative-api-seeded.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-10-ra-qualitative-api-seeded.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-11-evaluation-three-of-five-sixty.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-11-evaluation-three-of-five-sixty.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    },
+    {
+      "file": "stage6-ui-12-native-export-pdf.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-12-native-export-pdf.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-12-native-export-xlsx.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-12-native-export-xlsx.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-13-stale-no-false-success.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-13-stale-no-false-success.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    },
+    {
+      "file": "stage6-ui-14-pending-no-false-success.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-14-pending-no-false-success.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    },
+    {
+      "file": "stage6-ui-native-evidence-metadata-api-seeded.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-native-evidence-metadata-api-seeded.png",
+      "kind": "actual Electron renderer",
+      "region": "asserted UI region"
+    },
+    {
+      "file": "stage6-ui-15-dirty-navigation-native-close-blocked.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-15-dirty-navigation-native-close-blocked.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    }
+  ],
+  "rendererErrors": [],
+  "consoleErrors": [],
+  "fixtures": {
+    "ma": {
+      "schoolId": "58de55df-cc68-48c5-ab79-b243b75292e3",
+      "visitId": "f7fe20f3-290d-4e1d-9f49-e9127ec12e87",
+      "sm02FindingId": "3b94f6fc-f29c-49cc-9519-66581b7d6458"
+    },
+    "ra": {
+      "schoolId": "cc21c935-7574-44a6-aa89-40092fc2dbd3",
+      "visitId": "aa533830-a613-43c1-9258-a02cef23a097",
+      "rtlId": "79dcb753-2ee6-4533-86a0-c2d4489405cc"
+    },
+    "evaluation": {
+      "schoolId": "8aa1ed86-8373-4e29-9d09-d03711a2c364",
+      "visitId": "b9a1fd21-5801-4ea3-a343-3756471e94cf",
+      "rtlIds": [
+        "ae382e78-569c-41e8-b685-9c3aa1e3ff19",
+        "ddb7bd2b-5904-4107-a944-e49e78ce1b79",
+        "dae4499b-0a46-4541-85f5-0b5095ff10dc",
+        "0be7d54c-8efe-4cab-8e74-bf88df994f23",
+        "20888b06-2686-4ad5-9ee0-773a5e77554d"
+      ]
+    },
+    "guardId": "77629631-00d4-4bb4-a3e4-32be7c54697e",
+    "uiId": "bf86598f-3b5f-4e27-a2ee-6dd65a36984e",
+    "evidenceSource": "/tmp/simanja-rtl-eYbptr/stage6-ui-evidence-source.txt"
+  },
+  "exports": [
+    {
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-actual-rekap.pdf",
+      "format": "PDF",
+      "size": 52912,
+      "sha256": "0e97d217afb91bfd6408a08d33f756b28c795dca6cfa3154c07814e8e3262c1a",
+      "via": "UI button + real IPC/exporter, only native save dialog mocked"
+    },
+    {
+      "file": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-actual-rekap.xlsx",
+      "format": "XLSX",
+      "size": 7580,
+      "sha256": "28d8f26608a6d7c6615c1aea74385ccf4f8f8c76261b66f85a77e38245002ec9",
+      "via": "UI button + real IPC/exporter, only native save dialog mocked"
+    }
+  ],
+  "optional": [
+    {
+      "feature": "progressWithFile evidence metadata",
+      "status": "passed",
+      "provenance": "API attachment with mocked native chooser, UI read-only metadata assertion"
+    }
+  ]
+}

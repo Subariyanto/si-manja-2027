@@ -7,6 +7,8 @@ import {registerSupervision} from './ipc/supervision'
 import {registerRTL} from './ipc/rtl'
 import {registerRTLExport} from './ipc/rtl-export'
 import {RTLService} from './services/rtl'
+import {ReportsService} from './services/reports'
+import {registerReports} from './ipc/reports'
 import {SupervisionService} from './services/supervision'
 import {EvidenceFiles} from './services/evidence-files'
 import {registerPlanning} from './ipc/planning'
@@ -53,6 +55,7 @@ else app.whenReady().then(async()=>{
   rtl.setFileVerifier(files=>{evidence.verifyFileIds(files.map(f=>f.id))})
   registerRTL(rtl,window,guard,evidence)
   registerRTLExport(rtl,window,guard)
+  registerReports(new ReportsService(profile.db,accountId,profile.profileRoot,supervision,rtl),window,profile.profileRoot,guard)
   let closeApproved=false,closeFlushing=false
   window.on('close',event=>{
    if(closeApproved)return

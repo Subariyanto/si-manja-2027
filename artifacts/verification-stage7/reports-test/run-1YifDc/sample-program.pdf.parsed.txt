@@ -1,0 +1,198 @@
+            Program dan Realisasi Pengawasan
+              SIMULASI · Master DRAF, bukan instrumen resmi. Ekspor lokal belum terenkripsi.
+
+
+            Waktu data: 2026-12-31T01:56:57.832Z · Kalender Asia/Jakarta
+
+            Identitas: {"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas
+            Madrasah Kabupaten Jember","district":"Jember"}
+            Filter: {"kind":"PROGRAM","periodId":"4556b904-3d1e-4184-bbca-bb090b49a9c9"}
+
+
+            Program — RENCANA — SIMULASI
+
+                           ID                         Program                         Tujuan                         Status                         Periode
+
+              d7ef2acf-8e72-4633-84e5-      SIMULASI PROGRAM               SIMULASI pembinaan             DRAFT                            2026/2027 / 1
+              04ce6a363e5b                  RENCANA                        dokumen
+
+
+
+            Sasaran dan prioritas — RENCANA — SIMULASI
+
+                  Madrasah               Sasaran                Target                Satuan               Tenggat                Prioritas /             Kriteria
+                                                                                                                                  masalah               keberhasilan
+
+              SIMULASI              SIMULASI telaah       —                     —                     2026-12-15              —                    SIMULASI
+              PROGRAM               dokumen                                                                                                        keluaran ditelaah
+              REALISASI
+
+
+
+            RPM — RENCANA dan relasi realisasi
+
+                  RPM            Madrasah          Tanggal          Sasaran          Rencana          Target             Bukti          Kunjungan            Status
+                                                   rencana                           aktivitas       keluaran        direncanaka        final efektif       realisasi
+                                                                                                                          n
+
+              SIMULASI          SIMULASI        2026-11-01       SIMULASI           SIMULASI       SIMULASI          SIMULASI          0                  BELUM ADA
+              RPM BELUM         PROGRAM                          rencana            rencana        keluaran          bukti masih                          REALISASI
+              TERLAKSAN         REALISASI                        tujuan             aktivitas      direncanakan      direncanakan                         TERKONFIR
+              A                                                                                                                                           MASI
+
+              SIMULASI          SIMULASI        2026-11-01       SIMULASI           SIMULASI       SIMULASI          SIMULASI          2                  TERLAKSAN
+              RPM DUA           PROGRAM                          rencana            rencana        keluaran          bukti masih                          A (aktivitas
+              KUNJUNGA          REALISASI                        tujuan             aktivitas      direncanakan      direncanakan                         tercatat;
+              N                                                                                                                                           bukan
+                                                                                                                                                          otomatis
+                                                                                                                                                          target
+                                                                                                                                                          selesai)
+
+
+
+            Realisasi — SIMULASI (tanggal aktual)
+
+                   Tanggal              Madrasah          RPM / langsung             Fungsi 3P         Kegiatan aktual        Keluaran aktual             Sumber
+
+              2026-11-03            SIMULASI              LANGSUNG:             PEMANTAUAN            SIMULASI                SIMULASI matriks     8dc2c2be-4f66-
+                                    HISTORIS              SIMULASI                                    kegiatan aktual         keluaran aktual      4624-8cb4-
+                                    METRIK                kunjungan                                   terkonfirmasi                                6e95148288b3
+                                                          langsung
+                                                          beralasan
+
+              2026-11-06            SIMULASI              LANGSUNG:             PEMANTAUAN            SIMULASI                SIMULASI matriks     d21cf950-408b-
+                                    RANTAI                SIMULASI                                    kegiatan aktual         keluaran aktual      4333-878f-
+                                    KOREKSI               kunjungan                                   terkonfirmasi                                d5222e2b7b78
+                                                          langsung
+                                                          beralasan
+
+              2026-11-07            SIMULASI              LANGSUNG:             PEMANTAUAN            SIMULASI                SIMULASI matriks     e71167e9-1e1f-
+                                    RANTAI                SIMULASI koreksi                            kegiatan aktual         keluaran aktual      4559-9c88-
+                                    KOREKSI               faktual eksplisit                           terkonfirmasi                                d0040564215b
+
+              2026-11-10            SIMULASI              SIMULASI RPM          PEMANTAUAN            SIMULASI                SIMULASI matriks     e96e65a6-d6f8-
+                                    PROGRAM               DUA                                         kegiatan aktual         keluaran aktual      49a5-9f5d-
+                                    REALISASI             KUNJUNGAN                                   terkonfirmasi                                089d8fe0062a
+
+
+
+
+SI-MANJA SIMULASI · PROGRAM · [{"type":"program","id":"d7ef2acf-8e72-4633-84e5-04ce6a363e5b","revision":1},{"type":"rpm","id":"2c757536-4098-4e41-bd9e-1f6c5775b5a4","revision":1},
+                                                   {"type":"rpm","id":"8935bea7-5690-4183-8ffb-9bbc42cd7d4d","re · Halaman 1 / 3
+                   Tanggal              Madrasah           RPM / langsung           Fungsi 3P          Kegiatan aktual       Keluaran aktual           Sumber
+
+              2026-11-11            SIMULASI              SIMULASI RPM          PEMANTAUAN            SIMULASI              SIMULASI matriks      910358f8-4f9d-
+                                    PROGRAM               DUA                                         kegiatan aktual       keluaran aktual       45e4-b007-
+                                    REALISASI             KUNJUNGAN                                   terkonfirmasi                               15134cbb88e7
+
+              2026-11-12            SIMULASI              LANGSUNG:             PEMANTAUAN            SIMULASI              SIMULASI matriks      d5b70d26-46c9-
+                                    PROGRAM               SIMULASI                                    kegiatan aktual       keluaran aktual       4ad5-a41a-
+                                    REALISASI             kunjungan                                   terkonfirmasi                               e1d3a31cebe8
+                                                          langsung
+                                                          beralasan
+
+              2026-11-02            SIMULASI RTL          LANGSUNG:             PEMANTAUAN            SIMULASI telaah       SIMULASI matriks      8c1a60ac-f7be-
+                                    MA 7f47cc95           SIMULASI fixture                            aktual fixture        hasil fixture         497b-a846-
+                                                          lokal, bukan                                                                            acaf4341dc83
+                                                          kunjungan nyata
+
+
+
+            Pembentuk jumlah RPM
+
+                  RPM rencana dalam filter              RPM unik terealisasi dalam              Kunjungan final efektif                Kunjungan langsung
+                     tanggal rencana                       filter tanggal aktual
+
+              2                                     1                                      7                                     5
+
+
+
+            Sumber dan filter
+
+                                            Keterangan                                                                       Nilai
+
+              Jenis                                                                        Program dan Realisasi Pengawasan
+
+              Filter                                                                       {"kind":"PROGRAM","periodId":"4556b904-3d1e-4184-bbca-
+                                                                                           bb090b49a9c9"}
+
+              Zona waktu kalender                                                          Asia/Jakarta
+
+              Sumber                                                                       program:d7ef2acf-8e72-4633-84e5-04ce6a363e5b
+                                                                                           rpm:2c757536-4098-4e41-bd9e-1f6c5775b5a4
+                                                                                           rpm:8935bea7-5690-4183-8ffb-9bbc42cd7d4d
+                                                                                           report_snapshot:8dc2c2be-4f66-4624-8cb4-6e95148288b3 /
+                                                                                           20dc7308a3b250626d861313fe5352ea05a84a012f9282ccbe55d2a8dd
+                                                                                           d7e2f6 / SI-MANJA-2027-T2-v0.1
+                                                                                           report_snapshot:d21cf950-408b-4333-878f-d5222e2b7b78 /
+                                                                                           b8a059123a80501a1b465063e23f6af2180cf74bd48c83e65861bb9d2d1
+                                                                                           7c171 / SI-MANJA-2027-T2-v0.1
+                                                                                           report_snapshot:e71167e9-1e1f-4559-9c88-d0040564215b /
+                                                                                           230be931652d02d41d997786e7ac75cd4c59e15d94b19a819aa79e840
+                                                                                           da7c601 / SI-MANJA-2027-T2-v0.1
+                                                                                           report_snapshot:e96e65a6-d6f8-49a5-9f5d-089d8fe0062a /
+                                                                                           9e349e33d6798e515e4b0b6604673f96ef169d691542bac6d592ef8f737
+                                                                                           084c3 / SI-MANJA-2027-T2-v0.1
+                                                                                           report_snapshot:910358f8-4f9d-45e4-b007-15134cbb88e7 /
+                                                                                           2bc71607181d017adb01b49a770d5a333440fabda1128dc7834f95475c
+                                                                                           87dcd9 / SI-MANJA-2027-T2-v0.1
+                                                                                           report_snapshot:d5b70d26-46c9-4ad5-a41a-e1d3a31cebe8 /
+                                                                                           7c520507de414fe36b92f9bf4c6fc6b5697e6bbad5c62379b99c7b328a0
+                                                                                           c11a5 / SI-MANJA-2027-T2-v0.1
+                                                                                           report_snapshot:8c1a60ac-f7be-497b-a846-acaf4341dc83 /
+                                                                                           3b0bb13bf83e3773de142bcc002e3cd3f82335b42f55fc988af399eb56cb
+                                                                                           fe69 / SI-MANJA-2027-T2-v0.1
+
+
+
+            Legenda dan batas penggunaan
+            SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+
+            BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+
+            Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+
+            File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+
+            Tanggal rencana dan aktual difilter terpisah. Periode adalah periode sumber program. Jadwal lewat bukan realisasi. Beberapa
+            kunjungan satu RPM dihitung satu RPM unik. Tidak tersedia konfirmasi penyelesaian target program: keluaran aktivitas bukan capaian
+            mutu program. Rencana tanpa jadwal tetap belum lengkap.
+
+            BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Di luar lingkup bukan skor 0. Nilai 0 adalah hasil
+            numerik sah jika terkonfirmasi. Pembagi nol: Belum dapat dihitung.
+
+
+SI-MANJA SIMULASI · PROGRAM · [{"type":"program","id":"d7ef2acf-8e72-4633-84e5-04ce6a363e5b","revision":1},{"type":"rpm","id":"2c757536-4098-4e41-bd9e-1f6c5775b5a4","revision":1},
+                                                   {"type":"rpm","id":"8935bea7-5690-4183-8ffb-9bbc42cd7d4d","re · Halaman 2 / 3
+            Sumber: [{"type":"program","id":"d7ef2acf-8e72-4633-84e5-04ce6a363e5b","revision":1},{"type":"rpm","id":"2c757536-4098-4e41-bd9e-
+            1f6c5775b5a4","revision":1},{"type":"rpm","id":"8935bea7-5690-4183-8ffb-9bbc42cd7d4d","revision":1},
+            {"type":"report_snapshot","id":"8dc2c2be-4f66-4624-8cb4-
+            6e95148288b3","sha256":"20dc7308a3b250626d861313fe5352ea05a84a012f9282ccbe55d2a8ddd7e2f6","version":"SI-MANJA-2027-
+            T2-v0.1","revision":10},{"type":"report_snapshot","id":"d21cf950-408b-4333-878f-
+            d5222e2b7b78","sha256":"b8a059123a80501a1b465063e23f6af2180cf74bd48c83e65861bb9d2d17c171","version":"SI-MANJA-2027-
+            T2-v0.1","revision":4},{"type":"report_snapshot","id":"e71167e9-1e1f-4559-9c88-
+            d0040564215b","sha256":"230be931652d02d41d997786e7ac75cd4c59e15d94b19a819aa79e840da7c601","version":"SI-MANJA-2027-
+            T2-v0.1","revision":5},{"type":"report_snapshot","id":"e96e65a6-d6f8-49a5-9f5d-
+            089d8fe0062a","sha256":"9e349e33d6798e515e4b0b6604673f96ef169d691542bac6d592ef8f737084c3","version":"SI-MANJA-2027-T2-
+            v0.1","revision":10},{"type":"report_snapshot","id":"910358f8-4f9d-45e4-b007-
+            15134cbb88e7","sha256":"2bc71607181d017adb01b49a770d5a333440fabda1128dc7834f95475c87dcd9","version":"SI-MANJA-2027-
+            T2-v0.1","revision":10},{"type":"report_snapshot","id":"d5b70d26-46c9-4ad5-a41a-
+            e1d3a31cebe8","sha256":"7c520507de414fe36b92f9bf4c6fc6b5697e6bbad5c62379b99c7b328a0c11a5","version":"SI-MANJA-2027-T2-
+            v0.1","revision":10},{"type":"report_snapshot","id":"8c1a60ac-f7be-497b-a846-
+            acaf4341dc83","sha256":"3b0bb13bf83e3773de142bcc002e3cd3f82335b42f55fc988af399eb56cbfe69","version":"SI-MANJA-2027-T2-
+            v0.1","revision":17}]
+            Revisi sumber: "50e6c0a4d9538096d51a179aa45489af1973d6f2ab37bf8c12ad9707f5932a98"
+
+
+            Ruang tanda tangan (kosong, tinjau identitas sumber):
+
+
+
+            ____________________________
+
+
+
+
+SI-MANJA SIMULASI · PROGRAM · [{"type":"program","id":"d7ef2acf-8e72-4633-84e5-04ce6a363e5b","revision":1},{"type":"rpm","id":"2c757536-4098-4e41-bd9e-1f6c5775b5a4","revision":1},
+                                                   {"type":"rpm","id":"8935bea7-5690-4183-8ffb-9bbc42cd7d4d","re · Halaman 3 / 3
+

@@ -1,0 +1,50 @@
+Bahan Eviden RHK Pengawas Madrasah
+SIMULASI
+Waktu data
+2026-12-31T01:57:49.393Z
+Filter
+{"kind":"RHK","schoolId":"d6c67bea-e195-4b19-93c0-710ad067491f","year":2026,"quarter":4,"selectedActivityIds":["f8dfc77a-49f9-4f7a-9971-c5deafd871cd"],"rhkText":"=SIMULASI RHK literal tanpa formula"}
+Identitas
+{"singleton":1,"name":"SIMULASI PENGAWAS AKTIF BERUBAH","nip":null,"rank":"LAINNYA","institution":"Pokjawas Madrasah Kabupaten Jember","district":"Jember"}
+Sumber
+[{"type":"report_snapshot","id":"e4599282-933e-4993-a20e-32d508c81691","sha256":"c71e7b36e6768564b47f977924c80346c85773b90cd0f583f7544e99eadccfbc","version":"SI-MANJA-2027-T2-v0.1","revision":10}]
+Revisi
+"606dae84bb05ef772964f24c25d0d0e0859e9d0787635d75cb547efefb213b1b"
+Ekspor lokal belum terenkripsi; bukan backup DB.
+Master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan.
+SIMULASI — data fiktif; master DRAF bukan instrumen resmi.
+BT = Belum ditelaah; BB = Bukti belum cukup; TR = Tidak relevan dengan alasan sah. Nilai 0 adalah telaah numerik sah.
+Tanggal kegiatan adalah tanggal aktual (Asia/Jakarta), bukan tanggal rencana atau periode sumber baseline.
+File PDF/XLSX biasa tidak terenkripsi dan bukan backup database; lindungi akses.
+Bahan dukung saja; bukan pengganti penilaian kinerja resmi, tidak terhubung otomatis ke e-RHK/MAGIS dan tidak menyatakan pengesahan instansi. Pengawas wajib meninjau dan menyesuaikan dengan SKP resminya. Hanya kegiatan aktual pada final efektif yang dipilih eksplisit dihitung; rencana tidak dihitung.
+Bahan Eviden RHK Pengawas Madrasah
+SIMULASI
+Tanggal aktual
+Madrasah
+Fungsi 3P
+Kegiatan aktual
+RHK / indikator / rencana aksi manual
+Hasil / keluaran aktual
+Rujukan laporan
+Tindak lanjut
+2026-11-03
+SIMULASI HISTORIS METRIK
+PEMANTAUAN
+SIMULASI kegiatan aktual terkonfirmasi
+'=SIMULASI RHK literal tanpa formula
+SIMULASI matriks keluaran aktual
+e4599282-933e-4993-a20e-32d508c81691
+
+Bahan Eviden RHK Pengawas Madrasah
+SIMULASI
+Keterangan
+Nilai
+Jenis
+Bahan Eviden RHK Pengawas Madrasah
+Filter
+{"kind":"RHK","quarter":4,"rhkText":"=SIMULASI RHK literal tanpa formula","schoolId":"d6c67bea-e195-4b19-93c0-710ad067491f","selectedActivityIds":["f8dfc77a-49f9-4f7a-9971-c5deafd871cd"],"year":2026}
+Zona waktu kalender
+Asia/Jakarta
+Sumber
+report_snapshot:e4599282-933e-4993-a20e-32d508c81691 / c71e7b36e6768564b47f977924c80346c85773b90cd0f583f7544e99eadccfbc / SI-MANJA-2027-T2-v0.1
