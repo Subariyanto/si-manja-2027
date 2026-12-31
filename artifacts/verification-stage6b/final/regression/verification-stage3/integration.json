@@ -1,0 +1,78 @@
+{
+  "total": 18,
+  "passed": 18,
+  "tests": [
+    {
+      "name": "Master dari SQLite konsisten: DRAF 8/24/96/120/20 dan tanpa skor supervisi",
+      "status": "passed"
+    },
+    {
+      "name": "Periode valid tersimpan, urutan tanggal/tahun dan duplikat ditolak",
+      "status": "passed"
+    },
+    {
+      "name": "CRUD madrasah simulasi untuk data pemetaan",
+      "status": "passed"
+    },
+    {
+      "name": "Baseline nilai 0 eksplisit tetap 0; CRUD, detail dan filter faktual",
+      "status": "passed"
+    },
+    {
+      "name": "Baseline menolak kosong tanpa teks, denominator nol, RA-TKA dan ID scope palsu",
+      "status": "passed"
+    },
+    {
+      "name": "Perbandingan dibatasi jenjang/sumber/tahun/satuan/definisi yang sama",
+      "status": "passed"
+    },
+    {
+      "name": "Prioritas hanya terhubung baseline sekolah/periode sama dan kelengkapan terukur",
+      "status": "passed"
+    },
+    {
+      "name": "Tidak dapat menghapus periode/data awal yang masih terhubung; periode terpakai tak dapat diubah",
+      "status": "passed"
+    },
+    {
+      "name": "XLSX template/import preview/confirmation transactional, invalid and duplicates counted",
+      "status": "passed"
+    },
+    {
+      "name": "Import rollback atomik saat trigger memaksa gagal; audit dan baseline tetap",
+      "status": "passed"
+    },
+    {
+      "name": "UI tabs, summary actual data, master read-only and screenshot",
+      "status": "passed"
+    },
+    {
+      "name": "UI edit dari daftar semua madrasah menyimpan payload ketat dan filter langsung bekerja",
+      "status": "passed"
+    },
+    {
+      "name": "Tidak ada localStorage/sessionStorage/IndexedDB; master/responses tidak berubah",
+      "status": "passed"
+    },
+    {
+      "name": "Duplikat normalisasi, kelompok satu madrasah, dan arsip tidak merusak ringkasan",
+      "status": "passed"
+    },
+    {
+      "name": "Impor menolak formula/sel objek/kolom ekstra dan token gagal harus pratinjau ulang",
+      "status": "passed"
+    },
+    {
+      "name": "Dua preview independen, duplikat database saat konfirmasi, serta ekspor ringkasan",
+      "status": "passed"
+    },
+    {
+      "name": "Isolasi akun, persistensi restart, dan token impor tidak lintas akun",
+      "status": "passed"
+    },
+    {
+      "name": "Gerbang histori: baseline/prioritas/program/period/sekolah dirujuk terlindungi",
+      "status": "passed"
+    }
+  ]
+}

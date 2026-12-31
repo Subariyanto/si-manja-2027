@@ -1,0 +1,19 @@
+{
+  "legacyFiles": 172,
+  "legacyChanged": [],
+  "browserStorageMatches": [],
+  "referenceBytesUnchanged": {
+    "resources/reference/master.json": true,
+    "resources/reference/schema.sql": true
+  },
+  "masterSha256": "a83cebc5e34a8a6737900618554e9009823293c9d365d3d662176a0530d55b13",
+  "checkpointAtRun": "4b671628f88faedd1dc3ba1d04b9e9dd1ce7dab1",
+  "tags": {
+    "stage1-verified": "e7f8618844feccfb8ae9cdcb9cfe7008e3c5f5d4",
+    "stage2-verified": "05572debc5d1cc248bbf09d54b97a798af79b206",
+    "stage3-verified": "16e99b53abc26fe20de70ff166732aa7a35ed887",
+    "stage4-verified": "cc1e158dfca14ed8a3f5ea1956ca71e24ce68cd2",
+    "stage5-verified": "5276333a73379e100205923a03e173b011cd37cf"
+  },
+  "tagsUnchanged": true
+}

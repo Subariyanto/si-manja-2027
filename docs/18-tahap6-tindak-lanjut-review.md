@@ -1,6 +1,6 @@
 # Tahap 6 — tindak lanjut review sebelum checkpoint
 
-Status: BELUM diverifikasi tuntas; jangan membuat tag stage6-verified berdasarkan hasil awal saja.
+Status: **SELESAI dan terverifikasi** — keenam temuan direproduksi lalu diperbaiki di Tahap 6A, UI Electron dan regresi Tahap 1–6 lulus di Tahap 6B. Hasil aktual: `docs/19-tahap6-hasil.md` dan `artifacts/verification-stage6b/final/`. Dokumen ini dipertahankan sebagai catatan temuan awal.
 
 Pemeriksaan ulang UI: label OPEN/CLOSED, lampiran native, pembatalan chooser, pilihan kandidat eksplisit dan simanjaRTLFlush ditemukan di RTLPage.tsx. Typecheck ulang exit 0. Pengujian Electron UI masih diperlukan.
 
