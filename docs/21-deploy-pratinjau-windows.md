@@ -35,3 +35,9 @@ Build dari Linux lokal tidak dapat menghasilkan installer Windows karena
 ## Verifikasi deploy
 - Workflow: `gh run list --repo Subariyanto/si-manja-2027` dan `gh run view <id> --log`.
 - Rilis: `gh release view v0.1.0-preview --repo Subariyanto/si-manja-2027`.
+
+## Situs pratinjau live (31 Desember 2026)
+- URL: <https://subariyanto.github.io/si-manja-2027/> (GitHub Pages, build_type workflow).
+- Isi: ringkasan rilis, tautan unduhan installer/zip, lima contoh laporan PDF/XLSX, lima screenshot modul Laporan.
+- Sumber statis di `site/`; deploy lewat `.github/workflows/pages.yml` (Actions run 52889612045 sukses, commit `b3f1b72`).
+- Verifikasi: halaman 200 text/html, sample PDF 200 application/pdf, screenshot 200 image/png.
