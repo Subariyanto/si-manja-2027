@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SI-MANJA 2027 — Pratinjau SIMULASI</title>
+<meta name="description" content="Pratinjau SIMULASI SI-MANJA 2027: aplikasi desktop supervisi manajerial madrasah. Tahap 7 — laporan dan rekapitulasi.">
+<style>
+  :root{
+    --green:#08634d; --green2:#087f60; --gold:#e7d5a2; --ink:#13231f; --muted:#5c7169;
+    --bg:#f6f9f7; --line:#dce7e3; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:var(--green2)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(135deg,#064f3e,#087f60);color:#fff;padding:44px 0 36px}
+  header .wrap{display:flex;flex-direction:column;gap:10px}
+  .badge{display:inline-block;align-self:flex-start;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+  h1{margin:0;font-size:clamp(26px,4vw,38px);line-height:1.15}
+  header p{margin:0;color:#dcefe8;max-width:70ch}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px}
+  .btn.primary{background:var(--gold);color:#3d2f10}
+  .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+  main{padding:30px 0 60px}
+  section{margin-top:34px}
+  h2{font-size:20px;margin:0 0 6px}
+  .lead{color:var(--muted);margin:0 0 16px;max-width:78ch}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .files{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .chip{font-size:12.5px;padding:4px 9px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#fff}
+  .shot{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:12px}
+  .shot img{display:block;width:100%;height:auto;max-height:620px;object-fit:cover;object-position:top}
+  .shot p{margin:0;padding:9px 12px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+  .note{background:#fffaf0;border:1px solid #e7d5a2;border-radius:12px;padding:14px 16px;font-size:14px}
+  .note strong{color:#6b5214}
+  ul.limits{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14px}
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge">Pratinjau SIMULASI · Tahap 7</span>
+    <h1>SI-MANJA 2027</h1>
+    <p>Sistem Informasi Supervisi Manajerial Madrasah — aplikasi desktop local-first (Electron + SQLite). Halaman ini menampilkan hasil unduhan installer Windows, tangkapan layar, dan contoh laporan tanpa perlu memasang aplikasi.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/Subariyanto/si-manja-2027/releases/tag/v0.1.0-preview">Unduh installer Windows (v0.1.0-preview)</a>
+      <a class="btn ghost" href="https://github.com/Subariyanto/si-manja-2027">Repositori GitHub</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>Berkas rilis</h2>
+    <p class="lead">Installer dibangun otomatis di runner Windows melalui GitHub Actions. Belum ditandatangani; Windows SmartScreen dapat meminta “Run anyway”.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Installer Windows x64</h3>
+        <p>NSIS, 136 MB. Data SIMULASI tersimpan lokal di <code>%LOCALAPPDATA%\SI-MANJA</code>.</p>
+        <div class="files"><a class="chip" href="https://github.com/Subariyanto/si-manja-2027/releases/download/v0.1.0-preview/SI-MANJA.2027.Setup.0.1.0.exe">SI-MANJA.2027.Setup.0.1.0.exe</a></div>
+      </div>
+      <div class="card">
+        <h3>Versi portabel (zip)</h3>
+        <p>Ekstrak lalu jalankan <code>SI-MANJA 2027.exe</code>.</p>
+        <div class="files"><a class="chip" href="https://github.com/Subariyanto/si-manja-2027/releases/download/v0.1.0-preview/SI-MANJA.2027-0.1.0-win.zip">SI-MANJA.2027-0.1.0-win.zip</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tangkapan layar modul Laporan</h2>
+    <p class="lead">Lima jenis laporan Tahap 7: hasil supervisi (dari snapshot FINAL immutable), rekapitulasi, program/realisasi pengawasan, RTL/evaluasi, dan eviden RHK/SKP.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Hasil Supervisi</h3>
+        <p>Snapshot FINAL SIMULASI tervalidasi hash, capaian dan cakupan satu desimal.</p>
+        <div class="files">
+          <a class="chip" href="files/sample-supervision.pdf">PDF</a>
+          <a class="chip" href="files/sample-supervision.xlsx">XLSX</a>
+          <a class="chip" href="files/ui-supervision.png">Screenshot</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Rekapitulasi Supervisi</h3>
+        <p>Agregasi berbobot dari komponen mentah; tanpa hitung ganda sekolah/koreksi.</p>
+        <div class="files">
+          <a class="chip" href="files/sample-recap.pdf">PDF</a>
+          <a class="chip" href="files/sample-recap.xlsx">XLSX</a>
+          <a class="chip" href="files/ui-recap.png">Screenshot</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Program &amp; Realisasi</h3>
+        <p>Program pengawasan dan RPM beserta status realisasinya.</p>
+        <div class="files">
+          <a class="chip" href="files/sample-program.pdf">PDF</a>
+          <a class="chip" href="files/sample-program.xlsx">XLSX</a>
+          <a class="chip" href="files/ui-program.png">Screenshot</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>RTL / Evaluasi</h3>
+        <p>RTL operasional CLOSED terverifikasi; RTL legacy dipisahkan dari penyebut.</p>
+        <div class="files">
+          <a class="chip" href="files/sample-rtl.pdf">PDF</a>
+          <a class="chip" href="files/sample-rtl.xlsx">XLSX</a>
+          <a class="chip" href="files/ui-rtl.png">Screenshot</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Eviden RHK / SKP</h3>
+        <p>Pemilihan kegiatan aktual secara eksplisit; teks RHK manual maksimal 8.000 karakter.</p>
+        <div class="files">
+          <a class="chip" href="files/sample-rhk.pdf">PDF</a>
+          <a class="chip" href="files/sample-rhk.xlsx">XLSX</a>
+          <a class="chip" href="files/ui-rhk.png">Screenshot</a>
+        </div>
+      </div>
+    </div>
+    <div class="shot">
+      <img src="files/ui-supervision.png" alt="Tangkapan layar halaman Laporan — Hasil Supervisi">
+      <p>Contoh tampilan halaman Laporan (seluruh screenshot panjang tersedia lewat tautan di kartu).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Catatan dan batasan</h2>
+    <div class="note">
+      <strong>Ini pratinjau SIMULASI, bukan rilis produksi.</strong> Semua data fiktif dan tersimpan lokal di SQLite profil aplikasi; tidak ada pengiriman data ke server.
+      <ul class="limits">
+        <li>Belum ditandatangani (unsigned); SmartScreen bisa muncul.</li>
+        <li>Belum ada aktivasi/lisensi VPS, backup terenkripsi, atau enkripsi database.</li>
+        <li>Pengujian native Windows/macOS dan tampilan Microsoft Office belum disertifikasi.</li>
+        <li>Modul yang ada: Madrasah Binaan, Pemetaan Mutu, Program &amp; RPM, Supervisi Manajerial, RTL, dan Laporan.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>SI-MANJA 2027 · Subariyanto, S.Pd., M.Pd.I. — Pokjawas Madrasah Kabupaten Jember · <a href="https://github.com/Subariyanto/si-manja-2027">github.com/Subariyanto/si-manja-2027</a></p>
+</footer>
+</body>
+</html>
