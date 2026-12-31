@@ -1,0 +1,86 @@
+{
+  "suite": "Stage6 actual Electron RTL UI",
+  "account": "STAGE6-RTL-UI",
+  "fixtureTodayJakarta": "2026-12-31",
+  "root": "/tmp/simanja-rtl-oGfJsP",
+  "fixturePaths": {
+    "root": "/tmp/simanja-rtl-oGfJsP",
+    "dbPath": "/tmp/simanja-rtl-oGfJsP/Profiles/be71610cfb19151d3beec99f4307c8d50069d674621d22d28e9b5c68f2186328/Data/simanja.db",
+    "profileRoot": "/tmp/simanja-rtl-oGfJsP/Profiles/be71610cfb19151d3beec99f4307c8d50069d674621d22d28e9b5c68f2186328"
+  },
+  "provenance": {
+    "createdInRenderer": [
+      "SM02 RTL",
+      "actual progress",
+      "BELUM verification",
+      "TERCAPAI verification",
+      "separate closure"
+    ],
+    "seededByPublicIPC": [
+      "FINAL supervision sources",
+      "RA qualitative sample",
+      "evaluation 3/5",
+      "guard action",
+      "optional native evidence"
+    ]
+  },
+  "passed": 1,
+  "failed": 1,
+  "total": 2,
+  "screenshotCount": 2,
+  "rendererErrorCount": 0,
+  "consoleErrorCount": 0,
+  "tests": [
+    {
+      "name": "actual empty RTL list has no fabricated rows or counts",
+      "status": "passed"
+    },
+    {
+      "name": "public IPC seeds real FINAL MA SM02, RA qualitative, independent 3/5 evaluation fixtures",
+      "status": "failed",
+      "error": "locator.selectOption: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByLabel('Madrasah', { exact: true })\n\n    at school (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl-ui.cjs:20:51)\n    at /home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl-ui.cjs:34:1607\n    at async test (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl-ui.cjs:15:34)\n    at async main (/home/edusmart/.openclaw/workspace/si-manja-2027/tests/integration/rtl-ui.cjs:34:6)"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "stage6-ui-01-list-empty.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-01-list-empty.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    },
+    {
+      "file": "stage6-ui-failure-2.png",
+      "path": "/home/edusmart/.openclaw/workspace/si-manja-2027/artifacts/verification-stage6/stage6-ui-failure-2.png",
+      "kind": "actual Electron renderer",
+      "region": "full page"
+    }
+  ],
+  "rendererErrors": [],
+  "consoleErrors": [],
+  "fixtures": {
+    "ma": {
+      "schoolId": "f56f2ba1-374b-4b06-8311-e2dd80419a74",
+      "visitId": "ba9d1f6d-cc74-4f37-9ded-89f3f85b82ae",
+      "sm02FindingId": "5105246d-cc26-4c46-8eec-c3af6a501884"
+    },
+    "ra": {
+      "schoolId": "704f4c8f-36d6-46fa-b49b-f468b6a98347",
+      "visitId": "d51189c5-4029-4b0e-ad09-262eb3d29cd2",
+      "rtlId": "073a12dc-0d12-49d0-a988-a12fa59d8cd4"
+    },
+    "evaluation": {
+      "schoolId": "cacbacd8-cdfc-4618-a324-76a56311ae5f",
+      "visitId": "a5b21e2b-5d9b-4f30-a8de-62f2068f690a",
+      "rtlIds": [
+        "b7ae25a9-2965-4aee-b0ef-8ebf99d97520",
+        "0f78ed00-260b-4a5b-a2a8-88c58ce2bce6",
+        "593bc9cd-9271-42d9-83c3-859f3c0a04bf",
+        "035ba7bc-1783-4c84-87da-4b27b8849387",
+        "a00aaed0-615d-4b0d-a0e9-690de1cdac24"
+      ]
+    },
+    "guardId": "bcddff3a-9df0-4563-afc1-4509cc0f02e0"
+  },
+  "exports": [],
+  "optional": []
+}

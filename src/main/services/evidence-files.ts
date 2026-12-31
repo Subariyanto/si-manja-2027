@@ -11,12 +11,14 @@ const scopeSchema=z.object({visitId:uuid,indicatorId:z.string().regex(/^SM(?:0[1
 const attachSchema=scopeSchema.extend({expectedRevision:z.number().int().nonnegative().max(Number.MAX_SAFE_INTEGER-1),expectedVisitRevision:z.number().int().nonnegative(),purpose:z.enum(['BUKTI','HASIL'])}).strict()
 const inspectSchema=scopeSchema.extend({fileId:uuid}).strict()
 const detachSchema=inspectSchema.extend({expectedRevision:z.number().int().nonnegative().max(Number.MAX_SAFE_INTEGER-1),expectedVisitRevision:z.number().int().nonnegative(),confirmed:z.literal(true)}).strict()
+const rtlStageSchema=z.object({rtlId:uuid,expectedRevision:z.number().int().nonnegative().max(Number.MAX_SAFE_INTEGER-1)}).strict()
 const sourceSchema=z.string().min(1).max(32768).refine(p=>isAbsolute(p)&&!p.includes('\0')&&!p.split(/[\\/]/).includes('..'),'Absolute native-dialog path required')
 const FILE_NAME=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}\.(png|jpg|pdf|txt)$/i
 const STAGE_NAME=/^\.stage-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}\.tmp$/i
 const TYPES={png:'image/png',jpg:'image/jpeg',pdf:'application/pdf',txt:'text/plain'} as const
 interface FileRow {id:string;rel_path:string;original_name:string;mime:string;size_bytes:number;sha256:string;created_at:string;purpose:'BUKTI'|'HASIL';indicator_id:string}
 type Scope=z.infer<typeof scopeSchema>
+export interface StagedRTLFile {id:string;originalName:string;mime:string;sizeBytes:number;sha256:string;createdAt:string}
 
 /**
  * Main-process only. sourcePath MUST come directly from a native dialog in the
@@ -44,6 +46,76 @@ export class EvidenceFiles {
   try{mkdirSync(this.directory,{mode:0o700})}catch(e){if((e as NodeJS.ErrnoException).code!=='EEXIST')throw e}
   this.assertStorage()
   this.reconcileStaging()
+ }
+
+ /**
+  * MAIN ONLY: sourcePath comes from a native dialog, never renderer input.
+  * commit must synchronously CREATE a progress/verification, link this file,
+  * bump the RTL revision exactly once, and audit its domain change. It runs in
+  * this immediate transaction; throwing rolls back metadata, links and history.
+  * Verification attachments cannot be appended after confirmation/creation.
+  * Do not invoke inside an outer transaction: disk cleanup must observe the
+  * actual commit, not merely release a SQLite savepoint.
+  */
+ stageRTL<T>(payload:unknown,sourcePath:string,commit:(file:StagedRTLFile)=>T):T{
+  const p=rtlStageSchema.parse(payload),source=sourceSchema.parse(sourcePath)
+  if(this.db.inTransaction)throw Error('EVIDENCE_OUTER_TRANSACTION_REJECTED')
+  if(typeof commit!=='function')throw Error('EVIDENCE_COMMIT_REQUIRED')
+  let stage:string|undefined,final:string|undefined,ownedStage=false,ownedFinal=false
+  try{
+   return this.db.transaction(()=>{
+    this.assertAccount();this.assertStorage();this.assertMutableRTL(p.rtlId,p.expectedRevision)
+    const priorProgress=new Set((this.db.prepare('SELECT id FROM rtl_progress WHERE rtl_id=?').all(p.rtlId) as {id:string}[]).map(r=>r.id))
+    const priorVerifications=new Set((this.db.prepare('SELECT id FROM rtl_verification WHERE rtl_id=?').all(p.rtlId) as {id:string}[]).map(r=>r.id))
+    const bytes=this.readRegular(source),extension=extname(source).toLowerCase(),ext=extension==='.jpeg'?'jpg':extension.slice(1)
+    if(!(ext in TYPES))throw Error('EVIDENCE_TYPE_REJECTED')
+    this.validateContent(bytes,ext as keyof typeof TYPES)
+    const id=randomUUID(),name=`${id}.${ext}`,relPath=`Bukti/${name}`
+    final=join(this.directory,name);stage=join(this.directory,`.stage-${randomUUID()}.tmp`)
+    const fd=openSync(stage,constants.O_WRONLY|constants.O_CREAT|constants.O_EXCL|(constants.O_NOFOLLOW||0),0o600)
+    ownedStage=true
+    try{
+     let n=0;while(n<bytes.length){const count=writeSync(fd,bytes,n,bytes.length-n);if(!count)throw Error('EVIDENCE_WRITE_FAILED');n+=count}
+     if(process.platform!=='win32')fchmodSync(fd,0o400)
+     fsyncSync(fd)
+    }finally{closeSync(fd)}
+    this.assertStorage()
+    try{lstatSync(final);throw Error('EVIDENCE_DESTINATION_EXISTS')}catch(e){if((e as NodeJS.ErrnoException).code!=='ENOENT')throw e}
+    renameSync(stage,final);stage=undefined;ownedFinal=true;this.syncDirectory()
+    const sha256=createHash('sha256').update(bytes).digest('hex'),mime=TYPES[ext as keyof typeof TYPES]
+    this.db.prepare('INSERT INTO files(id,rel_path,original_name,mime,size_bytes,sha256) VALUES(?,?,?,?,?,?)').run(id,relPath,this.safeName(source),mime,bytes.length,sha256)
+    const row=this.db.prepare('SELECT * FROM files WHERE id=?').get(id) as FileRow
+    const result=commit({id,originalName:row.original_name,mime,sizeBytes:bytes.length,sha256,createdAt:row.created_at})
+    if(result&&typeof (result as any).then==='function')throw Error('EVIDENCE_ASYNC_COMMIT_REJECTED')
+    this.assertAccount();this.assertMutableRTL(p.rtlId,p.expectedRevision+1)
+    const progress=this.db.prepare('SELECT p.id,p.rtl_id FROM progress_files pf JOIN rtl_progress p ON p.id=pf.progress_id WHERE pf.file_id=?').all(id) as {id:string;rtl_id:string}[]
+    const verifications=this.db.prepare('SELECT v.id,v.rtl_id FROM verification_files vf JOIN rtl_verification v ON v.id=vf.verification_id WHERE vf.file_id=?').all(id) as {id:string;rtl_id:string}[]
+    const link=progress[0]??verifications[0]
+    if(progress.length+verifications.length!==1||!link||link.rtl_id!==p.rtlId||progress.some(r=>priorProgress.has(r.id))||verifications.some(r=>priorVerifications.has(r.id))||this.db.prepare('SELECT 1 FROM response_files WHERE file_id=?').get(id))throw Error('EVIDENCE_RTL_LINK_INVALID')
+    this.verifiedBytes(row)
+    this.db.prepare("INSERT INTO audit_log(entity,entity_id,event,detail) VALUES('rtl',?,'EVIDENCE_ATTACH',?)").run(p.rtlId,JSON.stringify({accountId:this.accountId,fileId:id,referenceId:link.id,target:progress.length?'PROGRESS':'VERIFICATION',sha256,previousRevision:p.expectedRevision,revision:p.expectedRevision+1}))
+    return result
+   }).immediate()
+  }catch(e){
+   if(ownedStage&&stage)this.removeOwned(stage)
+   if(ownedFinal&&final){try{if(!this.db.prepare('SELECT id FROM files WHERE rel_path=?').get(`Bukti/${basename(final)}`))this.removeOwned(final)}catch{/* Preserve ambiguous files. */}}
+   throw e
+  }
+ }
+
+ /** MAIN ONLY. Caller owns reference authorization; bytes use the same strict verifier. */
+ verifyFileIds(ids:unknown){
+  const parsed=z.array(uuid).max(1000).parse(ids)
+  return this.db.transaction(()=>{
+   this.assertAccount();this.assertStorage()
+   const files=[...new Set(parsed)].map(id=>{
+    const row=this.db.prepare('SELECT * FROM files WHERE id=?').get(id) as FileRow|undefined
+    if(!row)throw Error(`EVIDENCE_NOT_FOUND: ${id}`)
+    this.verifiedBytes(row)
+    return {id:row.id,originalName:row.original_name,mime:row.mime,sizeBytes:row.size_bytes,sha256:row.sha256,createdAt:row.created_at,integrity:{ok:true as const}}
+   })
+   return {ok:true as const,files}
+  })()
  }
 
  attach(payload:unknown,sourcePath:string){
@@ -142,8 +214,16 @@ export class EvidenceFiles {
  }
 
  private assertAccount(){
-  if(!this.accountId||![2,3].includes(Number(this.db.pragma('user_version',{simple:true}))))throw Error('EVIDENCE_SCHEMA_OR_ACCOUNT_INVALID')
+  if(!this.accountId||![2,3,4].includes(Number(this.db.pragma('user_version',{simple:true}))))throw Error('EVIDENCE_SCHEMA_OR_ACCOUNT_INVALID')
   if((this.db.prepare('SELECT account_id FROM db_meta WHERE singleton=1').get() as {account_id:string}|undefined)?.account_id!==this.accountId)throw Error('ACCOUNT_MISMATCH')
+ }
+ private assertMutableRTL(id:string,revision:number){
+  if(Number(this.db.pragma('user_version',{simple:true}))!==4)throw Error('EVIDENCE_RTL_SCHEMA_REQUIRED')
+  const row=this.db.prepare('SELECT r.state,r.revision,s.archived FROM rtl r JOIN findings f ON f.id=r.finding_id JOIN visits v ON v.id=f.visit_id JOIN schools s ON s.id=v.school_id WHERE r.id=?').get(id) as {state:string;revision:number;archived:number}|undefined
+  if(!row)throw Error('RTL_NOT_FOUND')
+  if(row.state==='CLOSED')throw Error('RTL_CLOSED_IMMUTABLE')
+  // Existing RTL remains monitorable for archived schools; creation is guarded by RTLService.
+  if(row.revision!==revision)throw Error('STALE_RTL_REVISION')
  }
  private assertVisit(id:string,mutable:boolean){
   const row=this.db.prepare('SELECT v.state,s.archived FROM visits v JOIN schools s ON s.id=v.school_id WHERE v.id=?').get(id) as {state:string;archived:number}|undefined

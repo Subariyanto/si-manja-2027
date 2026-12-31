@@ -1,0 +1,35 @@
+{
+  "suite": "rtl6a",
+  "results": [
+    {
+      "id": "1",
+      "name": "SQL closure guard rejects fabricated verification, invalid bounds, fake witness and raw closure"
+    },
+    {
+      "id": "2",
+      "name": "same-day progress or correction invalidates old verification; explicit fresh verification required"
+    },
+    {
+      "id": "3",
+      "name": "legacy v3 RTL readable after real tagged Stage5 migration"
+    },
+    {
+      "id": "3b",
+      "name": "legacy marker cannot be erased and legacy rows cannot be changed through raw SQL"
+    },
+    {
+      "id": "4",
+      "name": "target comparability population/conditions must match, no achieved with different condition"
+    },
+    {
+      "id": "5",
+      "name": "evaluation revision advances for all contributing mutations including raw SQL, blocks stale exports"
+    },
+    {
+      "id": "6",
+      "name": "INSERT OR REPLACE conflict guards protect every append-only identity without recursive triggers"
+    }
+  ],
+  "passed": 7,
+  "failed": 0
+}

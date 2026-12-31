@@ -3,6 +3,7 @@ import type { SchoolsAPI, SchoolStats } from '../../shared/schools';
 import SchoolsPage from './SchoolsPage';
 import MappingPage, {SettingsMaster} from './MappingPage';
 import SupervisionPage from './SupervisionPage';
+import RTLPage from './RTLPage';
 import type {SupervisionAPI} from '../../shared/supervision';
 import PlanningPage from './PlanningPage';
 import type {PlanningAPI} from '../../shared/planning';
@@ -25,6 +26,7 @@ type SimanjaInfo = {
 declare global {
   interface Window {
     simanjaSupervisionFlush?:()=>Promise<boolean>;
+    simanjaRTLFlush?:()=>Promise<boolean>;
     simanja: {
       info(): Promise<SimanjaInfo>;
       saveProfile(profile: { name: string }): Promise<void>;
@@ -32,6 +34,7 @@ declare global {
       mapping: MappingAPI;
       planning: PlanningAPI;
       supervision: SupervisionAPI;
+      rtl: Record<string,(payload?:any)=>Promise<any>>;
     };
   }
 }
@@ -111,7 +114,7 @@ export default function App() {
       </div>
       <div className="nav-label">MENU UTAMA</div>
       <nav aria-label="Navigasi utama">
-        {menus.map(([label, icon]) => <button key={label} className={active === label ? 'nav-item active' : 'nav-item'} onClick={async () => { if(active==='Supervisi Manajerial'&&window.simanjaSupervisionFlush&&!await window.simanjaSupervisionFlush())return;setActive(label);setMessage(null); }}>
+        {menus.map(([label, icon]) => <button key={label} className={active === label ? 'nav-item active' : 'nav-item'} onClick={async () => { if(active==='Supervisi Manajerial'&&window.simanjaSupervisionFlush&&!await window.simanjaSupervisionFlush())return;if(active==='Tindak Lanjut dan Evaluasi'&&window.simanjaRTLFlush&&!await window.simanjaRTLFlush())return;setActive(label);setMessage(null); }}>
           <Icon name={icon}/><span>{label}</span>{active === label && <i/>}
         </button>)}
       </nav>
@@ -155,8 +158,8 @@ export default function App() {
             <article><div className="stat-icon gold"><Icon name="progress"/></div><div><strong>{info?.indicatorCount ?? '—'}</strong><span>Indikator</span></div><small>Instrumen pemetaan mutu</small></article>
             <article><div className="stat-icon slate"><Icon name="database"/></div><div><strong>DRAF</strong><span>Master data</span></div><small>Versi {info?.masterVersion || '—'}</small></article>
           </div>
-          <div className="local-note"><Icon name="database"/><div><strong>Local-first & privat</strong><span>Tahap 2 • data simulasi saja. Fitur supervisi dan backup terenkripsi belum diaktifkan.</span></div><span className="local-pill">MODE SIMULASI</span></div>
-        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pemetaan Mutu' ? <MappingPage api={window.simanja.mapping}/> : active === 'Program Pengawasan' ? <PlanningPage api={window.simanja.planning}/> : active === 'Supervisi Manajerial' ? <SupervisionPage api={window.simanja.supervision}/> : active === 'Pengaturan' ? <section className="settings-page">
+          <div className="local-note"><Icon name="database"/><div><strong>Local-first & privat</strong><span>Data SIMULASI saja • SQLite dan bukti lokal. Backup terenkripsi belum tersedia; bukan untuk produksi.</span></div><span className="local-pill">MODE SIMULASI</span></div>
+        </> : active === 'Madrasah Binaan' ? <SchoolsPage onChanged={()=>void refreshSchoolStats()}/> : active === 'Pemetaan Mutu' ? <MappingPage api={window.simanja.mapping}/> : active === 'Program Pengawasan' ? <PlanningPage api={window.simanja.planning}/> : active === 'Supervisi Manajerial' ? <SupervisionPage api={window.simanja.supervision}/> : active === 'Tindak Lanjut dan Evaluasi' ? <RTLPage/> : active === 'Pengaturan' ? <section className="settings-page">
           <div className="page-intro"><span>PREFERENSI LOKAL</span><h2>Pengaturan profil simulasi</h2><p>Atur identitas profil yang tampil di ruang kerja SI-MANJA pada perangkat ini.</p></div>
           <div className="settings-grid">
             <form className="settings-card" onSubmit={save}>

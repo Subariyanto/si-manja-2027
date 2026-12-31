@@ -1,0 +1,91 @@
+{
+  "suite": "rtl6a-before",
+  "root": "/tmp/simanja-rtl-iWQTMs",
+  "results": [
+    {
+      "id": "2-same-day",
+      "title": "Progres baru tanggal sama setelah verifikasi tetap dianggap layak ditutup",
+      "reproduced": true,
+      "evidence": {
+        "stateAfterClose": "CLOSED",
+        "verificationCount": 1,
+        "progressCount": 2,
+        "progressAfterVerified": {
+          "newer": 1
+        }
+      }
+    },
+    {
+      "id": "4-comparability",
+      "title": "Target dan verifikasi dapat memakai kondisi kesebandingan berbeda",
+      "reproduced": true,
+      "evidence": {
+        "savedTarget": "SIMULASI populasi kelas VII semester ganjil",
+        "savedActual": "SIMULASI populasi kelas VIII semester genap, berbeda dari target",
+        "actualResult": "TERCAPAI"
+      }
+    },
+    {
+      "id": "5-evaluation",
+      "title": "Revisi evaluasi tidak berubah setelah data kontributor berubah",
+      "reproduced": true,
+      "evidence": {
+        "revisionBefore": 0,
+        "revisionAfterMutation": 0,
+        "actionCountBefore": 0,
+        "actionCountAfter": 1,
+        "exportExpectedRevision": 0,
+        "exportSucceeded": true,
+        "exportedActionCount": 1,
+        "exportedClosed": 0
+      }
+    },
+    {
+      "id": "6-replace",
+      "title": "INSERT OR REPLACE dapat mengganti origin/history tanpa trigger delete",
+      "reproduced": true,
+      "evidence": {
+        "recursiveTriggers": 0,
+        "changedRows": 1,
+        "originBeforeSha256": "355f5e9d0206a6f1932be35d0332f27daa33000e49091f7d0fe2c9a6c79a567a",
+        "originAfterSha256": "852a68416d273fba35d096181210e14dd7118b8d330eb04f546e14c11de350db",
+        "testDatabase": "/tmp/simanja-rtl-iWQTMs/probe-replace.sqlite"
+      }
+    },
+    {
+      "id": "1-sql-proof",
+      "title": "Bukti penutupan semantik palsu diterima trigger SQL",
+      "reproduced": true,
+      "evidence": {
+        "stateAfterRawSql": "CLOSED",
+        "targetMinimum": 5,
+        "recordedActual": -1,
+        "assessment": "{}",
+        "verificationDate": "2099-01-01",
+        "closureSnapshot": "{\"SIMULATION_FABRICATED\":\"bukan snapshot penutupan tervalidasi\"}",
+        "closureDeclaresRealSnapshot": true,
+        "integrity": "ok"
+      }
+    },
+    {
+      "id": "3-legacy",
+      "title": "RTL v3 terbaca setelah migrasi v4",
+      "reproduced": true,
+      "evidence": {
+        "initializedWithHistoricalStage5": true,
+        "version": 4,
+        "legacyRows": 2,
+        "origins": 0,
+        "targets": 0,
+        "closures": 0,
+        "listError": "Error: page.evaluate: Error: Error invoking remote method 'rtl:list': Error: SNAPSHOT_HASH_MISMATCH",
+        "detailErrors": {
+          "62405b83-b726-4b86-b6d5-cf8b9fdbb082": "Error: page.evaluate: Error: Error invoking remote method 'rtl:detail': Error: SNAPSHOT_HASH_MISMATCH",
+          "dbebbd28-99b4-4f3f-89f5-32618ead0fa9": "Error: page.evaluate: Error: Error invoking remote method 'rtl:detail': Error: SNAPSHOT_HASH_MISMATCH"
+        }
+      }
+    }
+  ],
+  "createdAt": "2026-12-30T21:37:57.685Z",
+  "reproduced": 6
+}

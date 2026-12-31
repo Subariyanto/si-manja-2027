@@ -4,6 +4,9 @@ import {pathToFileURL} from 'node:url'
 import { z } from 'zod'
 import {registerSchools} from './ipc/schools'
 import {registerSupervision} from './ipc/supervision'
+import {registerRTL} from './ipc/rtl'
+import {registerRTLExport} from './ipc/rtl-export'
+import {RTLService} from './services/rtl'
 import {SupervisionService} from './services/supervision'
 import {EvidenceFiles} from './services/evidence-files'
 import {registerPlanning} from './ipc/planning'
@@ -46,11 +49,15 @@ else app.whenReady().then(async()=>{
   const supervision=new SupervisionService(profile.db,accountId,profile.profileRoot)
   supervision.setEvidenceVerifier((_files,visitId)=>{evidence.verifyVisit(visitId)})
   registerSupervision(supervision,evidence,window,guard)
+  const rtl=new RTLService(profile.db,accountId,profile.profileRoot)
+  rtl.setFileVerifier(files=>{evidence.verifyFileIds(files.map(f=>f.id))})
+  registerRTL(rtl,window,guard,evidence)
+  registerRTLExport(rtl,window,guard)
   let closeApproved=false,closeFlushing=false
   window.on('close',event=>{
    if(closeApproved)return
    event.preventDefault();if(closeFlushing)return;closeFlushing=true
-   void window!.webContents.executeJavaScript('(async()=>typeof window.simanjaSupervisionFlush===\"function\"?await window.simanjaSupervisionFlush():true)()').then(ok=>{if(ok){closeApproved=true;window?.close()}else if(!testMode)dialog.showErrorBox('Belum tersimpan','Perubahan belum berhasil disimpan. Coba lagi atau batalkan perubahan secara eksplisit sebelum keluar.')}).catch(()=>{if(!testMode)dialog.showErrorBox('Gagal memeriksa penyimpanan','Jendela tetap terbuka agar perubahan tidak hilang.')}).finally(()=>{closeFlushing=false})
+   void window!.webContents.executeJavaScript('(async()=>{if(typeof window.simanjaSupervisionFlush===\"function\"&&!await window.simanjaSupervisionFlush())return false;if(typeof window.simanjaRTLFlush===\"function\"&&!await window.simanjaRTLFlush())return false;return true})()').then(ok=>{if(ok){closeApproved=true;window?.close()}else if(!testMode)dialog.showErrorBox('Belum tersimpan','Perubahan belum berhasil disimpan. Coba lagi atau batalkan perubahan secara eksplisit sebelum keluar.')}).catch(()=>{if(!testMode)dialog.showErrorBox('Gagal memeriksa penyimpanan','Jendela tetap terbuka agar perubahan tidak hilang.')}).finally(()=>{closeFlushing=false})
   })
   ipcMain.handle('app:info',(event,...args)=>{guard(event);if(args.length)throw Error('VALIDATION');return profile!.info()})
   ipcMain.handle('simulation:saveProfile',(event,payload)=>{

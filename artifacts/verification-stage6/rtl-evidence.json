@@ -1,0 +1,30 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "native progress attachment commits metadata/hash/link/revision and immutable link",
+      "status": "passed"
+    },
+    {
+      "name": "native confirmed verification with local file committed but does not autoclose",
+      "status": "passed"
+    },
+    {
+      "name": "corrupted and missing evidence block closure with rollback; restored allows explicit closure",
+      "status": "passed"
+    },
+    {
+      "name": "reject executable, traversal, symlink sources and stale chooser without committing file/state",
+      "status": "passed"
+    },
+    {
+      "name": "attach DB failure rolls back record/file metadata and reconciles owned staged file",
+      "status": "passed"
+    },
+    {
+      "name": "archived school existing RTL accepts monitoring and attachment while new RTL rejected",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "gate-stage5/command-1.log": {
+    "bytes": 49,
+    "sha256": "10e45136b1c2d9fa3725d77ebd12d886803e6e18ac42029594cdcf585740970f"
+  },
+  "gate-stage5/command-10.log": {
+    "bytes": 396,
+    "sha256": "3df5da67797b0fc51f8e1423703a6f30c21a45f7cab85aab42016c3c6b2a798e"
+  },
+  "gate-stage5/command-11.log": {
+    "bytes": 2205,
+    "sha256": "84d73c3a1001d14ac496d74d24a56e9da7c302064349ea723a1b334b2717c7e1"
+  },
+  "gate-stage5/command-12.log": {
+    "bytes": 925,
+    "sha256": "904e5fe1ce4e5376e81786905e8c1890db0d8a0193dbc435f8e3378770261e15"
+  },
+  "gate-stage5/command-2.log": {
+    "bytes": 679,
+    "sha256": "4bc9839331e606aba7cd08546c41b79694a3d2ae5993fe944c8835142d7bfc17"
+  },
+  "gate-stage5/command-3.log": {
+    "bytes": 1718,
+    "sha256": "315d0423f0431b1f0ce601b6cc101998d39a753775e251a2fb6ce9904d04d54a"
+  },
+  "gate-stage5/command-4.log": {
+    "bytes": 972,
+    "sha256": "37e4ec47e640f7bbc650af5b07db37b3bda8ffbbd38088029da0f0b02db67465"
+  },
+  "gate-stage5/command-5.log": {
+    "bytes": 1156,
+    "sha256": "2b55ba6fc4c9e6a22fcbca355e36e729d08d2918a8cacbdcbc29bd36404440a8"
+  },
+  "gate-stage5/command-6.log": {
+    "bytes": 1519,
+    "sha256": "e82a07ad5d1bbe1a7007abc6c69146334bc0ca22cd532d6d6967ff73b5fbfb40"
+  },
+  "gate-stage5/command-7.log": {
+    "bytes": 1533,
+    "sha256": "c71a11f0d539f1d86fdb350e91aa6b298347a17865eb58fa6dd05667a490c2da"
+  },
+  "gate-stage5/command-8.log": {
+    "bytes": 1013,
+    "sha256": "2d18c53d25a62c6e3bfb3542e5bba4d975d9a5e428d9bda360400e5920013f67"
+  },
+  "gate-stage5/command-9.log": {
+    "bytes": 899,
+    "sha256": "17e1d3544a8ae6eac634e5f848c32def61577e8ae4eb1eacc857b3f96d3ca9f9"
+  },
+  "gate-stage5/commands.json": {
+    "bytes": 1018,
+    "sha256": "01f4ddf1ee7af7c6c14169eaa2efe0d1a4d415329e14f287ffa3f20898eaccab"
+  },
+  "gate-stage5/integrity.json": {
+    "bytes": 202,
+    "sha256": "cc6286ea97971a2824a6b0f536af815f70d9cc455e8bb5329e2b7af817bd0d32"
+  },
+  "gate-stage5/regression/integration-results.json": {
+    "bytes": 1108,
+    "sha256": "3b4d73dc4f5f4ed22c3bf2f6453387f1f6b8bd66b489c54e6d0895499ebcaf00"
+  },
+  "gate-stage5/regression/tahap1-beranda.png": {
+    "bytes": 300586,
+    "sha256": "4b0b71f9a540f15a5626191b95e12132e3225033b73787662c99048e873b3c14"
+  },
+  "gate-stage5/regression/tahap1-pengaturan.png": {
+    "bytes": 468430,
+    "sha256": "ba20e4636f4c2d048944cfa7f834a34242d2fce8b1a03a079aaddffa35b1dfdf"
+  },
+  "gate-stage5/regression/tahap2-formulir.png": {
+    "bytes": 120617,
+    "sha256": "c1807bed62a49a77f1eec320113b54a19d4c8aa7fb8a1ef9379a22088019ef29"
+  },
+  "gate-stage5/regression/tahap2-impor.png": {
+    "bytes": 134732,
+    "sha256": "1a5f0a19ffc05cfb57f0418060cf4eef9026cb8126d440d49acdc91dfc0759f7"
+  },
+  "gate-stage5/regression/tahap2-madrasah.png": {
+    "bytes": 128249,
+    "sha256": "4e7a365ec0b79f4a92cf281975a6c393508531b0d7c5cf77746ccef23a711e22"
+  },
+  "gate-stage5/regression/tahap3-data-awal.png": {
+    "bytes": 147616,
+    "sha256": "6ad607d386f5c5d9e5644456901a992cb5f6a0d71209c87c037b8f073957ae8e"
+  },
+  "gate-stage5/regression/tahap3-master-instrumen.png": {
+    "bytes": 466964,
+    "sha256": "d241db61f6ff01fe2f5da2f4064dad03f630fa1c6ae4dfc26da34838d691b523"
+  },
+  "gate-stage5/regression/verification-stage2/integration.json": {
+    "bytes": 1993,
+    "sha256": "a4537cc0e5f683981c7d501d8d736ce66133c62ae7dfb360642c5984d1b9e4e3"
+  },
+  "gate-stage5/regression/verification-stage3/integration.json": {
+    "bytes": 2403,
+    "sha256": "bf657c687fa14d55465ab59cedaa83ab7001699deedf02a1fe16e89b682e7238"
+  },
+  "gate-stage5/regression/verification-stage4/program.png": {
+    "bytes": 318168,
+    "sha256": "78c7530c7d6215b1d83e40af4ab86ee480cbe5cdc9e589fc6484222aa3b7cbb8"
+  },
+  "gate-stage5/regression/verification-stage4/sample-matrix.xlsx": {
+    "bytes": 7246,
+    "sha256": "5b5feeb03a81a8434be30be898c6483070d37cd1e3b57088c006bb47158899a6"
+  },
+  "gate-stage5/regression/verification-stage4/sample-rpm.pdf": {
+    "bytes": 32085,
+    "sha256": "6ac0e3889b4f41376fea944fe0321714ccba049beee293bf2a34f2da9ecb0860"
+  },
+  "gate-stage5/regression/verification-stage5/safety.json": {
+    "bytes": 3142,
+    "sha256": "a67fead2c4f6602ca8d6536f083648fff58067830ad2a4ddb4e4f70343980473"
+  },
+  "gate-stage5/regression/verification-stage5/ui-dirty-close-blocked.png": {
+    "bytes": 319253,
+    "sha256": "70a2bc2018d7631ef8128b94686827d2d928fab0fbec9af94a332a9db2a73b25"
+  },
+  "gate-stage5/regression/verification-stage5/ui-final-simulation.png": {
+    "bytes": 280069,
+    "sha256": "5359657bf3c44c1ac5a928598f0f2bcb9c30fa15bfa2f5c5c1760cb2a14b890f"
+  },
+  "gate-stage5/regression/verification-stage5/ui-list-empty.png": {
+    "bytes": 172838,
+    "sha256": "5e3e016ac0f89cf8e06715eb5132a4d74194ea8809ee90a972da9d7c304e28b3"
+  },
+  "gate-stage5/regression/verification-stage5/ui-ra-rpm-full-review.png": {
+    "bytes": 314923,
+    "sha256": "617e809340727dfafd2beaf2c0c186e2a394a01ce062d9e098a5bc44423e70b2"
+  },
+  "gate-stage5/regression/verification-stage5/ui-restart-readonly.png": {
+    "bytes": 298756,
+    "sha256": "fdd0ccb85f48728eba2e8559a667e7fa4835d1765d388d2e677710ea4e0c8bee"
+  },
+  "gate-stage5/regression/verification-stage5/ui-review.png": {
+    "bytes": 290303,
+    "sha256": "7718d20ba2e54fcba60395974bdbe091c0b14f5013ecbab694fa02770864b019"
+  },
+  "gate-stage5/regression/verification-stage5/ui-save-failure-retained.png": {
+    "bytes": 323063,
+    "sha256": "498c99e8a1f4d57cdee25714f44875be649b6aed60d6e92ecf80a73a710f46ae"
+  },
+  "gate-stage5/regression/verification-stage5/ui-sm02-manual.png": {
+    "bytes": 472026,
+    "sha256": "f5fb68f9e34e9d100c0a959fb90a7387459efec5e01d750a85068d25edde195c"
+  },
+  "gate-stage5/regression/verification-stage5/ui-sm02-rubric.png": {
+    "bytes": 477885,
+    "sha256": "6f079865942fe4447fb9a2830e314a86b5731d4d70bd8d1ee59d6a4d6472a78b"
+  },
+  "gate-stage5/regression/verification-stage5/ui.json": {
+    "bytes": 2095,
+    "sha256": "f6bfbf910b0347c36df53755d70b5dd2a6cce3329cfcac7dc9c42fd7243ddfb2"
+  },
+  "gate-stage5/runtime-audit.json": {
+    "bytes": 366,
+    "sha256": "967d4ee73ea614eac515144d2eb15968989cc91b85f6fb79a0faa5c20e3e1218"
+  }
+}

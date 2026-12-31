@@ -1,0 +1,14 @@
+{
+  "legacyFiles": 172,
+  "legacyChanged": [],
+  "browserStorageMatches": [],
+  "referenceBytesUnchanged": {
+    "resources/reference/master.json": true,
+    "resources/reference/schema.sql": true
+  },
+  "masterSha256": "a83cebc5e34a8a6737900618554e9009823293c9d365d3d662176a0530d55b13",
+  "checkpoint": [
+    "5276333a73379e100205923a03e173b011cd37cf",
+    "5276333a73379e100205923a03e173b011cd37cf"
+  ]
+}
